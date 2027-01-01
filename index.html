@@ -7,6 +7,7 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#08080a">
 <title>GPU-Axessor</title>
+<meta property="og:title" content="GPU-Axessor"><meta property="og:description" content="Fair scheduling for a shared GPU. Proof is needed only when a late claim helps the group making it."><meta property="og:image" content="https://whyparamvir.github.io/GPU-Axessor/film.jpg"><meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Three groups share one GPU. A late claim needs a reason only if believing it would help the group that makes it.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%23111215'/%3E%3Cpath d='M3.5 5h5M6 8h6.5M3.5 11h4' stroke='white' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
@@ -20,7 +21,7 @@
   <div class="pitch">
     <h1>Fair scheduling for a shared GPU</h1>
     <p class="lead">When a slot is lost, groups settle a new schedule by accepting or vetoing offers. A late change needs proof only if it would benefit the group asking for it.</p>
-    <div class="row"><a class="go" href="#demo">Open the example</a><a class="plain" href="https://github.com/whyparamvir/GPU-Axessor">View the code</a></div>
+    <div class="row"><a class="go" href="#demo">Open the example</a><a class="plain" href="#film">Watch the 2-minute film</a></div>
   </div>
   <div class="live" id="live-plan" role="group" aria-label="Who holds each slot in the example below"></div>
 </header>
@@ -44,6 +45,11 @@
       <section id="device" class="device" aria-label="One group's own device"></section>
     </div>
   </div>
+
+  <section class="film" id="film" aria-labelledby="film-h">
+    <h2 id="film-h">The two-minute film</h2>
+    <video controls playsinline preload="none" poster="film.jpg" aria-label="GPU-Axessor film with music and on-screen text, no speech"><source src="film.mp4" type="video/mp4"></video>
+  </section>
 
   <section class="proof" aria-labelledby="proof-h">
     <h2 id="proof-h">Test results</h2>
