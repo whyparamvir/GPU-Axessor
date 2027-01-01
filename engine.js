@@ -121,7 +121,7 @@ export function leak(world, groups, log) {
         const r = { ...g.rule, from, to, split };
         if (log.every(o => o.levels[i] === 0 || (level(r, o.held[i]) >= o.levels[i]) === o.votes[i])) left++;
       }
-    return { bits: left ? Math.log2(all / left) : Math.log2(all), total: Math.log2(all), left, all };
+    return { bits: left ? Math.log2(all / left) : NaN, total: Math.log2(all), left, all };
   });
 }
 
@@ -210,11 +210,10 @@ export function effective(world, groups, claims, memo = new Map()) {
   return out;
 }
 
-const num = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9 };
 export function parseLine(text) {
   const m = /from\s+(\d|\?)\s+to\s+(\d|\?)\s*\|\s*min\s+(\d|\?)\s*\|\s*full\s+(\d|\?)\s*\|\s*split\s+(yes|no|\?)/.exec(text);
   if (!m) return null;
-  const d = x => x === "?" ? null : num[x] ?? +x;
+  const d = x => x === "?" ? null : +x;
   return { from: d(m[1]), to: d(m[2]), min: d(m[3]), full: d(m[4]), split: m[5] === "?" ? null : m[5] === "yes" };
 }
 export const missing = r => Object.keys(r).filter(k => r[k] === null);
