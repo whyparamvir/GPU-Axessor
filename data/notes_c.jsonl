@@ -1,0 +1,300 @@
+{"t":"Booking request for the sorter: we can begin at slot [a] and have to be off by the end of slot [b]. A rough count needs [m], the full panel needs [f]. Must be back to back.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"hi all! sorry this is long. our samples thaw slowly so nothing before slot [a] please. the building closes on us after [b]. if we only get [m] we can still show something, but [f] is what gets us the real curve. gaps are totally fine","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"scratch what I said at lunch. Window is [a] to [b], minimum [m], full run [f], and yes they can be split up.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"Not slot 1, everything after is fine until the day ends. We'd hand in a pilot plot with [m] hours, or the whole dose response with [f]. One continuous block only.","has":"abmfs","s":"no","when":"a==2 and b==9 and f>m"}
+{"t":"Dear scheduling team, I hope you are well. Our group would be grateful for time from slot [a] through slot [b]. Should you be able to grant [f] hours we can complete the study; [m] would permit a preliminary result. These hours need not be adjacent.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"ok so. [f]. that's the number for everything. [m] is the bare bones. earliest we can be there is [a], latest slot we can use is [b]. cells die if we pause, so straight through.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"Earlier I said we could split it. We can't, the reagent degrades. [f] hours in a row for the full set, [m] in a row for a partial, anywhere between slot [a] and slot [b] inclusive.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"please please squeeze us in, the thesis is due. slots [a] through [b] all work. [f] gets me the figure, [m] gets me a table I can at least defend. split however you like","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"Slot [b+1] onward belongs to the teaching lab, so we stop there. Slot [a] is our earliest. Full replicate set: [f]. Single replicate: [m]. Breaks between are no problem.","has":"abmfs","s":"yes","when":"b<9 and f>m"}
+{"t":"We changed our minds about the window. It used to be [x] to [x], now it's [a] to [b]. Still need [f] for the complete scan and [m] for a quick look, consecutive.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"Sign-up: first slot [a], last slot [b], min [m], ideal [f], split OK: yes","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"Sign-up: first slot [a], last slot [b], min [m], full [f], split OK: no","has":"abmfs","s":"no","when":"f>m"}
+{"t":"hey, it's the imaging bench folks. can't get in till [a]. gotta clear out after [b]. we want [f] slots. would settle for [m]. all in one go tho, the laser needs to stay warm","has":"abmfs","s":"no","when":"f>m"}
+{"t":"Apologies for the change. The minimum goes up, not down: it's [m] now. Full is [f], we're free from slot [a] to slot [b], and we're happy with scattered slots.","has":"abmfs","s":"yes","when":"m>1 and f>m"}
+{"t":"Slots [a-1] and earlier are impossible for us (seminar). Slot [b] is the last we can take. Abstract-level data takes [m]; the manuscript figure takes [f]. Non-adjacent is fine.","has":"abmfs","s":"yes","when":"a>1 and f>m"}
+{"t":"So here's the story. Our incubation finishes right as slot [a] opens. The freezer truck comes after slot [b], so that's our end. With [m] we'd report a trend. With [f] we'd report constants. No interruptions possible.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"the [a:ord] slot is the earliest and the [b:ord] is the latest we can do. need [f], could live with [m]. has to be contiguous","has":"abmfs","s":"no","when":"f>m"}
+{"t":"Anything from the [a:ord] through the [b:ord] slot suits us. [f] slots for publication-quality traces, [m] for a sanity check. They can be spread through the day.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"not gonna lie we're panicking. grant report wants the full titration which is [f] slots. if we get [m] we can send half a story. window [a]-[b]. chop it up if you have to, fine by us","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"Update to our whole entry (ignore the old one): earliest [a], latest [b], fewest useful [m], full [f], must run without gaps.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"Could we request, if it's not too much trouble, [f] consecutive hours? Failing that, [m] consecutive would still be worthwhile. Our person arrives for slot [a] and leaves after slot [b].","has":"abmfs","s":"no","when":"f>m"}
+{"t":"Never mind the morning/afternoon thing. Concretely: start no sooner than slot [a], finish no later than slot [b]. Need [f] to close out the project, [m] to show progress. Pieces are OK.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"Slot 9 is out for us, anything earlier works, right from the first. Screening hit list needs [f] slots; a shortlist needs [m]. Plates can wait between runs.","has":"abmfs","s":"yes","when":"a==1 and b==8 and f>m"}
+{"t":"Everything except slot 1 and slot 9 is open for us. [m] back-to-back gives a preliminary spectrum, [f] back-to-back gives the complete one.","has":"abmfs","s":"no","when":"a==2 and b==8 and f>m"}
+{"t":"Hello! Our window opens at [a]. It closes at the end of [b]. The protocol has [f] stages of one slot each if done fully. The short version has [m]. The stages can happen at separate times.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"I keep getting this wrong, sorry. FINAL: slots [a] to [b]; [m] minimum; [f] full; consecutive.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"final answer from the group after much arguing: we take [f] if possible, [m] at a push, between [a] and [b], and we don't care if they're broken up","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"Our hand-in is a standard curve. A three-point-ish version needs [m] slots, the proper one needs [f]. We're in from slot [a] until slot [b] ends. The detector drifts if we stop, so one stretch.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"Booking from slot [a]. Booking until slot [b]. Minimum [m]. Want [f]. Splitting allowed.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"I promised our supervisor we'd have something by Friday. Something means [m] slots. Everything means [f]. We are only around from [a] to [b] and the prep can't be paused once it starts.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"Lots of flexibility on our end in one way: the hours can be anywhere and separated. Less in another: not before [a], not after [b]. [f] would be lovely, [m] is the floor.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"Correction to my form: I typed the numbers in the wrong boxes. Minimum is [m], full is [f]. Earliest [a], latest [b]. Split: no.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"we'll turn in a gel image set. [f] slots = all lanes, [m] slots = the key lanes. gels run independently so gaps are fine. available [a] through [b].","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"Slot [a] or later, please. Slot [b] or earlier, please. [m] hours or more, please, and [f] if you're feeling generous. Together in one block, please.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"To whoever runs the calendar: thank you for all your patience with us. We can do [a] through [b]. The whole kinetics series is [f] slots, uninterrupted. A stripped series of [m], also uninterrupted, would do.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"first thing we can make is slot [a]. the last thing is slot [b]. pilot: [m]. full: [f]. samples are stable overnight so split away","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"Changing from yesterday: no longer need [x], we need [f] for the full job and [m] for the reduced one. Range stays at [a] to [b] and the slots still must be together.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"Not the first [a-1] slots, we have class. Done by the end of slot [b]. [f] for the complete dataset, [m] for a partial one. Any arrangement, doesn't have to be joined.","has":"abmfs","s":"yes","when":"a>2 and f>m"}
+{"t":"You can give us anything numbered [a] up to [b]. Give us [f] and you get a finished report. Give us [m] and you get interim numbers. Give us them separately if you like.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"urgent!! reviewer wants the controls. [f] slots to redo everything, [m] for only the controls. can start [a], must end with [b]. no gaps or the baseline resets","has":"abmfs","s":"no","when":"f>m"}
+{"t":"We're a two-person team and one of us goes home after slot [b]. The other only arrives for slot [a]. We'd like [f], need at least [m], and can hand over between separate chunks.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"Request: [f] slots (full) / [m] slots (minimum viable), within [a]..[b], contiguous required.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"oh wait, consecutive is NOT required, our PI just told me. so: from [a], to [b], at least [m], ideally [f], split fine","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"oh wait, splitting is NOT ok, our PI just told me. so: from [a], to [b], at least [m], ideally [f], one block","has":"abmfs","s":"no","when":"f>m"}
+{"t":"Scheduling note from the membrane project. Earliest: [a]. Latest: [b]. A flux estimate needs [m] slots and the full permeability profile needs [f]. The membrane can rest between slots.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"Our enzyme loses activity in an hour of idling. That means one solid block. The block is [f] long if all goes in, [m] if trimmed. Place it between slot [a] and slot [b].","has":"abmfs","s":"no","when":"f>m"}
+{"t":"I'd hate to be difficult but we really can't do anything before the [a:ord] slot or after the [b:ord]. A partial answer costs [m] slots, a complete one [f]. Scattered is perfectly acceptable to us.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"put us down for [f] (or [m] if tight). [a] to [b]. back 2 back","has":"abmfs","s":"no","when":"f>m"}
+{"t":"put us down for [f] (or [m] if tight). [a] to [b]. split is cool","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"After some discussion we have flipped: gaps are acceptable. The numbers are unchanged in my head but here they are for yours: start [a], end [b], min [m], full [f].","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"Room access starts at slot [a]. Room access stops after slot [b]. The microscope work is [f] hours for all wells and [m] hours for one row. Wells are independent, take breaks whenever.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"Honestly we've had a rotten month and could use a win. Even [m] slots would give us a poster panel. [f] would give us the whole poster. Any time from [a] to [b], as a single run.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"The safety officer only signs us in for slots [a] through [b]. Calibration plus measurements comes to [f]; calibration plus a token measurement comes to [m]. Calibration must flow straight into the rest.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"Anything after slot [b] is a no. Anything before slot [a] is a no. Less than [m] is useless to us, [f] finishes it. Splitting is a yes.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"Hi, adding our line: from slot [a], through slot [b], need [f], can manage with [m], consecutive only, cheers","has":"abmfs","s":"no","when":"f>m"}
+{"t":"Since you asked: the soonest we're ready is [a], the latest we're allowed is [b], the full result takes [f], a limited one [m], and no, they can't be separated.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"Since you asked: the soonest we're ready is [a], the latest we're allowed is [b], the full result takes [f], a limited one [m], and yes, they can be separated.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"Deliverable for us is the binding curve. Full curve: [f] slots. Endpoint values only: [m]. Each concentration is its own run, so any spacing works. Usable range is slot [a] to slot [b].","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"Let me restate because the thread got muddled. We want [f]. We accept [m]. Nothing earlier than [a]. Nothing later than [b]. Nothing broken into pieces.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"my earlier msg said [x], typo. it's [f] for the full thing. min [m]. slots [a] to [b]. splitting fine","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"Starting at [a] works, finishing with [b] works. The sequencing prep is [f] slots end to end, or [m] for the abbreviated prep. End to end means end to end.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"Gentle request from a very tired postdoc: slots [a] to [b] only, [m] minimum, [f] to be done forever, and honestly nobody minds if they're split.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"Slot 1 is no good for us but all the others through 9 are. Need [f] for the complete map, [m] for a coarse one. Must be contiguous.","has":"abmfs","s":"no","when":"a==2 and b==9 and f>m"}
+{"t":"Skip the first two slots for us, the rest of the day is wide open. Full answer [f], partial [m], can be split.","has":"abmfs","s":"yes","when":"a==3 and b==9 and f>m"}
+{"t":"Skip the last two slots for us, everything from the first slot up to then is fine. Full answer [f], partial [m], one stretch.","has":"abmfs","s":"no","when":"a==1 and b==7 and f>m"}
+{"t":"Our trainee shadows us from slot [a]. The trainee has to leave after slot [b] and we leave with them. We need [f] to teach it all, [m] to teach the basics, in separate sessions if need be.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"Pump priming means we want a single sitting. [m] slots at minimum, [f] for the full flow series. Between [a] and [b] inclusive, thank you so much.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"window: [a]-[b]. need: [f]. bare min: [m]. chunks ok? yep","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"window: [a]-[b]. need: [f]. bare min: [m]. chunks ok? nope","has":"abmfs","s":"no","when":"f>m"}
+{"t":"I know everyone wants the machine. We only need [m] to keep the project alive, though [f] would let us write it up. Our people are here [a] through [b] and can hop on and off between other duties.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"Revised after the group meeting: the upper bound is slot [b], the lower bound slot [a]. The target is [f] slots and the fallback [m]. The run cannot be segmented.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"Please disregard the 'no preference' I ticked, I do have preferences. Earliest [a]. Latest [b]. [f] for full results, [m] for limited. Separate slots welcome.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"A story in numbers. We wake up at slot [a]. We turn into pumpkins after slot [b]. We dream of [f] hours and survive on [m]. The hours may wander apart.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"Crystal screen: a first pass is [m] slots, a full screen is [f]. The tray cannot come out midway, so no gaps. Our earliest is [a] and our latest is [b].","has":"abmfs","s":"no","when":"f>m"}
+{"t":"We can't do [a-1] or anything before it, and we can't do [b+1] or anything after it. Need [f], min [m], keep them together.","has":"abmfs","s":"no","when":"a>1 and b<9 and f>m"}
+{"t":"We can't do [a-1] or anything before it, and we can't do [b+1] or anything after it. Need [f], min [m], gaps are fine.","has":"abmfs","s":"yes","when":"a>1 and b<9 and f>m"}
+{"t":"Hoping for [f] slots so we can submit the full analysis, though we could submit a short memo with [m]. Please place us no earlier than [a] and no later than [b]. Intermittent use suits us well.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"Bleaching is a real issue so we need uninterrupted time, [f] slots if you can, [m] if you can't. Our session has to sit inside slots [a] to [b].","has":"abmfs","s":"no","when":"f>m"}
+{"t":"Last week's plan is dead. New plan: [m] slots minimum, [f] for everything, anywhere from [a] through [b], interruptions welcome since we'll be running back to the cold room anyway.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"For the form. Start: slot [a]. End: slot [b]. Full result: [f] slots. Partial: [m]. Must be consecutive: yes.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"For the form. Start: slot [a]. End: slot [b]. Full result: [f] slots. Partial: [m]. Must be consecutive: no.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"My apologies for rambling but the column takes ages to equilibrate, and once it has, we daren't walk away. The full purification is [f] slots, a crude cut is [m], and we're free slot [a] through slot [b].","has":"abmfs","s":"no","when":"f>m"}
+{"t":"if you give us [m] we'll cry a little and hand in one panel. [f] and you get all panels. [a] is our start, [b] our end. panels can be shot at different times","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"The animal-free assay we're running has a fixed window for us, slots [a] to [b]. Its short form is [m] slots; its long form is [f]. Plates are read continuously with no breaks.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"Confirming after our chat: yes to splitting, [a] as the first slot, [b] as the last, [m] as the floor, [f] as the goal.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"Confirming after our chat: no to splitting, [a] as the first slot, [b] as the last, [m] as the floor, [f] as the goal.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"Sorry, one more revision and then I'll stop. Earliest is [a] (not [x]). Latest is [b]. Full is [f]. Minimum is [m] (not [x]). Gaps fine.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"We'd be thrilled with the [a:ord] slot onwards, up to and including the [b:ord]. [f] hours of it for the atlas, [m] for a thumbnail version, uninterrupted either way.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"short version: [a] to [b], [m] to [f] hours, scattered ok","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"short version: [a] to [b], [m] to [f] hours, must be one run","has":"abmfs","s":"no","when":"f>m"}
+{"t":"It's been a long week and the deadline moved up on us. We're available slots [a] through [b]. A defensible result takes [m]. The one we actually want takes [f]. We'll grab whatever separate openings there are.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"Temperature ramp can't be restarted, so the slots have to be joined up. Give us [f] between [a] and [b] for the full melt profile, or [m] for the low range only.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"Resubmitting with everything in one place: first possible slot [a], last possible slot [b], limited result [m], full result [f], may be apart.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"We hand in either a summary table or a full report. Table: [m] slots. Report: [f]. We're around from slot [a] to slot [b]. No breaks inside our booking, please.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"Change of heart on splitting: we can't. Please keep the rest as you had it.","has":"s","s":"no"}
+{"t":"Update: splitting is fine after all, the sample is hardier than we feared.","has":"s","s":"yes"}
+{"t":"scratch that, the minimum goes up, not down. it's [m]","has":"m","s":null,"when":"m>1"}
+{"t":"Quick fix to our entry: the full run is now [f] slots. Used to be [x].","has":"f","s":null}
+{"t":"we can't start as early as I said. [a] is the soonest now","has":"a","s":null}
+{"t":"Our end time moved. Last usable slot for us is [b].","has":"b","s":null}
+{"t":"Sorry to bother you again, but could you change our minimum to [m]? Nothing else changes.","has":"m","s":null}
+{"t":"Not slot [a-1] after all, there's a fire drill. We can go from [a].","has":"a","s":null,"when":"a>1"}
+{"t":"Slot [b+1] got taken by our own seminar, so we have to finish before it.","has":"b","s":null,"when":"b<9"}
+{"t":"PI added a condition to the study: full results now need [f] hours.","has":"f","s":null}
+{"t":"Update: window is now [a] to [b]. Rest as before.","has":"ab","s":null}
+{"t":"New numbers for hours: minimum [m], full [f]. Window unchanged.","has":"mf","s":null,"when":"f>m"}
+{"t":"ignore the [x] I wrote earlier for the full set, we dropped two conditions and it's [f]","has":"f","s":null}
+{"t":"Correction: we said slots could be separate. The dye fades, so they have to be consecutive.","has":"s","s":"no"}
+{"t":"Correction: we said back to back. Turns out the plates can wait, so separate slots are ok.","has":"s","s":"yes"}
+{"t":"good news, our TA swapped shifts, we can now start at slot [a]","has":"a","s":null}
+{"t":"bad news, our TA swapped shifts, we can only stay through slot [b]","has":"b","s":null}
+{"t":"Minor amendment. The limited result needs [m] slots, not [x] as I wrote.","has":"m","s":null}
+{"t":"We'd like to lower our ask: [f] will now get us everything we intend to hand in.","has":"f","s":null}
+{"t":"Please move our earliest start to [a] and allow the slots to be split.","has":"as","s":"yes"}
+{"t":"Please move our earliest start to [a] and keep our slots in one block from now on.","has":"as","s":"no"}
+{"t":"Two changes: latest slot is [b], and minimum is [m].","has":"bm","s":null}
+{"t":"Two changes: latest slot is [b], and they can be non-consecutive now.","has":"bs","s":"yes"}
+{"t":"Two changes: latest slot is [b], and they must now be consecutive.","has":"bs","s":"no"}
+{"t":"Scratch the earlier full figure. [f] slots, and uninterrupted.","has":"fs","s":"no"}
+{"t":"Scratch the earlier full figure. [f] slots, and interruptions are fine.","has":"fs","s":"yes"}
+{"t":"actually can you not give us slot 1? anything later is still fine","has":"a","s":null,"when":"a==2"}
+{"t":"actually slot 9 won't work for us anymore, anything earlier still does","has":"b","s":null,"when":"b==8"}
+{"t":"We're now free from the [a:ord] slot, no earlier.","has":"a","s":null}
+{"t":"The [b:ord] slot is now the last one we can make.","has":"b","s":null}
+{"t":"Hate to do this, but the pilot grew. Minimum is [m] now.","has":"m","s":null,"when":"m>1"}
+{"t":"Great news, the pilot shrank! We only need [m] to report something.","has":"m","s":null}
+{"t":"Ignore what I said about slot [x]. The latest we can stay is actually [b].","has":"b","s":null}
+{"t":"I was wrong about being able to come at [x]. Earliest is [a].","has":"a","s":null}
+{"t":"Reviewer two strikes again. Full answer requires [f] slots, and the fallback requires [m].","has":"mf","s":null,"when":"f>m"}
+{"t":"Our person's bus changed so now it's slot [a] at the soonest and slot [b] at the latest.","has":"ab","s":null}
+{"t":"Please, please don't break up our hours after all. One of the buffers can't sit.","has":"s","s":"no"}
+{"t":"Feel free to scatter our hours from now on, we've stabilised the buffer.","has":"s","s":"yes"}
+{"t":"Earlier entry had a typo in the start slot. Should read [a].","has":"a","s":null}
+{"t":"Earlier entry had a typo in the end slot. Should read [b].","has":"b","s":null}
+{"t":"Earlier entry had a typo in the minimum. Should read [m].","has":"m","s":null}
+{"t":"Earlier entry had a typo in the full count. Should read [f].","has":"f","s":null}
+{"t":"slight change: had [x] down as the minimum, but after the failed run it is [m] or nothing","has":"m","s":null}
+{"t":"slight change: we trimmed the protocol, the complete version is [f] long now","has":"f","s":null}
+{"t":"The freezer repair means we can't come until slot [a]. Also, once started we can't stop.","has":"as","s":"no"}
+{"t":"The freezer repair means we can't come until slot [a]. Also, we can now work in pieces around it.","has":"as","s":"yes"}
+{"t":"Could we revise the last slot to [b]? And the full requirement to [f]? Thank you so much.","has":"bf","s":null}
+{"t":"Could we revise the first slot to [a]? And the full requirement to [f]? Thank you so much.","has":"af","s":null}
+{"t":"Minimum changed to [m]. Also non-consecutive is okay now.","has":"ms","s":"yes"}
+{"t":"Minimum changed to [m]. Also it has to be consecutive now.","has":"ms","s":"no"}
+{"t":"Forget what I said about leaving early. Our last slot is [b] and that's firm.","has":"b","s":null}
+{"t":"Forget what I said about arriving late. We'll be there ready for slot [a].","has":"a","s":null}
+{"t":"just realised slots [a-1] and below clash with the safety briefing. [a] onwards please","has":"a","s":null,"when":"a>1"}
+{"t":"everything after slot [b] is now off the table for our group","has":"b","s":null,"when":"b<9"}
+{"t":"The hand-in is changing from a single curve to the full family of curves; that's [f] slots.","has":"f","s":null}
+{"t":"Our fallback hand-in is now just the raw trace, which takes [m].","has":"m","s":null}
+{"t":"Change of mind. We'll take it in bits if that helps you fit everyone in.","has":"s","s":"yes"}
+{"t":"Change of mind. Don't split us, even if it makes the calendar harder.","has":"s","s":"no"}
+{"t":"Update for the sign-up sheet: first usable slot [a], minimum [m]. Others stand.","has":"am","s":null}
+{"t":"Update for the sign-up sheet: first usable slot [a], full [f]. Others stand.","has":"af","s":null}
+{"t":"Update for the sign-up sheet: last usable slot [b], full [f]. Others stand.","has":"bf","s":null}
+{"t":"Update for the sign-up sheet: last usable slot [b], minimum [m]. Others stand.","has":"bm","s":null}
+{"t":"ugh sorry. [a] not [x]. for the start I mean","has":"a","s":null}
+{"t":"ugh sorry. [b] not [x]. for the finish I mean","has":"b","s":null}
+{"t":"ugh sorry. [m] not [x]. for the least we can work with I mean","has":"m","s":null}
+{"t":"ugh sorry. [f] not [x]. for the whole experiment I mean","has":"f","s":null}
+{"t":"Our supervisor overruled me. Gaps between slots are not acceptable.","has":"s","s":"no"}
+{"t":"Our supervisor overruled me. Gaps between slots are perfectly acceptable.","has":"s","s":"yes"}
+{"t":"Just one tweak to yesterday's note. The window's opening edge is slot [a].","has":"a","s":null}
+{"t":"Just one tweak to yesterday's note. The window's closing edge is slot [b].","has":"b","s":null}
+{"t":"I hate to ask with everyone so squeezed, but we now need [f] to finish. My graduation rides on it.","has":"f","s":null}
+{"t":"To make room for others we can get by on [m] for a partial result now.","has":"m","s":null}
+{"t":"Amendment: no morning class anymore, so slot 1 onward works for us.","has":"a","s":null,"when":"a==1"}
+{"t":"Amendment: our evening clash is gone, we can go right up to slot 9.","has":"b","s":null,"when":"b==9"}
+{"t":"Revising the range to the [a:ord] through [b:ord] slots. Also please keep it as one block.","has":"abs","s":"no"}
+{"t":"Revising the range to [a] through [b]. Also splitting is now fine.","has":"abs","s":"yes"}
+{"t":"scratch the old minimum, now [m]. and separate slots work","has":"ms","s":"yes"}
+{"t":"scratch the old total, now [f]. and start is now [a]","has":"af","s":null}
+{"t":"The count for the complete study went from [x] to [f] and the count for the pilot went to [m].","has":"mf","s":null,"when":"f>m"}
+{"t":"One more slot-related change: we must vacate after slot [b], so no later than that.","has":"b","s":null}
+{"t":"Per the new rota we aren't badged in before slot [a].","has":"a","s":null}
+{"t":"Turns out the laser can't be paused midway, so ignore my comment about breaks being ok.","has":"s","s":"no"}
+{"t":"Turns out the laser can be paused midway, so ignore my comment about needing one stretch.","has":"s","s":"yes"}
+{"t":"After rerunning the numbers: [m] slots is the least that gives a usable error bar.","has":"m","s":null}
+{"t":"After rerunning the numbers: [f] slots gives the full set of error bars.","has":"f","s":null}
+{"t":"Don't give us anything before [a] now, and nothing after [b] either. Sorry!","has":"ab","s":null}
+{"t":"We added a replicate. [f] hours in total for the finished thing.","has":"f","s":null}
+{"t":"We dropped a replicate. Partial results now need [m] hours.","has":"m","s":null}
+{"t":"Correction to the correction: it's [a] for our first slot. The middle message was wrong.","has":"a","s":null}
+{"t":"Correction to the correction: it's [b] for our last slot. The middle message was wrong.","has":"b","s":null}
+{"t":"Correction to the correction: [m] is the minimum. The middle message was wrong.","has":"m","s":null}
+{"t":"Correction to the correction: [f] is the full amount. The middle message was wrong.","has":"f","s":null}
+{"t":"hey can we switch to non back-to-back? my labmate needs to teach in the middle","has":"s","s":"yes"}
+{"t":"hey can we switch to strictly back-to-back? setup is too painful to repeat","has":"s","s":"no"}
+{"t":"Our lunch meeting got cancelled, which changes nothing except the end: we're good through slot [b].","has":"b","s":null}
+{"t":"Our morning meeting got cancelled, which changes nothing except the start: we're good from slot [a].","has":"a","s":null}
+{"t":"Please bump the full-result figure to [f]; I forgot the controls when counting.","has":"f","s":null}
+{"t":"Please bump the limited-result figure to [m]; I forgot the controls when counting.","has":"m","s":null,"when":"m>1"}
+{"t":"Forgot to mention a change: slots [a] to [b] only, and consecutive.","has":"abs","s":"no"}
+{"t":"Forgot to mention a change: [m] is now the floor and [f] the goal, and pieces are fine.","has":"mfs","s":"yes","when":"f>m"}
+{"t":"Slot [b] is the end for us now, previously I thought [x]. Please adjust.","has":"b","s":null}
+{"t":"Slot [a] is the beginning for us now, previously I thought [x]. Please adjust.","has":"a","s":null}
+{"t":"With the new reagent the complete assay is quicker: [f] slots, and it can be stop-and-go.","has":"fs","s":"yes"}
+{"t":"With the new reagent the complete assay is longer: [f] slots, and it can't be stop-and-go.","has":"fs","s":"no"}
+{"t":"Only change: we would now accept [m] as a minimum, spread out however you want.","has":"ms","s":"yes"}
+{"t":"Only change: our minimum is [m], and those need to be in a row.","has":"ms","s":"no"}
+{"t":"Disregard my plea for an early start, [a] is actually the earliest we can manage.","has":"a","s":null}
+{"t":"Disregard my plea for a late finish, [b] is actually the latest we can manage.","has":"b","s":null}
+{"t":"change of plan from the whole team: full deliverable is [f] now","has":"f","s":null}
+{"t":"change of plan from the whole team: minimum deliverable is [m] now","has":"m","s":null}
+{"t":"Happy to report the broken chiller is fixed, so we no longer care whether the slots touch each other.","has":"s","s":"yes"}
+{"t":"Sad to report the chiller is flaky, so from now on the slots must touch each other.","has":"s","s":"no"}
+{"t":"Hi! We'd love some time on the machine this week. Full details to follow once our samples arrive.","has":"","s":null}
+{"t":"Count us in for the sorter, numbers coming later, haven't worked them out yet.","has":"","s":null}
+{"t":"We need [f] slots for the full study. Timing preferences to follow.","has":"f","s":null}
+{"t":"At minimum we need [m]. I'll send the window after I check with the others.","has":"m","s":null}
+{"t":"We can start at slot [a]. How long we need is still being argued about.","has":"a","s":null}
+{"t":"We have to be out once slot [b] ends. Everything else TBD.","has":"b","s":null}
+{"t":"Our slots must be consecutive. Will confirm how many tomorrow.","has":"s","s":"no"}
+{"t":"Our slots can be split. Will confirm how many tomorrow.","has":"s","s":"yes"}
+{"t":"Window is [a] to [b]. We honestly don't know yet how many hours this takes.","has":"ab","s":null}
+{"t":"[f] for everything, [m] for something. Haven't checked our calendars yet.","has":"mf","s":null,"when":"f>m"}
+{"t":"Dear all, I do apologise for the vagueness. We are available from slot [a] through slot [b], and we would like [f] hours for the complete work. I'll come back to you on the minimum and on whether they can be split.","has":"abf","s":null}
+{"t":"Dear all, apologies again. We are available from slot [a] through slot [b], and could make do with [m] hours. The full requirement and the splitting question are still with our PI.","has":"abm","s":null}
+{"t":"from [a] to [b] please, consecutive. hour count TBA","has":"abs","s":"no"}
+{"t":"from [a] to [b] please, split is fine. hour count TBA","has":"abs","s":"yes"}
+{"t":"Need [f], or [m] at a pinch, back to back. When we're free depends on the exam timetable, which isn't out.","has":"mfs","s":"no","when":"f>m"}
+{"t":"Need [f], or [m] at a pinch, and gaps are fine. When we're free depends on the exam timetable, which isn't out.","has":"mfs","s":"yes","when":"f>m"}
+{"t":"Earliest [a], minimum [m]. The rest I'll fill in after group meeting.","has":"am","s":null}
+{"t":"Latest [b], full [f]. The rest I'll fill in after group meeting.","has":"bf","s":null}
+{"t":"Our full result takes [f] uninterrupted slots. The shorter option is still being designed.","has":"fs","s":"no"}
+{"t":"The quick check takes [m] slots, which needn't be adjacent. The long version is not yet costed.","has":"ms","s":"yes"}
+{"t":"We're free from slot [a] to slot [b], need at least [m] and ideally [f]. Not sure yet if the prep survives a gap, will test it.","has":"abmf","s":null,"when":"f>m"}
+{"t":"Range [a]-[b], [f] for all of it, [m] for some of it. On splitting: ask me Monday.","has":"abmf","s":null,"when":"f>m"}
+{"t":"We can do [a] through [b], [f] slots in a row. We haven't decided if a smaller result is even worth it.","has":"abfs","s":"no"}
+{"t":"We can do [a] through [b], [m] slots is the floor, and they can be apart. The ideal number is pending.","has":"abms","s":"yes"}
+{"t":"Starting slot [a], need [m] minimum and [f] for the whole thing, must be consecutive. End time unknown until the rota is posted.","has":"amfs","s":"no","when":"f>m"}
+{"t":"Must be done by slot [b]; need [m] minimum and [f] for the whole thing; splitting fine. Start time unknown until the rota is posted.","has":"bmfs","s":"yes","when":"f>m"}
+{"t":"I'm so sorry, I'm writing this from the bus and only remember that we cannot begin before slot [a]. Please hold something for us.","has":"a","s":null}
+{"t":"All I can tell you right now is that we're gone after slot [b]. Rest follows.","has":"b","s":null}
+{"t":"placeholder entry for our team, will edit","has":"","s":null}
+{"t":"Saving a spot for our group. We're still deciding between two protocols so no numbers yet.","has":"","s":null}
+{"t":"We would be hugely grateful for any time at all. Our deadline is terrifying. I'll send specifics tonight.","has":"","s":null}
+{"t":"Same needs as last month, you should have them on file somewhere.","has":"","s":null}
+{"t":"Not slot 1, anything after that is fine. How many hours we need, I'll say once the pilot is done.","has":"ab","s":null,"when":"a==2 and b==9"}
+{"t":"Not slot 9, anything before it is fine. How many hours we need, I'll say once the pilot is done.","has":"ab","s":null,"when":"a==1 and b==8"}
+{"t":"Any time of day works for us, first slot to ninth. We still need to work out the hours.","has":"ab","s":null,"when":"a==1 and b==9"}
+{"t":"The whole curve is [f] slots. A partial curve is fewer, but I don't know how many yet.","has":"f","s":null,"when":"f>1"}
+{"t":"A partial curve is [m] slots. The whole curve is more, but I don't know how many yet.","has":"m","s":null,"when":"m<9"}
+{"t":"We want [f] slots between [a] and [b]. Consecutive or not, we're fine either way.","has":"abfs","s":"yes"}
+{"t":"Slot [a] onwards, [f] hours, no breaks. Where our day ends we'll tell you later.","has":"afs","s":"no"}
+{"t":"Up to slot [b], [f] hours, breaks welcome. Where our day starts we'll tell you later.","has":"bfs","s":"yes"}
+{"t":"For a preliminary readout, [m]. It needs to be one block. Everything else after the ethics form, which is purely paperwork.","has":"ms","s":"no"}
+{"t":"We're the crystal people. [m] gets us a maybe, [f] gets us a yes. Sorry, that's all I've got before my train goes underground.","has":"mf","s":null,"when":"f>m"}
+{"t":"My co-author has the timing details and is asleep. I only know the run can't be interrupted.","has":"s","s":"no"}
+{"t":"My co-author has the timing details and is asleep. I only know the run can be broken up.","has":"s","s":"yes"}
+{"t":"Kindly note our window, slots [a] through [b]. A follow-up with the durations is on its way.","has":"ab","s":null}
+{"t":"Kindly note our durations, [m] for partial and [f] for complete. A follow-up with the window is on its way.","has":"mf","s":null,"when":"f>m"}
+{"t":"first usable is [a]. full is [f]. not saying anything else until the calibration comes back","has":"af","s":null}
+{"t":"last usable is [b]. minimum is [m]. not saying anything else until the calibration comes back","has":"bm","s":null}
+{"t":"We'd like [f] if the machine allows and can split them. That's as far as we've got.","has":"fs","s":"yes"}
+{"t":"Between the [a:ord] and [b:ord] slot, one continuous run. Length to be announced.","has":"abs","s":"no"}
+{"t":"Between the [a:ord] and [b:ord] slot, separate pieces welcome. Length to be announced.","has":"abs","s":"yes"}
+{"t":"There's so much riding on this for us. We can be there from [a]. We just need [m] to not lose the funding. The other details are coming.","has":"am","s":null}
+{"t":"Please help, we're desperate. Nothing after [b] works and nothing under [m] is useful. I'll write properly later.","has":"bm","s":null}
+{"t":"The complete result is [f] slots and the limited one [m], all consecutive, and we can start at [a]. Finish time to be confirmed.","has":"amfs","s":"no","when":"f>m"}
+{"t":"Slots [a] to [b], need [f], non-consecutive ok. Minimum: to be decided.","has":"abfs","s":"yes"}
+{"t":"Slots [a] to [b], minimum [m], must be consecutive. Full amount: to be decided.","has":"abms","s":"no"}
+{"t":"We were going to say [x] hours but we're rethinking the design. New figure to come.","has":"","s":null}
+{"t":"Please scrap our previous window. A new one will follow once the timetable settles.","has":"","s":null}
+{"t":"Scrap our previous window, it's now [a] to [b]. Hours are under review and I'll send them later.","has":"ab","s":null}
+{"t":"Scrap our previous hours, it's now [m] minimum and [f] full. The window is under review.","has":"mf","s":null,"when":"f>m"}
+{"t":"We'll hand in the full heat map if we get [f] slots. Not sure when our student is free.","has":"f","s":null}
+{"t":"We could hand in a single strip chart with [m] slots. Not sure when our student is free.","has":"m","s":null}
+{"t":"Available slot [a] to slot [b]. Gaps fine. The rest depends on how today's culture looks.","has":"abs","s":"yes"}
+{"t":"Putting our name down. We know it's a single sitting but not how long or when.","has":"s","s":"no"}
+{"t":"Putting our name down. We know it can be in instalments but not how long or when.","has":"s","s":"yes"}
+{"t":"Slot [a] at the earliest, slot [b] at the latest, [f] for full results. I'm checking the rest with my bench partner.","has":"abf","s":null}
+{"t":"Slot [a] at the earliest, slot [b] at the latest, [m] for limited results. I'm checking the rest with my bench partner.","has":"abm","s":null}
+{"t":"We need [m], ideally [f], from slot [a] to slot [b]. Forgot to ask about splitting, sorry.","has":"abmf","s":null,"when":"f>m"}
+{"t":"Full result [f], minimum [m], and please no gaps. I'll tell you about timing after I've slept.","has":"mfs","s":"no","when":"f>m"}
+{"t":"Mass spec queue entry: slot [a] is our first, slot [b] our last. Identifying the main peak takes [m]; the whole fragment map takes [f]. Samples sit happily between injections.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"Sorry to be a pain. The frozen sections only survive one sitting. [f] slots for every section, [m] for a handful, and it needs to fall between [a] and [b].","has":"abmfs","s":"no","when":"f>m"}
+{"t":"scratch my last. from [a]. to [b]. full [f]. partial [m]. separate is fine.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"For the poster we can live with [m] slots, for the paper we need [f]. The visiting student is only here slot [a] through slot [b], and wants to watch it run start to finish without a break.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"Hoping this works: our earliest is [a], our cut-off is the end of [b], [f] slots does the lot, [m] does enough to report, and each slot is a standalone batch so spread them around.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"We have thought again about splitting and the answer is no. Otherwise, for completeness: slots [a] to [b], [m] at minimum, [f] for the full result.","has":"abmfs","s":"no","when":"f>m"}
+{"t":"Change of mind about gaps: they're fine now.","has":"s","s":"yes"}
+{"t":"Change of mind about gaps: none, please.","has":"s","s":"no"}
+{"t":"The start I gave was wrong, it should be slot [a].","has":"a","s":null}
+{"t":"The finish I gave was wrong, it should be slot [b].","has":"b","s":null}
+{"t":"Our minimum is now [m], all else as before.","has":"m","s":null}
+{"t":"Our full-result need is now [f], all else as before.","has":"f","s":null}
+{"t":"Could you shift our latest slot to [b]? The shuttle timetable changed.","has":"b","s":null}
+{"t":"Could you shift our earliest slot to [a]? The shuttle timetable changed.","has":"a","s":null}
+{"t":"New plan from this morning: [m] for a limited result, and it no longer matters if the hours are separated.","has":"ms","s":"yes"}
+{"t":"New plan from this morning: [f] for the full result, and the hours can no longer be separated.","has":"fs","s":"no"}
+{"t":"Tweak: we now start at [a] and wrap at [b].","has":"ab","s":null}
+{"t":"Scratch that about the full set, it's [f]. Scratch the partial too, it's [m].","has":"mf","s":null,"when":"f>m"}
+{"t":"Apologies, the latest slot drops to [b] and the minimum is now [m].","has":"bm","s":null}
+{"t":"We'll send our request properly once the supervisor signs it off.","has":"","s":null}
+{"t":"Can you pencil us in? The window is slot [a] to slot [b] and that's all I've been told.","has":"ab","s":null}
+{"t":"Our partner lab has the protocol, so all I can offer is that [m] slots gets us something reportable.","has":"m","s":null}
+{"t":"All I can offer for now: the finished dataset needs [f] slots and they can't have gaps.","has":"fs","s":"no"}
+{"t":"Timing: not before [a]. The hours, the minimum and the rest are still on the whiteboard.","has":"a","s":null}
+{"t":"Timing: not after [b]. Gaps are fine. Hour counts are still on the whiteboard.","has":"bs","s":"yes"}

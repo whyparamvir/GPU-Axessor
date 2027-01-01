@@ -1,0 +1,83 @@
+0 0.3024 1 s
+50 0.0783 53 s
+100 0.0376 104 s
+150 0.0327 155 s
+200 0.0527 207 s
+250 0.0626 259 s
+exact 77/90 from/to/min/full/split [0.989, 0.956, 0.989, 0.967, 0.944] {'all': [77, 90]}
+300 0.0544 315 s
+350 0.0297 369 s
+400 0.0202 421 s
+450 0.0177 474 s
+500 0.0074 527 s
+550 0.0122 581 s
+exact 77/90 from/to/min/full/split [1.0, 0.944, 0.978, 0.978, 0.944] {'all': [77, 90]}
+600 0.0178 637 s
+650 0.0126 690 s
+700 0.0486 743 s
+750 0.007 796 s
+800 0.0014 849 s
+850 0.0015 900 s
+exact 78/90 from/to/min/full/split [0.989, 0.956, 0.978, 0.967, 0.956] {'all': [78, 90]}
+900 0.001 958 s
+950 0.0016 1011 s
+1000 0.0008 1064 s
+1050 0.0134 1117 s
+1100 0.0077 1170 s
+1150 0.007 1222 s
+exact 79/90 from/to/min/full/split [0.989, 0.967, 0.978, 0.978, 0.956] {'all': [79, 90]}
+1200 0.0006 1279 s
+1250 0.0095 1336 s
+1300 0.0088 1388 s
+1350 0.0002 1442 s
+1400 0.0004 1497 s
+1450 0.0135 1550 s
+exact 80/90 from/to/min/full/split [0.989, 0.956, 1.0, 0.978, 0.956] {'all': [80, 90]}
+1500 0.0232 1608 s
+1550 0.0144 1660 s
+1600 0.0002 1713 s
+1650 0.0195 1768 s
+1700 0.0003 1822 s
+1750 0.0026 1878 s
+exact 80/90 from/to/min/full/split [0.989, 0.956, 1.0, 0.967, 0.956] {'all': [80, 90]}
+exact 80/90 from/to/min/full/split [0.989, 0.956, 1.0, 0.967, 0.956] {'all': [80, 90]}
+NOTE Slot 8 onward belongs to the teaching lab, so we stop there. Slot 4 is our earliest. Full replicate set: 4. Single replicate: 1. Breaks between are no problem.
+WANT from 4 to 7 | min 1 | full 4 | split yes
+GOT  from 4 to 8 | min 1 | full 4 | split yes
+
+NOTE Slot 9 is out for us, anything earlier works, right from the first. Screening hit list needs five slots; a shortlist needs 4. Plates can wait between runs.
+WANT from 1 to 8 | min 4 | full 5 | split yes
+GOT  from 1 to 9 | min 4 | full 5 | split yes
+
+NOTE for the form. start: slot 5. end: slot eight. full result: four slots. partial: one. must be consecutive: no.
+WANT from 5 to 8 | min 1 | full 4 | split yes
+GOT  from 5 to 8 | min 1 | full 4 | split no
+
+NOTE batch #175 signup | 3..eight | min:one full:5 | consec=yes
+WANT from 3 to 8 | min 1 | full 5 | split no
+GOT  from 3 to 8 | min 1 | full 5 | split yes
+
+NOTE literally only slot 4 works for rack #8 today
+WANT from 4 to 4 | min ? | full ? | split ?
+GOT  from 4 to ? | min ? | full ? | split ?
+
+NOTE I can be there 6 to 8 inclusive only, lift issues. 1 for bare bones version and another one to complete. Can come and go between slots.
+WANT from 6 to 8 | min 1 | full 2 | split yes
+GOT  from 6 to 8 | min 1 | full 1 | split yes
+
+NOTE Got a plumber at home till end of 4. Then free thru eight latest. Need 4 hrs to clear backlog, 3 to get urgent bit done. Scatter away!
+WANT from 5 to 8 | min 3 | full 4 | split yes
+GOT  from 5 to 8 | min 3 | full 4 | split no
+
+NOTE Everything except slot 1 and slot 9 is open for us. 2 back-to-back gives a preliminary spectrum, 4 back-to-back gives the complete one.
+WANT from 2 to 8 | min 2 | full 4 | split no
+GOT  from 1 to 9 | min 2 | full 1 | split no
+
+NOTE for run #209, one hr gets rough numbers and two extra gets everything
+WANT from ? to ? | min 1 | full 3 | split ?
+GOT  from ? to ? | min 1 | full ? | split ?
+
+NOTE one hour is enough for one row, 2 for all rows combined. Will send travel details later.
+WANT from ? to ? | min 1 | full 2 | split ?
+GOT  from ? to ? | min 1 | full 2 | split no
+

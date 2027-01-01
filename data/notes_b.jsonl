@@ -1,0 +1,300 @@
+{"t": "slots [a] thru [b] only, [m] = taster, [f] = the lot, chop it up idc", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "rig [x] crew avail [a]-[b], bare min [m] hrs for rough scan, [f] for full dataset, gaps totally fine", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "hey ya'll team [x] needs [m] for a quick look or [f] to run all [X] samples, open [a] to [b] incl, split em however", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "frm the [a:ord] slot up thru the [b:ord] pls. [m] gets us prelim numbers, [f] gets everything. non consec is chill", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "batch [X] sign up: slots [a], [a+1], [b] only | min [m] partial / [f] full | ok to break up", "has": "abmfs", "s": "yes", "when": "b-a==2"}
+{"t": "cant touch anything before [a] and out after [b], [m] hrs for a smoke test, [f] hrs for complete sweep, dont care bout gaps", "has": "abmfs", "s": "yes", "when": "a>1 and b>a and f>m"}
+{"t": "hello, for lab [X] we can using slot [a] to [b] inclusive, minimum [m] hour for small result and [f] hour for full result, separate slots is okay", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "yo bench [x] here, only free after slot [a-1] til [b] incl. [m] = scrap run, [f] = whole shebang, scatter em idrc", "has": "abmfs", "s": "yes", "when": "a>1 and b>a and f>m"}
+{"t": "bio group (tray [x]): avail [a]..[b], need [m] lim / [f] full, piecemeal works", "has": "abmfs", "s": "yes", "when": "b>a"}
+{"t": "sry messy msg!! [a] to [b] works for us (not [b+1]!), [m] bare bones or [f] full monty, not fussed if split mate", "has": "abmfs", "s": "yes", "when": "b>a and b<9 and f>m"}
+{"t": "ticket #[X] - slots [a], [a+1] & [b] only, [m] hrs = lite check, [f] hrs = full job, can split em", "has": "abmfs", "s": "yes", "when": "b-a==2 and f>m"}
+{"t": "we got [X] vials from cryo [x]. window [a]-[b], [m] for pilot + [f-m] extra for the whole set, pauses in between r fine", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "earliest [a], latest [b]. [m] = mini, [f] = full. slice n dice however u need", "has": "abmfs", "s": "yes", "when": "f>m"}
+{"t": "hi pls kindly note optics team avail frm slot [a] till slot [b] inclusive. [m] is sufficient for basic data, [f] for complete data, breaks between hrs no problem", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "cleanroom [X] prep done by [a] so [a] thru [b] works, gotta wrap before [b+1]. [m] for a peek, [f] for all of it. apart is fine", "has": "abmfs", "s": "yes", "when": "b>a and b<9 and f>m"}
+{"t": "slots [a], [a+1], [b-1], [b] only (group [x]). [m] = rough pass, [f] = proper run, doesnt gotta touch", "has": "abmfs", "s": "yes", "when": "b-a==3 and f>m"}
+{"t": "chem crew on probe [x]: open [a]..[b], [m] min (partial), [f] (complete), can hop on and off", "has": "abmfs", "s": "yes", "when": "b>a"}
+{"t": "reckon we can start at [a] and go up thru [b], [m] gets a bit of a taster, [f] gets the full lot, no worries if u break it up cheers", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "v[x] calib ([X]mV): need [m] for baseline, [f] for total calibration, usable [a]-[b], non-consec ok", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "cant use 1 thru [a-1] bc class, good [a] thru [b] tho. [m] = tiny sample, [f] = full batch, spread em out np", "has": "abmfs", "s": "yes", "when": "a>2 and b>a and f>m"}
+{"t": "entry #[X] | first:[a] last:[b] | min:[m] full:[f] | split:yes", "has": "abmfs", "s": "yes"}
+{"t": "hey for run [X] we availble [a] to [b] incl, atleast [m] for partial, [f] for whole thing, fine to chunk it up", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "nmr bay [x]: nothing before the [a:ord] slot, nothing after the [b:ord]. [m] = stub, [f] = entire sweep, disjoint ok", "has": "abmfs", "s": "yes", "when": "a>1 and b<9 and b>a and f>m"}
+{"t": "for lab [X], slots [a]-[b] good lah, [m] hr can get partial already, [f] hr for everything, split also can", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "yo laser [x] aligns quick so we can pause btwn slots! open [a] thru [b], [m] = quick n dirty, [f] = 100% done", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "last wk took [x] hrs but today [m] is enuf for prelim and [f] for full. free [a] to [b] incl, no need to be b2b", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "sensor [x] test at [X]Hz: only [a], [a+1] or [b] work for us. [m] bare min, [f] full run, gaps r totally cool", "has": "abmfs", "s": "yes", "when": "b-a==2 and f>m"}
+{"t": "hi we are free starting slot [a] and must finish before [b+1]. need [m] for limited check, [f] for full check, it is ok if separated", "has": "abmfs", "s": "yes", "when": "b>a and b<9 and f>m"}
+{"t": "sign-up room [X]: earliest usable [a], cutoff [b], [m] = sliver, [f] = full scan, apart = ok", "has": "abmfs", "s": "yes", "when": "f>m"}
+{"t": "unit [x] folks: we can limp by on [m] (partial) or do the whole thing in [f], slots [a]-[b], sprinkle em around idc", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "gpu node [x] ([X]GB job) - avail [a] thru [b], [m] = demo, [f] = full train, okay to interrupt between hrs", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "sry late! slot [a] to [b] inclusive works, cant do [a-1] or earlier. [m] min for rough, [f] for complete, broken up is fine w us", "has": "abmfs", "s": "yes", "when": "a>1 and b>a and f>m"}
+{"t": "port [X] check: slots [a], [a+1], [a+2], [b-1], [b] only. [m] for basic, [f] for all, non consec fine", "has": "abmfs", "s": "yes", "when": "b-a==4 and f>m"}
+{"t": "all or nothing for batch [X] — gotta get [f] hrs (no partial), slots [a]-[b], can split em across gaps np", "has": "abmfs", "s": "yes", "when": "b>a and m==f and f>1"}
+{"t": "hey team [x] here, open frm the very first slot up thru [b]. [m] = skim, [f] = complete run, gaps ok!", "has": "abmfs", "s": "yes", "when": "a==1 and b>1 and f>m"}
+{"t": "free from [a] til end of day (last slot!), [m] gets rough numbers, [f] gets full data, chop it wherever", "has": "abmfs", "s": "yes", "when": "b==9 and a<9 and f>m"}
+{"t": "autoclave rack #[x]: avail [a]..[b], need [m] for draft + [f-m] more for final/full, does not need continuity", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "plz book us btwn [a] and [b] incl (NOT [b+1]!), [m] = trial, [f] = full batch, can split np thnx", "has": "abmfs", "s": "yes", "when": "b>a and b<9 and f>m"}
+{"t": "mass spec [x] ([X] deg): start [a], end [b], limited=[m], complete=[f], apart is fine", "has": "abmfs", "s": "yes"}
+{"t": "we got [X] slides on tray [x], earliest [a] latest [b], [m] = half-baked check, [f] = proper full scan, dont need em touching", "has": "abmfs", "s": "yes", "when": "f>m"}
+{"t": "good day, our group [x] can take slots after [a-1] up to [b] inclusive. [m] hrs is minimum for partial output, [f] hrs for full output. non-consecutive is acceptable", "has": "abmfs", "s": "yes", "when": "a>1 and b>a and f>m"}
+{"t": "tbh [m] gets us something usable, [f] finishes the whole lot. slots [a]-[b] only, idc if there r gaps", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "channel [x] test: [a] thru [b] incl, [m] bare min / [f] full, pauseable btwn hrs", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "yo wind tunnel crew (box [x], [X] rpm): avail [a] to [b], [m] = sanity check, [f] = whole sweep, separate slots totally fine", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "only slots [a]/[a+1]/[b-1]/[b] work for bench [x]. [m] for small test, [f] for everything, no continuity needed", "has": "abmfs", "s": "yes", "when": "b-a==3 and f>m"}
+{"t": "fyi [X] samples queued on rig [x] - open [a]..[b], [m] partial ok, [f] complete, u can break em up", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "floor [x] bio crew: cant do before the [a:ord] slot, nothing after the [b:ord], [m] min for prelim, [f] for full dataset, split is chill", "has": "abmfs", "s": "yes", "when": "a>1 and b<9 and b>a and f>m"}
+{"t": "hi there, [m] hrs for a quick pass or [f] hrs for the whole deal, free [a] thru [b] (not [b+1] onward), bit by bit works grand", "has": "abmfs", "s": "yes", "when": "b>a and b<9 and f>m"}
+{"t": "run #[X] (ver [x]): usable [a]-[b], floor=[m] (limited), full=[f], can split across day", "has": "abmfs", "s": "yes", "when": "b>a"}
+{"t": "we only need 1 hr for a quick peek, [f] hrs for full run. slots [a] to [b] incl, gaps r fine!", "has": "abmfs", "s": "yes", "when": "b>a and m==1 and f>1"}
+{"t": "cryo team (ext [X]): start at [a] earliest, last slot [b], [m] = partial, [f] = total, not picky bout touching", "has": "abmfs", "s": "yes", "when": "f>m"}
+{"t": "sem [x] signup: slots [a], [a+1], [b] only. [m] = bare minimum, [f] = complete set. break it up however u want", "has": "abmfs", "s": "yes", "when": "b-a==2 and f>m"}
+{"t": "sry for typos, on phone: availble [a] thru [b], need [m] for roughh result, [f] for full, seperate slots ok", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "after the [a-1:ord] slot til the [b:ord] slot works for team [x]. [m] = preview, [f] = full sweep. doesnt have to be back2back", "has": "abmfs", "s": "yes", "when": "a>1 and b>a and f>m"}
+{"t": "sequencer bay [x] ([X]bp): [a]-[b], [m] for small batch / [f] for entire batch, gaps ok", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "please book us any slots in [a] to [b] inclusive, we need [m] hrs minimum for partial and [f] hrs for all data, can be non consecutive", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "got [X] chips in box [x], can only do [a], [a+1], [b-1] or [b], [m] = quick check, [f] = full test, apart is fine", "has": "abmfs", "s": "yes", "when": "b-a==3 and f>m"}
+{"t": "spectro crew: open frm [a] onward til [b] max, [m] = lite, [f] = full, slice em up if needed", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "yo [a]..[b] works, gotta be out before the [b+1:ord] slot bc lab [X] mtg. [m] bare min, [f] full run, can split", "has": "abmfs", "s": "yes", "when": "b>a and b<9 and f>m"}
+{"t": "form [X] / group [x]: usable=[a]-[b], min=[m], full=[f], consecutive=no", "has": "abmfs", "s": "yes", "when": "b>a"}
+{"t": "cant use [a-1] or earlier, cutoff is [b]. [m] gets a partial, [f-m] extra finishes the lot, ok to have breaks btwn slots", "has": "abmfs", "s": "yes", "when": "a>1 and b>a and f>m"}
+{"t": "hii optics bench [x] here!! free [a] thru [b] incl, [m] = taster, [f] = everything, spread em wherever np", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "fixin to run [X] plates from rack [x]: [a] to [b] works, [m] hrs bare bones or [f] hrs for the whole deal, ya'll can break it up", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "salut, for rig [x] we r availble [a] thru [b] incl, [m] hrs for a small pass and [f] hrs for the whole thing, ok to have gaps btwn slots", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "cleanroom [X] batch: slots [a]-[b], [m] = partial / [f] = full, no need for continuous block", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "for probe [x], we are good from slot [a] until [b] inclusive. [m] is enough for basic run, [f] for complete run, separate hrs fine", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "yoo slots [a], [a+1], [b] only for team [x]. need [m] min (rough), [f] full, chop em up idc", "has": "abmfs", "s": "yes", "when": "b-a==2 and f>m"}
+{"t": "calib #[X] on node [x]: earliest [a], nothing after [b]. [m] = small pass, [f] = complete pass. gaps totally fine", "has": "abmfs", "s": "yes", "when": "b<9 and f>m"}
+{"t": "not avail [b+1] thru 9, good from [a] thru [b]. [m] for pilot, [f] for full job, doesnt gotta be in a row", "has": "abmfs", "s": "yes", "when": "b>a and b<8 and f>m"}
+{"t": "hey folks tray [x] needs [m] hrs (lim) or [f] hrs (all), open [a]..[b], split is fine w us", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "microscope [x] ([X]x lens): avail [a]-[b], [m] = quick glance, [f] = entire scan, can pause in between", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "hello team, please put us anywhere in [a] to [b] incl, we want [f] for full work tho [m] is ok for small work, separate slots no issue", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "unit [x] signup: [a] thru [b] only, [m] = baseline, [f] = full monty, can split em np cheers", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "the [a:ord] to [b:ord] slot incl (group [x], [X]mL batch). [m] min for partial, [f] for complete, non-consec ok", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "tbh any split is chill for bench [x]. free [a]-[b], [m] for a sliver, [f] for all of it", "has": "abmfs", "s": "yes", "when": "b>a and f>m"}
+{"t": "one go pls! slots [a] thru [b] only, [m] = taster, [f] = the lot, zero gaps", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "cryo rig [x] cant pause midway so b2b only. open [a]-[b], [m] bare min (partial), [f] full run", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "team [x] ([X] samples): avail [a] to [b] incl, need [m] for rough pass or [f] for complete, gotta be straight thru", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "slots [a], [a+1], [b] only (bench [x]). [m] = quick check, [f] = whole thing, pls dont split us", "has": "abmfs", "s": "no", "when": "b-a==2 and f>m"}
+{"t": "hi pls kindly book lab [X] from slot [a] until [b] inclusive. minimum [m] hr for partial data, [f] hr for full data, must be consecutive without break", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "yo optics crew on unit [x]: cant start before [a], last usable is [b]. [m] = prelim, [f] = everything. all in one sitting!", "has": "abmfs", "s": "no", "when": "a>1 and b>a and f>m"}
+{"t": "batch #[X] signup | [a]..[b] | min:[m] full:[f] | consec=yes", "has": "abmfs", "s": "no", "when": "b>a"}
+{"t": "after slot [a-1] up thru [b] works for tray [x], [m] gets a smoke test + [f-m] more gets the full set, slots must touch", "has": "abmfs", "s": "no", "when": "a>1 and b>a and f>m"}
+{"t": "sry rush msg - nmr [x] ([X]K): [a]-[b] incl, [m] partial / [f] full, cant have any gaps bc sample thaws", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "reckon we need [m] for a bare bones run or [f] for the full monty, open [a] to [b] (not [b+1]!), has to be unbroken cheers", "has": "abmfs", "s": "no", "when": "b>a and b<9 and f>m"}
+{"t": "ticket [X] / group [x]: earliest [a], cutoff [b], [m] lim, [f] complete, solid block only", "has": "abmfs", "s": "no"}
+{"t": "hey y'all [a], [a+1], [b-1], [b] r the only slots we got. [m] hrs for a small run, [f] hrs for all of it, keep em glued together pls", "has": "abmfs", "s": "no", "when": "b-a==3 and f>m"}
+{"t": "once laser [x] warms up we cant stop! usable [a]..[b], [m] = pilot, [f] = entire sweep, no splitting", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "hello, for port [X] we are available [a] thru [b] incl. [m] is enough for basic output, [f] for total output. must be one after another no gap", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "probe [X] v[x]: avail from the [a:ord] to the [b:ord] slot, [m] min / [f] full, back to back only", "has": "abmfs", "s": "no", "when": "b>a"}
+{"t": "last wk we did [x] hrs on lab [X] — today need [m] bare min, [f] full dataset, window [a]-[b], single stretch plz", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "only [a] & [b] work for rack [x]. [m] = quick glance, [f] = full scan, gotta touch", "has": "abmfs", "s": "no", "when": "b-a==1 and f>m"}
+{"t": "gpu node [x] ([X]GB): cant do 1 thru [a-1], good [a] to [b] incl, [m] = mini, [f] = full train, contiguous pls", "has": "abmfs", "s": "no", "when": "a>2 and b>a and f>m"}
+{"t": "bio lab [X] signup: open frm slot 1 up thru [b], [m] for rough, [f] for complete, unbroken block only", "has": "abmfs", "s": "no", "when": "a==1 and b>1 and f>m"}
+{"t": "free from [a] til close (slot 9), need [m] for partial + [f-m] extra for whole lot, no breaks btwn hrs!", "has": "abmfs", "s": "no", "when": "b==9 and a<9 and f>m"}
+{"t": "all or nothing on batch [X]: need all [f] hrs (no partial), slots [a]-[b], must be in a row", "has": "abmfs", "s": "no", "when": "b>a and m==f and f>1"}
+{"t": "sry typos im walkng: sltos [a] thru [b] incl, [m] for small test, [f] for full, must be consecutve no gaps", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "mass spec bay [x]: nothing before the [a:ord] slot, nothing after the [b:ord], [m] = stub, [f] = full job, one chunk only", "has": "abmfs", "s": "no", "when": "a>1 and b<9 and b>a and f>m"}
+{"t": "for lab [X], slots [a]-[b] only lah, min [m] for partial, [f] for full, cannot split must join together", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "chem crew (box [x]): gotta finish before [b+1], starting [a]. [m] = baseline, [f] = whole shebang, straight shot pls", "has": "abmfs", "s": "no", "when": "b>a and b<9 and f>m"}
+{"t": "entry #[X] - [a]..[b] - lim=[m], full=[f] - b2b required", "has": "abmfs", "s": "no", "when": "b>a"}
+{"t": "wind tunnel [x] ([X] rpm): slots [a], [a+1], [a+2], [b-1], [b] only. [m] for trial, [f] for full sweep, continuous only", "has": "abmfs", "s": "no", "when": "b-a==4 and f>m"}
+{"t": "hi team, we can start after [a-1] and go til [b] inclusive. [m] hrs minimum for limited result, [f] hrs for complete result, please no interruption between slots", "has": "abmfs", "s": "no", "when": "a>1 and b>a and f>m"}
+{"t": "yo cleanroom [X] prep means we cant pause! open [a]-[b], [m] = scrap, [f] = all of it, back2back", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "sensor [x] calib at [X]mV: earliest [a], latest [b]. [m] = skim, [f] = total. chained together no breaks", "has": "abmfs", "s": "no", "when": "f>m"}
+{"t": "just 1 hr gets us a sanity check, [f] hrs gets the lot. slots [a] thru [b] incl, gotta be consecutive", "has": "abmfs", "s": "no", "when": "b>a and m==1 and f>1"}
+{"t": "autoclave [x]: [a] to [b] incl (NOT [b+1]!), [m] bare min, [f] full batch, pls keep em in a row", "has": "abmfs", "s": "no", "when": "b>a and b<9 and f>m"}
+{"t": "microscope room [X] (tray [x]): only [a], [a+1] or [b] work. [m] = tiny sample, [f] = full dataset, cant break it up", "has": "abmfs", "s": "no", "when": "b-a==2 and f>m"}
+{"t": "dear coordinator, group [x] needs [m] hrs for partial or [f] hrs for full, usable window [a] to [b] inclusive, must be continuous block", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "sequencer node [x]: cant touch [b+1] thru 9, good [a] thru [b]. [m] = lite, [f] = full, zero gaps allowed", "has": "abmfs", "s": "no", "when": "b>a and b<8 and f>m"}
+{"t": "hey folks bench [x] here, avail [a]-[b], [m] gets rough numbers, [f] gets 100% done, all together pls no split", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "run #[X] on channel [x]: first:[a] last:[b] | partial:[m] full:[f] | split:no", "has": "abmfs", "s": "no"}
+{"t": "cant do the [a-1:ord] or earlier, cutoff is the [b:ord] slot. [m] = demo, [f] = proper run, one solid block thx", "has": "abmfs", "s": "no", "when": "a>1 and b>a and f>m"}
+{"t": "spectro crew ([X] slides): open [a]..[b], need [m] for preview + [f-m] extra to finish everything, must touch!", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "sem bay [x] - slots [a]/[a+1]/[b-1]/[b] only, [m] min (rough), [f] full, uninterrupted pls", "has": "abmfs", "s": "no", "when": "b-a==3 and f>m"}
+{"t": "ya'll pls dont break us up! rig [x] open [a] thru [b] incl, [m] bare min, [f] whole deal, straight thru", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "hi we are free from slot [a] and must stop before the [b+1:ord] slot. [m] for basic run, [f] for complete run, consecutive slots required", "has": "abmfs", "s": "no", "when": "b>a and b<9 and f>m"}
+{"t": "got [X] vials on floor [x], usable [a]-[b], [m] = half-baked / prelim, [f] = full calibration, one go only", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "unit [X] (ver [x]): [a] to [b] incl, [m] = sliver, [f] = full monty, no gaps mate cheers", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "form [X]: start [a], end [b], fewest for limited=[m], full=[f], contiguous=yes", "has": "abmfs", "s": "no"}
+{"t": "yo cryo [x] drifts if we stop so b2b only!! slots [a] thru [b], [m] gets something usable, [f] finishes the lot", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "cant use anything before [a], out after [b]. [m] = quick n dirty, [f] = complete sweep, single chunk plz", "has": "abmfs", "s": "no", "when": "a>1 and b>a and f>m"}
+{"t": "team [x] signing up for [a], [a+1], [b] only. [m] partial ok, [f] total, must be back to back", "has": "abmfs", "s": "no", "when": "b-a==2 and f>m"}
+{"t": "hello, kindly schedule bench [x] between [a] and [b] inclusive. [m] hrs minimum for limited, [f] hrs for complete, no gap between hours pls", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "laser lab [X] (probe [x]): [a]-[b] works, [m] = draft, [f] = final/full, gotta be consecutive no breaks", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "sry messy - slots [a] and [b] only for box [x], [m] hr bare min, [f] hrs full, need em touching", "has": "abmfs", "s": "no", "when": "b-a==1 and f>m"}
+{"t": "we can limp by on [m] (limited) or nail everything in [f]. avail [a]..[b] (cant do [a-1]!), one continuous stretch", "has": "abmfs", "s": "no", "when": "a>1 and b>a and f>m"}
+{"t": "rack #[x] / [X]Hz sweep: earliest [a], last usable [b], [m] = taster, [f] = entire batch, dont split", "has": "abmfs", "s": "no", "when": "f>m"}
+{"t": "hey grad crew (ext [X]): open [a] thru [b] incl, [m] = rough pass, [f] = complete run, all in one go thx", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "for tray [x], available since slot [a] until [b] inclusive. [m] for small sample, [f] for all [X] samples, must be unbroken", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "optics bay [x]: after [a-1] til [b] incl, [m] min / [f] full, zero gaps!", "has": "abmfs", "s": "no", "when": "a>1 and b>a"}
+{"t": "fixin to do batch [X] on node [x], slots [a]-[b] only, [m] bare bones, [f] whole lot, straight through no pauses", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "nmr [x]: gotta wrap before [b+1], earliest [a]. [m] = smoke test, [f] = full scan, consec only", "has": "abmfs", "s": "no", "when": "b<9 and f>m"}
+{"t": "entry [X] | group [x] | [a]->[b] | [m] partial / [f] full | no splitting", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "hii bio crew here, [a] to [b] incl works for us (not [b+1] onward). [m] for a quick look, [f] for the whole thing, b2b plz", "has": "abmfs", "s": "no", "when": "b>a and b<9 and f>m"}
+{"t": "need [m] for a partial run + [f-m] more for the complete run. slots [a], [a+1], [b-1], [b] only, cant pause midway", "has": "abmfs", "s": "no", "when": "b-a==3 and f>m"}
+{"t": "cleanroom [X] (rig [x]): open from the [a:ord] thru the [b:ord] slot, [m] = baseline, [f] = complete dataset, in a row pls", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "pls no gaps for channel [x]!! usable [a]-[b], [m] bare min, [f] full run, has to be one sitting", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "last wk took [x] hrs, this wk [f] hrs gets the full sweep (no partial, all or nothing). avail [a] thru [b], must touch", "has": "abmfs", "s": "no", "when": "b>a and m==f and f>1"}
+{"t": "hi there, team [x] can do [a] to [b] inclusive, [m] hrs for a tiny sample or [f] hrs for the whole lot, gotta be back to back cheers", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "sequencer [x] ([X]bp run): earliest [a], nothing after [b], [m] = mini, [f] = full, solid chunk only", "has": "abmfs", "s": "no", "when": "b<9 and f>m"}
+{"t": "tbh we cant break up probe [x] runs, so consec only. [a]..[b], [m] = quick pass, [f] = 100% done", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "wind tunnel [X] signup: slots [a], [a+1], [b] only, [m] = prelim / [f] = complete, glued together pls", "has": "abmfs", "s": "no", "when": "b-a==2 and f>m"}
+{"t": "please book group [x] frm [a] till [b] inclusive, we need atleast [m] for limited data and [f] for full data, cannot be separated", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "gpu [x] ([X] cores): open [a]-[b], [m] = trial, [f] = full train, uninterrupted stretch only", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "sry late signup! cant do before [a], cutoff [b]. [m] = stub, [f] = entire job, b2b only thnx", "has": "abmfs", "s": "no", "when": "a>1 and f>m"}
+{"t": "mass spec [x]: [a] thru [b] incl, [m] for partial, [f] for everything, no breaks between slots!", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "floor [x] crew (batch [X]): avail [a]..[b], [m] = floor (limited), [f] = total, straight thru pls", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "slot [a] to [b] inclusive for bench [x], [m] gets rough check, [f] gets complete calibration, must be contiguous", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "yo rig [x] needs one unbroken run! open [a]-[b], [m] = bare minimum, [f] = full batch", "has": "abmfs", "s": "no", "when": "b>a and f>m"}
+{"t": "update on rig [x]: actually u can chop it up now, gaps r totally fine", "has": "s", "s": "yes"}
+{"t": "nvm bout needing b2b earlier! bench [x] can pause btwn hrs so apart is cool", "has": "s", "s": "yes"}
+{"t": "quick change for ticket #[X] — we dont need em touching anymore, split is ok", "has": "s", "s": "yes"}
+{"t": "hi sry to bother, kindly update team [x]: non-consecutive slots are now okay for us", "has": "s", "s": "yes"}
+{"t": "scratch the no-gaps rule on batch [X], turns out we can break it up np", "has": "s", "s": "yes"}
+{"t": "fyi laser [x] holds calib now so u can scatter our slots idc", "has": "s", "s": "yes"}
+{"t": "edit: not fussed bout consecutive anymore mate, piecemeal works grand for unit [x]", "has": "s", "s": "yes"}
+{"t": "update batch [X]: start moved from [x] to [a], and btw splitting slots is fine now", "has": "as", "s": "yes"}
+{"t": "sry typo on entry #[X]! cant start before [a] (ignore [x]), also gaps r ok now", "has": "as", "s": "yes", "when": "a>1"}
+{"t": "quick fix for lab [X]: latest usable slot is [b] not [x], and u can break us up np", "has": "bs", "s": "yes"}
+{"t": "edit lab [X] — gotta stop before [b+1] now (was [x]), plus apart is totally fine", "has": "bs", "s": "yes", "when": "b<9"}
+{"t": "nvm on probe [X], bare min for partial dropped from [x] to [m], and non-consec is chill now", "has": "ms", "s": "yes"}
+{"t": "update: [m] hrs is enuf for a quick taster now (scratch [x]), also ok to chop it up", "has": "ms", "s": "yes"}
+{"t": "correction for run #[X]: full batch needs [f] hrs instead of [x], and gaps btwn hrs r ok now", "has": "fs", "s": "yes"}
+{"t": "fyi full sweep bumped to [f] (used to be [x]), tho we dont gotta be back2back anymore", "has": "fs", "s": "yes"}
+{"t": "update on cryo [x]: scratch earlier, we actually need one go only — zero gaps pls", "has": "s", "s": "no"}
+{"t": "oops forgot sample thaws!! pls make team [x] back to back only, cant split us", "has": "s", "s": "no"}
+{"t": "quick change ticket #[X] — gotta touch now, no breaks btwn slots", "has": "s", "s": "no"}
+{"t": "hello pls amend lab [X]: slots must be consecutive now, cannot be separated", "has": "s", "s": "no"}
+{"t": "nvm bout apart being ok, bench [x] needs a solid unbroken block now sry!", "has": "s", "s": "no"}
+{"t": "fyi batch [X] changed: straight thru only, pls dont break it up", "has": "s", "s": "no"}
+{"t": "edit unit [x]: actually has to be one continuous stretch cheers, no splitting", "has": "s", "s": "no"}
+{"t": "update run #[X]: earliest slot shifted from [x] to [a], and gotta be b2b now", "has": "as", "s": "no"}
+{"t": "sry change of plans on batch [X] — only free after [a-1] now (ignore [x]), plus zero gaps allowed", "has": "as", "s": "no", "when": "a>1"}
+{"t": "edit on rack #[X]: cutoff moved to [b] (ignore [x]), and slots must touch now", "has": "bs", "s": "no"}
+{"t": "fyi lab [X] out after the [b:ord] slot now (was [x]), also needs to be one go pls", "has": "bs", "s": "no"}
+{"t": "correction for sensor [X]: fewest for partial is [m] now (used to be [x]), and consec only!", "has": "ms", "s": "no"}
+{"t": "nvm — need atleast [m] for rough scan now not [x], plus cant pause midway", "has": "ms", "s": "no"}
+{"t": "update batch [X]: full dataset is [f] hrs now instead of [x], must be back2back", "has": "fs", "s": "no"}
+{"t": "oops full run takes [f] hrs not [x] on ticket #[X], and pls keep em glued together", "has": "fs", "s": "no"}
+{"t": "update: earliest we can start is [a] now, used to be [x]", "has": "a", "s": null}
+{"t": "sry typo on form [X] — start slot is [a], ignore the [x] i wrote", "has": "a", "s": null}
+{"t": "fyi bio crew (batch [X]) cant hop on before [a] anymore (shifted from [x])", "has": "a", "s": null, "when": "a>1"}
+{"t": "nvm, prep takes longer so only free after slot [a-1] now, not [x]", "has": "a", "s": null, "when": "a>1"}
+{"t": "hi kindly change bench [X] first usable slot from [x] to the [a:ord] slot pls", "has": "a", "s": null}
+{"t": "quick edit for optics crew: open from [a] onward now, scratch [x]", "has": "a", "s": null}
+{"t": "oops meant [a] as our earliest slot (not [x]), rest of entry #[X] stays same", "has": "a", "s": null}
+{"t": "update: latest usable slot is [b] now, was [x]", "has": "b", "s": null}
+{"t": "scratch [x] on ticket #[X] — nothing after slot [b] works anymore", "has": "b", "s": null, "when": "b<9"}
+{"t": "fyi chem crew gotta wrap before [b+1] now (used to be [x])", "has": "b", "s": null, "when": "b<9"}
+{"t": "sry meeting moved! cutoff for cryo crew (run [X]) is [b] incl, ignore [x]", "has": "b", "s": null}
+{"t": "please amend lab [X]: last slot we can take is now the [b:ord] instead of [x]", "has": "b", "s": null}
+{"t": "edit tray [X] — cant do [b+1] or later anymore, old cutoff [x] is dead", "has": "b", "s": null, "when": "b<9"}
+{"t": "nvm on [x], latest we can stay on machine is slot [b] now thx", "has": "b", "s": null}
+{"t": "update: bare min for a partial run is [m] now, not [x]", "has": "m", "s": null}
+{"t": "oops meant [m] for the limited/taster run on form [X] (ignore [x])", "has": "m", "s": null}
+{"t": "fyi batch [X] minimum for prelim bumped from [x] to [m] hrs", "has": "m", "s": null}
+{"t": "scratch the [x] — we can limp by on [m] for a rough check now", "has": "m", "s": null}
+{"t": "hello kindly update probe [X]: fewest slots for small result is now [m] instead of [x]", "has": "m", "s": null}
+{"t": "edit entry #[X]: min partial changed to [m] (old val [x])", "has": "m", "s": null}
+{"t": "quick tweak: [m] is enough for a smoke test now, used to need [x]", "has": "m", "s": null}
+{"t": "update: full run is [f] hrs now, was [x]", "has": "f", "s": null}
+{"t": "sry typo — need [f] for the whole lot on cleanroom [X], not [x]", "has": "f", "s": null}
+{"t": "fyi added [X] more samples so complete sweep is [f] now (scratch [x])", "has": "f", "s": null}
+{"t": "nvm on [x], full dataset only needs [f] hrs now for unit [X]", "has": "f", "s": null}
+{"t": "please update lab [X]: slots for complete result changed from [x] to [f]", "has": "f", "s": null}
+{"t": "correction on ticket #[X]: full calibration = [f] (used to be [x])", "has": "f", "s": null}
+{"t": "actually [f] gets us 100% done on rack #[X], ignore the [x] from earlier", "has": "f", "s": null}
+{"t": "update on window for run [X]: only slots [a] thru [b] work now (ignore old [x])", "has": "ab", "s": null, "when": "b>a"}
+{"t": "sry schedule shifted! new avail for batch [X] is [a]-[b] incl", "has": "ab", "s": null, "when": "b>a"}
+{"t": "nvm earlier slots — team [x] can only do [a], [a+1], [b] now", "has": "ab", "s": null, "when": "b-a==2"}
+{"t": "edit lab [X]: cant start before [a] and out after [b] now (scratch old [x])", "has": "ab", "s": null, "when": "a>1 and b>a"}
+{"t": "fyi our window changed to the [a:ord] thru [b:ord] slots for probe [x]", "has": "ab", "s": null, "when": "b>a"}
+{"t": "correction entry #[X]: open after slot [a-1] and gotta finish before [b+1] now, not [x]", "has": "ab", "s": null, "when": "a>1 and b<9 and b>a"}
+{"t": "update counts for batch [X]: [m] = taster, [f] = full lot now (was [x])", "has": "mf", "s": null, "when": "f>m"}
+{"t": "nvm! new numbers for run #[X]: bare min [m] partial, [f] complete", "has": "mf", "s": null, "when": "f>m"}
+{"t": "sry messed up hours on rig [x] — need [m] for rough pass + [f-m] more for full", "has": "mf", "s": null, "when": "f>m"}
+{"t": "edit chem crew: changed to [m] min / [f] full (ignore [x] from before)", "has": "mf", "s": null}
+{"t": "fyi all or nothing now for batch [X] — gotta get [f] hrs, no partial anymore (was [x])", "has": "mf", "s": null, "when": "m==f"}
+{"t": "kindly revise bench [x]: limited result needs [m] hrs and full result needs [f] hrs now", "has": "mf", "s": null, "when": "f>m"}
+{"t": "quick update unit [X]: start moved to [a] (not [x]) and min partial is now [m]", "has": "am", "s": null}
+{"t": "sry two tweaks for ticket #[X]: earliest is [a] now, and bare min for prelim is [m]", "has": "am", "s": null}
+{"t": "update sensor [X]: cutoff pushed to [b] (was [x]) and full sweep is now [f] hrs", "has": "bf", "s": null}
+{"t": "edit on lab [X] — gotta stop before [b+1] now, also complete run takes [f] not [x]", "has": "bf", "s": null, "when": "b<9"}
+{"t": "fyi latest usable slot is [b] now and we need [f] for the whole shebang (scratch [x])", "has": "bf", "s": null}
+{"t": "rig [x] avail [a] thru [b] incl, bare min [m] hrs for a rough pass, chop it up idc", "has": "abms", "s": "yes", "when": "b>a"}
+{"t": "yo team [x] ([X] samples): slots [a], [a+1], [b] only, need [m] for a quick taster, gaps r fine", "has": "abms", "s": "yes", "when": "b-a==2"}
+{"t": "hi lab [X] free frm the [a:ord] slot up thru the [b:ord] slot, atleast [m] hrs for partial data, separate slots ok", "has": "abms", "s": "yes", "when": "b>a"}
+{"t": "bench [x] signup: [a]-[b], full run takes [f] hrs, u can split em up np", "has": "abfs", "s": "yes", "when": "b>a"}
+{"t": "batch [X] on cryo [x]: open after [a-1] til [b] incl, whole lot needs [f] hrs, non-consec is chill", "has": "abfs", "s": "yes", "when": "a>1 and b>a"}
+{"t": "hey y'all slots [a], [a+1], [b-1], [b] work for tray [x], complete sweep is [f] hrs, scatter em however", "has": "abfs", "s": "yes", "when": "b-a==3"}
+{"t": "optics crew (unit [x]): earliest we can hop on is [a], [m] = taster, [f] = full lot, gaps totally fine", "has": "amfs", "s": "yes", "when": "f>m"}
+{"t": "cant start before [a] on probe [x] ([X]mV), need [m] for prelim + [f-m] extra for full, piecemeal works cheers", "has": "amfs", "s": "yes", "when": "a>1 and f>m"}
+{"t": "nothing after [b] for group [x], [m] bare min (partial), [f] complete dataset, apart is fine", "has": "bmfs", "s": "yes", "when": "b<9 and f>m"}
+{"t": "chem crew gotta stop before the [b+1:ord] slot, [m] = rough check, [f] = whole shebang, dont need em touching", "has": "bmfs", "s": "yes", "when": "b<9 and f>m"}
+{"t": "slots [a] thru [b] only for rack #[x], fine to break it up", "has": "abs", "s": "yes", "when": "b>a"}
+{"t": "nmr bay [x] ([X]K): avail [a]..[b], gaps r totally cool w us", "has": "abs", "s": "yes", "when": "b>a"}
+{"t": "for lab [X], only [a], [a+1], [b] work lah, split also can", "has": "abs", "s": "yes", "when": "b-a==2"}
+{"t": "hey folks open [a] to [b] incl (NOT [b+1]!), can pause btwn hrs", "has": "abs", "s": "yes", "when": "b>a and b<9"}
+{"t": "sensor [x] needs [m] for a quick glance or [f] for the full scan, non consec ok", "has": "mfs", "s": "yes", "when": "f>m"}
+{"t": "run #[X]: [m] = bare bones, [f] = full monty, slice n dice idc", "has": "mfs", "s": "yes", "when": "f>m"}
+{"t": "hello team, [m] hrs minimum for basic output and [f] hrs for complete output on node [x], separated slots are fine", "has": "mfs", "s": "yes", "when": "f>m"}
+{"t": "earliest slot for box [x] is [a], need [m] hrs for a smoke test, apart is chill", "has": "ams", "s": "yes"}
+{"t": "cutoff is [b] for laser [x] ([X]Hz), full calibration takes [f] hrs, ok to split", "has": "bfs", "s": "yes"}
+{"t": "bio crew free starting slot [a], no need to be back2back", "has": "as", "s": "yes"}
+{"t": "latest usable slot for tray [x] is [b], gaps r fine", "has": "bs", "s": "yes"}
+{"t": "cleanroom [X]: bare min for partial is [m] hrs, can break it up np", "has": "ms", "s": "yes"}
+{"t": "gpu [x] needs [f] hrs for the full train, disjoint slots work", "has": "fs", "s": "yes"}
+{"t": "btw for rig [x] u can chop our slots up however, we dont care bout gaps", "has": "s", "s": "yes"}
+{"t": "fyi team [x] (batch [X]) is totally fine w non-consecutive slots", "has": "s", "s": "yes"}
+{"t": "slots [a] thru [b] only for cryo [x], bare min [m] for partial, one go pls", "has": "abms", "s": "no", "when": "b>a"}
+{"t": "mass spec [x]: open [a]-[b] incl, [m] hrs gets us a sanity check, gotta be back to back", "has": "abms", "s": "no", "when": "b>a"}
+{"t": "hello, group [x] avail [a], [a+1], [b] only, minimum [m] hr for small test, must be continuous no gap", "has": "abms", "s": "no", "when": "b-a==2"}
+{"t": "sem bay [x] ([X] slides): window [a]..[b], full scan takes [f] hrs, zero gaps!", "has": "abfs", "s": "no", "when": "b>a"}
+{"t": "after [a-1] til [b] incl works for probe [x], complete batch is [f] hrs, cant split us", "has": "abfs", "s": "no", "when": "a>1 and b>a"}
+{"t": "sequencer [x] signup: [a] to [b] (not [b+1]!), whole dataset needs [f] hrs, b2b only", "has": "abfs", "s": "no", "when": "b>a and b<9"}
+{"t": "earliest we can start on rig [x] is [a], [m] = mini, [f] = full, straight thru pls", "has": "amfs", "s": "no", "when": "f>m"}
+{"t": "cant touch anything before the [a:ord] slot for bench [x], [m] for rough + [f-m] more for full, slots must touch", "has": "amfs", "s": "no", "when": "a>1 and f>m"}
+{"t": "cutoff is [b] for wind tunnel [x] ([X] rpm), [m] = pilot, [f] = entire sweep, solid block only", "has": "bmfs", "s": "no", "when": "f>m"}
+{"t": "gotta wrap before [b+1] on node [x], [m] bare min / [f] full run, no breaks btwn hrs", "has": "bmfs", "s": "no", "when": "b<9 and f>m"}
+{"t": "slots [a] thru [b] only for autoclave [x], gotta be consecutive", "has": "abs", "s": "no", "when": "b>a"}
+{"t": "team [x] ([X] vials): avail [a]-[b], pls dont break us up!", "has": "abs", "s": "no", "when": "b>a"}
+{"t": "only [a] and [b] work for rack #[x], need em glued together", "has": "abs", "s": "no", "when": "b-a==1"}
+{"t": "hi we are free from the [a:ord] slot til the [b:ord] slot inclusive, must be unbroken cheers", "has": "abs", "s": "no", "when": "b>a"}
+{"t": "microscope [x]: [m] = taster, [f] = the lot, one continuous sitting pls", "has": "mfs", "s": "no", "when": "f>m"}
+{"t": "batch [X] needs [m] for a stub or [f] for the whole deal, back2back only", "has": "mfs", "s": "no", "when": "f>m"}
+{"t": "for lab [X], [m] hrs is enough for limited run and [f] hrs for complete run, cannot pause midway", "has": "mfs", "s": "no", "when": "f>m"}
+{"t": "open starting [a] for channel [x], need [m] bare min for prelim, consec only", "has": "ams", "s": "no"}
+{"t": "out after slot [b] for optics [x], full sweep takes [f] hrs, zero gaps pls", "has": "bfs", "s": "no"}
+{"t": "cant start before [a] on tray [x], has to be one unbroken chunk", "has": "as", "s": "no", "when": "a>1"}
+{"t": "nothing after [b] works for unit [x], b2b required", "has": "bs", "s": "no", "when": "b<9"}
+{"t": "bare min for partial on sensor [x] is [m] hrs, slots must touch", "has": "ms", "s": "no"}
+{"t": "full dataset on gpu [x] ([X]GB) is [f] hrs, straight thru no breaks", "has": "fs", "s": "no"}
+{"t": "pls remember cryo [x] cant have any gaps — back to back only!", "has": "s", "s": "no"}
+{"t": "fyi for ticket #[X], our slots have to be consecutive, no splitting", "has": "s", "s": "no"}
+{"t": "rig [x] signup: slots [a] thru [b] incl, [m] = taster, [f] = full lot", "has": "abmf", "s": null, "when": "b>a and f>m"}
+{"t": "team [x] ([X] samples): avail [a]-[b], bare min [m] partial, [f] complete", "has": "abmf", "s": null, "when": "b>a and f>m"}
+{"t": "slots [a], [a+1], [b] only for bench [x] — [m] for rough pass, [f] for everything", "has": "abmf", "s": null, "when": "b-a==2 and f>m"}
+{"t": "hello, lab [X] can use [a] to [b] inclusive, need [m] hrs for small test and [f] hrs for full test", "has": "abmf", "s": null, "when": "b>a and f>m"}
+{"t": "entry #[X] | [a]..[b] | min:[m] full:[f]", "has": "abmf", "s": null, "when": "b>a"}
+{"t": "after [a-1] til [b] works for tray [x], [m] gets prelim + [f-m] more gets the whole thing", "has": "abmf", "s": null, "when": "a>1 and b>a and f>m"}
+{"t": "probe [x]: open [a] thru [b] (NOT [b+1]!), [m] = smoke test, [f] = full sweep", "has": "abmf", "s": null, "when": "b>a and b<9 and f>m"}
+{"t": "all or nothing for batch [X] — slots [a]-[b], need [f] hrs (no partial)", "has": "abmf", "s": null, "when": "b>a and m==f"}
+{"t": "sry rushed! [a], [a+1], [b-1], [b] only, [m] bare bones or [f] full monty cheers", "has": "abmf", "s": null, "when": "b-a==3 and f>m"}
+{"t": "unit [X] (v[x]): earliest [a], cutoff [b], [m] = lite, [f] = complete run", "has": "abmf", "s": null, "when": "f>m"}
+{"t": "slots [a] thru [b] only for laser [x], bare min [m] hrs for a partial check", "has": "abm", "s": null, "when": "b>a"}
+{"t": "nmr [x] open [a]-[b], can limp by on [m] hrs for a quick look", "has": "abm", "s": null, "when": "b>a"}
+{"t": "hi group [x] free from [a] to [b] incl, atleast [m] for rough data", "has": "abm", "s": null, "when": "b>a"}
+{"t": "chem crew avail [a]..[b], full calibration takes [f] hrs on box [x]", "has": "abf", "s": null, "when": "b>a"}
+{"t": "cleanroom [X] slots [a], [a+1], [b] only — complete run is [f] hrs", "has": "abf", "s": null, "when": "b-a==2"}
+{"t": "node [x] usable after [a-1] up thru [b], need [f] hrs for the whole dataset", "has": "abf", "s": null, "when": "a>1 and b>a"}
+{"t": "bio lab [X] signup: slots [a] thru [b] inclusive only", "has": "ab", "s": null, "when": "b>a"}
+{"t": "yo rig [x] only free [a], [a+1], [b-1], [b] today", "has": "ab", "s": null, "when": "b-a==3"}
+{"t": "ticket #[X] — cant start before [a], gotta finish before [b+1]", "has": "ab", "s": null, "when": "a>1 and b<9 and b>a"}
+{"t": "literally only slot [a] works for rack #[x] today", "has": "ab", "s": null, "when": "a==b"}
+{"t": "spectro [x] ([X]mL): [m] = sliver/partial, [f] = entire scan", "has": "mf", "s": null, "when": "f>m"}
+{"t": "team [x] needs [m] hrs bare min for prelim, [f] hrs for 100% done", "has": "mf", "s": null, "when": "f>m"}
+{"t": "for run #[X], [m] hrs gets rough numbers and [f-m] extra gets everything", "has": "mf", "s": null, "when": "f>m"}
+{"t": "fyi optics bench [x] cant touch anything before slot [a]", "has": "a", "s": null, "when": "a>1"}
+{"t": "just letting u know group [x] has a hard cutoff at slot [b] (nothing after)", "has": "b", "s": null, "when": "b<9"}

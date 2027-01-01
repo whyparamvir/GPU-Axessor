@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; connect-src 'self' blob: data:; img-src 'self' data:; form-action 'none'; base-uri 'none'">
+<meta name="color-scheme" content="light dark">
+<title>Reason Due: you only owe a reason if your claim pays you</title>
+<meta name="description" content="Three groups share one GPU. A late claim needs a reason only if believing it would help the group that makes it.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23ffd51f'/%3E%3Cpath d='M3 4h10v2H3zm0 3h10v2H3zm0 3h6v2H3z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#sheet">Skip to the schedule</a>
+<header class="top">
+  <h1>Reason Due</h1>
+  <p>Re-share one GPU when plans break. You only owe a reason if your claim helps you.</p>
+  <button id="reset" type="button">Reset to the brief</button>
+</header>
+
+<nav aria-label="Story steps"><ol id="rail" class="rail"></ol></nav>
+
+<main>
+  <div id="story" class="story"></div>
+  <div class="desk">
+    <div class="public">
+      <section id="sheet" class="sheet" tabindex="-1" aria-labelledby="sheet-h"></section>
+      <section id="notice" aria-labelledby="notice-h"></section>
+    </div>
+    <div class="private">
+      <section id="bench" aria-labelledby="bench-h" hidden></section>
+      <section id="device" class="device" aria-label="One group's own device"></section>
+    </div>
+  </div>
+
+  <div class="back">
+    <section id="record" class="wide" aria-labelledby="record-h"></section>
+    <section id="leak" aria-labelledby="leak-h"></section>
+    <section id="checks" aria-labelledby="checks-h"></section>
+    <section id="compare" aria-labelledby="compare-h"></section>
+    <section id="limits" aria-labelledby="limits-h">
+      <h2 id="limits-h">What this does not stop</h2>
+      <ul>
+        <li><b>Collusion.</b> Two groups can agree in private to back each other.</li>
+        <li><b>Spite.</b> A claim that only hurts others, and gains its maker nothing, is accepted. The cost is shown to everyone.</li>
+        <li><b>A lie sealed at the start.</b> Late claims are measured against the sealed rule. If that was false, so is the measure.</li>
+      </ul>
+      <p>The coordinator never sees a window or a reason. To check a claim, a steward sees that one group's sealed and claimed rules and replays the same offers, so the other groups still only accept or veto. Those extra answers can reveal a little more. Here all devices are simulated in this tab with made-up data. The idea of questioning only claims that help the claimant comes from <a href="https://arxiv.org/abs/1812.07312">Ceppi, Kash and Frongillo</a>.</p>
+    </section>
+  </div>
+</main>
+<div id="live" class="sr" aria-live="polite" aria-atomic="true"></div>
+<noscript><p class="story">This page needs JavaScript. All of it runs in your browser.</p></noscript>
+</body>
+</html>

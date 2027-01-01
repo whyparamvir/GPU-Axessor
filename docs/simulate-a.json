@@ -1,0 +1,14 @@
+{
+ "labs": 200,
+ "labsWhereLyingPays": 81,
+ "labsWhereLyingPaysGuarded": 0,
+ "lies": 14200,
+ "payingLies": 819,
+ "payingLiesMissed": 0,
+ "honest": 199,
+ "honestQuestioned": 35,
+ "bitsNegotiation": 3.1618068949465257,
+ "bitsPlanner": 5.392317422778832,
+ "offers": 10.099999999999994,
+ "mismatch": 0
+}

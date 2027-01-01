@@ -1,0 +1,700 @@
+{"t": "[m] slots is still useful to us; slots [a] to [b].", "has": "abm", "s": null, "when": "m<=f"}
+{"t": "Even [m] slots helps.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "There is no point giving us [m-1] slots - [f] slots for everything.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "Nothing after slot [b] works - [m-1] hours on its own is a waste - a full run is [f] hours - gaps are fine.", "has": "bmfs", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "We can live with [m] slots.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "[f] in a row or nothing - [m-1] slots isn't enough for even a rough result any longer.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Don't bother with [m-1] slots.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "Even [m] slots helps.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "Nothing after slot [b] works; [m] slots is enough to show something; a full run is [f] hours.", "has": "bmf", "s": null, "when": "m<=f"}
+{"t": "It can be split up, and [m] slots will do for a rough result, and the full thing takes [f].", "has": "mfs", "s": "yes", "when": "m<=f and f>1"}
+{"t": "It can be split up. [f] slots for everything. [m-1] slots gets us nothing.", "has": "mfs", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "[m-1] slots won't do, and It is [f] or nothing, though they can be apart.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "A full run is [f] hours - it can be split up - nothing after slot [b] works - don't bother with [m-1] slots.", "has": "bmfs", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "It is [f] in a row or nothing.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] slots no longer helps - the full thing takes [f].", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "Earliest is slot [a]. [m-1] hours is not worth setting up for.", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] hours is garbage for us, and It is [f] or nothing, though they can be apart.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "[m-1] slots is useless to us now.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "We can't do anything with [m-1] slots, and [f] in a row or nothing, and earliest is slot [a].", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "It is [f] or nothing, though they can be apart, and [m-1] slots no longer helps, and slots [a] to [b].", "has": "abmfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "[m] slots will do for a rough result.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "Even [m] slots helps.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "[f] slots for everything - we can live with [m] slots - no gaps - slots [a] to [b].", "has": "abmfs", "s": "no", "when": "m<=f and f>1"}
+{"t": "We can't start before slot [a], and [m-1] slots is no use to us any more, and It is [f] or nothing, though they can be apart.", "has": "amfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "We can't start before slot [a] - [m-1] slots is useless to us now - [f] back to back or don't bother.", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m] slots is still useful to us; a full run is [f] hours.", "has": "mf", "s": null, "when": "m<=f"}
+{"t": "[m-1] slots just isn't useful - we're out once slot [b] ends.", "has": "bm", "s": null, "when": "1<m<=f"}
+{"t": "Earliest is slot [a]. [m-1] slots gets us nothing. no gaps.", "has": "ams", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[f] or nothing, spread out is fine.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "[m-1] slots won't do, and all [f] in one block or nothing.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Earliest is slot [a] - [m] slots is enough to show something - gaps are fine - the full thing takes [f].", "has": "amfs", "s": "yes", "when": "m<=f and f>1"}
+{"t": "[m-1] slots just isn't useful, and no gaps.", "has": "ms", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "There is no point giving us [m-1] slots. we're out once slot [b] ends.", "has": "bm", "s": null, "when": "1<m<=f"}
+{"t": "No gaps; [m] slots will do for a rough result.", "has": "ms", "s": "no", "when": "m<=f and f>1"}
+{"t": "We'd be glad of just [m] hours, and the full thing takes [f].", "has": "mf", "s": null, "when": "m<=f"}
+{"t": "A full run is [f] hours - if it's only [m-1] hours, skip us.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "Don't bother with [m-1] slots.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "We can't start before slot [a] - [m-1] slots just isn't useful.", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "We'd be glad of just [m] hours, and earliest is slot [a].", "has": "am", "s": null, "when": "m<=f"}
+{"t": "Nothing after slot [b] works; [f] slots for everything; [m] slots is enough to show something; no gaps.", "has": "bmfs", "s": "no", "when": "m<=f and f>1"}
+{"t": "We can live with [m] slots, and a full run is [f] hours, and we're out once slot [b] ends.", "has": "bmf", "s": null, "when": "m<=f"}
+{"t": "Gaps are fine, and there is no point giving us [m-1] slots, and slots [a] to [b].", "has": "abms", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "The full thing takes [f]; if it's only [m-1] hours, skip us; earliest is slot [a].", "has": "amf", "s": null, "when": "1<m<=f"}
+{"t": "Slots [a] to [b]; we need [f] together, otherwise it's pointless.", "has": "abmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] slots isn't enough for even a rough result any longer, and a full run is [f] hours.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots is useless to us now.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "[f] or nothing, spread out is fine; if it's only [m-1] hours, skip us.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "[m] hours gets us something - [f] slots for everything.", "has": "mf", "s": null, "when": "m<=f"}
+{"t": "We're out once slot [b] ends. It is [f] in a row or nothing.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "All [f] in one block or nothing, and earliest is slot [a].", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Nothing after slot [b] works, and [f] slots for everything, and [m-1] hours on its own is a waste.", "has": "bmf", "s": null, "when": "1<m<=f"}
+{"t": "It has to be one block; slots [a] to [b]; [m-1] hours is not worth setting up for.", "has": "abms", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "We can't start before slot [a]; even [m] slots helps.", "has": "am", "s": null, "when": "m<=f"}
+{"t": "We can live with [m] slots.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "Slots [a] to [b] - [m-1] slots isn't enough for even a rough result any longer.", "has": "abm", "s": null, "when": "1<m<=f"}
+{"t": "The full thing takes [f]. we'd be glad of just [m] hours. we're out once slot [b] ends.", "has": "bmf", "s": null, "when": "m<=f"}
+{"t": "Even [m] slots helps. slots [a] to [b].", "has": "abm", "s": null, "when": "m<=f"}
+{"t": "No gaps, and [f] slots for everything, and [m-1] slots is no use to us any more, and we can't start before slot [a].", "has": "amfs", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[m-1] hours on its own is a waste, and it can be split up.", "has": "ms", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "[m-1] slots gets us nothing - [f] in a row or nothing.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m] slots is enough to show something.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "[f] slots for everything - even [m] slots helps - no gaps.", "has": "mfs", "s": "no", "when": "m<=f and f>1"}
+{"t": "We're out once slot [b] ends - [f] straight hours or no result at all - there is no point giving us [m-1] slots.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Earliest is slot [a], and [m] hours is already worth having, and [f] slots for everything.", "has": "amf", "s": null, "when": "m<=f"}
+{"t": "We'd be glad of just [m] hours.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "A full run is [f] hours. [m-1] slots is no use to us any more.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "We'd be glad of just [m] hours. [f] slots for everything.", "has": "mf", "s": null, "when": "m<=f"}
+{"t": "[m-1] hours is garbage for us. slots [a] to [b]. a full run is [f] hours.", "has": "abmf", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots gets us nothing - [f] straight hours or no result at all - nothing after slot [b] works.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m] slots is enough to show something, and slots [a] to [b].", "has": "abm", "s": null, "when": "m<=f"}
+{"t": "We can live with [m] slots, and nothing after slot [b] works.", "has": "bm", "s": null, "when": "m<=f"}
+{"t": "Even [m] slots helps. it has to be one block.", "has": "ms", "s": "no", "when": "m<=f and f>1"}
+{"t": "It is [f] in a row or nothing - there is no point giving us [m-1] slots.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "It is [f] or nothing, though they can be apart. [m-1] slots won't do.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "There is no point giving us [m-1] slots.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "[f] in a row or nothing.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "The full thing takes [f] - nothing after slot [b] works - [m] slots is enough to show something.", "has": "bmf", "s": null, "when": "m<=f"}
+{"t": "[m-1] slots gets us nothing. we need [f] together, otherwise it's pointless. earliest is slot [a].", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] hours on its own is a waste - [f] or nothing, spread out is fine - we're out once slot [b] ends.", "has": "bmfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "We can't start before slot [a]; the full thing takes [f]; it has to be one block; [m-1] slots is no use to us any more.", "has": "amfs", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "A full run is [f] hours. [m-1] hours on its own is a waste.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "We'd be glad of just [m] hours. earliest is slot [a]. the full thing takes [f].", "has": "amf", "s": null, "when": "m<=f"}
+{"t": "[m-1] slots just isn't useful.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "We're out once slot [b] ends. [m] slots is still useful to us. a full run is [f] hours.", "has": "bmf", "s": null, "when": "m<=f"}
+{"t": "The full thing takes [f], and we're out once slot [b] ends, and it has to be one block, and [m-1] slots just isn't useful.", "has": "bmfs", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[f] straight hours or no result at all.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "We're out once slot [b] ends, and [m-1] slots gets us nothing, and [f] in a row or nothing.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "We're out once slot [b] ends - we need [f] together, otherwise it's pointless.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Don't bother with [m-1] slots, and we're out once slot [b] ends.", "has": "bm", "s": null, "when": "1<m<=f"}
+{"t": "We can live with [m] slots; slots [a] to [b].", "has": "abm", "s": null, "when": "m<=f"}
+{"t": "A full run is [f] hours. slots [a] to [b]. [m-1] slots gets us nothing.", "has": "abmf", "s": null, "when": "1<m<=f"}
+{"t": "[m] slots is still useful to us.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "Earliest is slot [a]; [m-1] slots no longer helps; [f] straight hours or no result at all.", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m] slots is enough to show something. nothing after slot [b] works.", "has": "bm", "s": null, "when": "m<=f"}
+{"t": "[m-1] hours on its own is a waste; we're out once slot [b] ends.", "has": "bm", "s": null, "when": "1<m<=f"}
+{"t": "[f] or nothing, spread out is fine; [m-1] hours is garbage for us.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "We can't do anything with [m-1] slots. slots [a] to [b].", "has": "abm", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] hours is not worth setting up for; [f] back to back or don't bother.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "The full thing takes [f]; [m-1] slots isn't enough for even a rough result any longer; nothing after slot [b] works.", "has": "bmf", "s": null, "when": "1<m<=f"}
+{"t": "We're out once slot [b] ends - [m] slots is still useful to us.", "has": "bm", "s": null, "when": "m<=f"}
+{"t": "[m-1] slots gets us nothing - gaps are fine - [f] slots for everything.", "has": "mfs", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "Gaps are fine, and [m-1] slots gets us nothing.", "has": "ms", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "We're out once slot [b] ends. [m] slots will do for a rough result. gaps are fine.", "has": "bms", "s": "yes", "when": "m<=f and f>1"}
+{"t": "[m-1] hours is not worth setting up for.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "A full run is [f] hours - even [m] slots helps.", "has": "mf", "s": null, "when": "m<=f"}
+{"t": "The full thing takes [f]; [m-1] slots won't do; earliest is slot [a].", "has": "amf", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots isn't enough for even a rough result any longer, and we're out once slot [b] ends.", "has": "bm", "s": null, "when": "1<m<=f"}
+{"t": "The full thing takes [f]. [m-1] slots just isn't useful.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "Don't bother with [m-1] slots. nothing after slot [b] works.", "has": "bm", "s": null, "when": "1<m<=f"}
+{"t": "[f] back to back or don't bother.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Earliest is slot [a], and [m-1] slots just isn't useful, and [f] back to back or don't bother.", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "We can't start before slot [a]. [m] slots will do for a rough result. the full thing takes [f].", "has": "amf", "s": null, "when": "m<=f"}
+{"t": "Nothing after slot [b] works. we need [f] together, otherwise it's pointless.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "We can live with [m] slots.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "It is [f] in a row or nothing.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "We're out once slot [b] ends. we can live with [m] slots. the full thing takes [f].", "has": "bmf", "s": null, "when": "m<=f"}
+{"t": "There is no point giving us [m-1] slots. all [f] in one block or nothing.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Earliest is slot [a], and [f] slots for everything, and don't bother with [m-1] slots.", "has": "amf", "s": null, "when": "1<m<=f"}
+{"t": "A full run is [f] hours; nothing after slot [b] works; it can be split up; we'd be glad of just [m] hours.", "has": "bmfs", "s": "yes", "when": "m<=f and f>1"}
+{"t": "Nothing after slot [b] works - [m-1] slots gets us nothing.", "has": "bm", "s": null, "when": "1<m<=f"}
+{"t": "We can't do anything with [m-1] slots - we can't start before slot [a] - we need [f] together, otherwise it's pointless.", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "If it's only [m-1] hours, skip us; [f] in a row or nothing; slots [a] to [b].", "has": "abmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[f] slots for everything - [m-1] slots isn't enough for even a rough result any longer.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "All [f] in one block or nothing - [m-1] slots is useless to us now.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] slots is useless to us now.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "Earliest is slot [a] - It is [f] or nothing, though they can be apart.", "has": "amfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "We're out once slot [b] ends, and [m-1] slots is useless to us now, and it can be split up.", "has": "bms", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "We can't do anything with [m-1] slots.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "[f] in a row or nothing; if it's only [m-1] hours, skip us; slots [a] to [b].", "has": "abmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "All [f] in one block or nothing. earliest is slot [a]. [m-1] slots just isn't useful.", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] slots is no use to us any more. slots [a] to [b].", "has": "abm", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots no longer helps; we're out once slot [b] ends.", "has": "bm", "s": null, "when": "1<m<=f"}
+{"t": "It is [f] in a row or nothing.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[f] straight hours or no result at all. [m-1] slots no longer helps.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] slots is no use to us any more.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "It is [f] or nothing, though they can be apart.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "Even [m] slots helps. nothing after slot [b] works. it has to be one block.", "has": "bms", "s": "no", "when": "m<=f and f>1"}
+{"t": "Nothing after slot [b] works, and don't bother with [m-1] slots, and the full thing takes [f].", "has": "bmf", "s": null, "when": "1<m<=f"}
+{"t": "Slots [a] to [b], and [m-1] slots no longer helps.", "has": "abm", "s": null, "when": "1<m<=f"}
+{"t": "[m] hours is already worth having; the full thing takes [f]; no gaps; nothing after slot [b] works.", "has": "bmfs", "s": "no", "when": "m<=f and f>1"}
+{"t": "It is [f] in a row or nothing.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Earliest is slot [a], and don't bother with [m-1] slots.", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "Don't bother with [m-1] slots. it can be split up.", "has": "ms", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "[f] in a row or nothing, and slots [a] to [b], and [m-1] slots gets us nothing.", "has": "abmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "It is [f] in a row or nothing.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "We can't start before slot [a]. [f] straight hours or no result at all.", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "We need [f] together, otherwise it's pointless.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "It is [f] in a row or nothing. earliest is slot [a].", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Earliest is slot [a] - [m] hours gets us something - it can be split up.", "has": "ams", "s": "yes", "when": "m<=f and f>1"}
+{"t": "[m] slots is still useful to us.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "It has to be one block, and we can't start before slot [a], and [m-1] hours is garbage for us, and [f] slots for everything.", "has": "amfs", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "Don't bother with [m-1] slots - no gaps.", "has": "ms", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "We can't start before slot [a] - if it's only [m-1] hours, skip us.", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "[m] slots is still useful to us.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "We need [f] together, otherwise it's pointless.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "It has to be one block, and [m-1] slots is useless to us now, and [f] slots for everything.", "has": "mfs", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "Slots [a] to [b] - [m-1] slots gets us nothing.", "has": "abm", "s": null, "when": "1<m<=f"}
+{"t": "[m] slots is enough to show something, and [f] slots for everything.", "has": "mf", "s": null, "when": "m<=f"}
+{"t": "It is [f] or nothing, though they can be apart - we're out once slot [b] ends.", "has": "bmfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "Earliest is slot [a] - [m] slots is still useful to us.", "has": "am", "s": null, "when": "m<=f"}
+{"t": "Don't bother with [m-1] slots, and [f] straight hours or no result at all.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] slots just isn't useful. [f] straight hours or no result at all. earliest is slot [a].", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "It has to be one block, and [m-1] hours is not worth setting up for.", "has": "ms", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "It can be split up; [m-1] slots no longer helps; earliest is slot [a].", "has": "ams", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "[f] back to back or don't bother - [m-1] hours is garbage for us.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "We can't start before slot [a] - [m-1] hours on its own is a waste.", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "The full thing takes [f], and it can be split up, and [m-1] slots isn't enough for even a rough result any longer.", "has": "mfs", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "[f] back to back or don't bother, and [m-1] hours is not worth setting up for.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m] hours gets us something; earliest is slot [a].", "has": "am", "s": null, "when": "m<=f"}
+{"t": "Don't bother with [m-1] slots.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "We're out once slot [b] ends - even [m] slots helps.", "has": "bm", "s": null, "when": "m<=f"}
+{"t": "[m] hours gets us something.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "A full run is [f] hours; we can't do anything with [m-1] slots; it can be split up.", "has": "mfs", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "[m] slots is enough to show something; a full run is [f] hours.", "has": "mf", "s": null, "when": "m<=f"}
+{"t": "Slots [a] to [b]; [m-1] slots is no use to us any more; [f] slots for everything; it can be split up.", "has": "abmfs", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "[f] slots for everything, and nothing after slot [b] works, and [m-1] slots is no use to us any more.", "has": "bmf", "s": null, "when": "1<m<=f"}
+{"t": "It has to be one block - [m] slots is enough to show something.", "has": "ms", "s": "no", "when": "m<=f and f>1"}
+{"t": "[m] slots will do for a rough result, and nothing after slot [b] works.", "has": "bm", "s": null, "when": "m<=f"}
+{"t": "Earliest is slot [a]. gaps are fine. [m] slots is enough to show something. a full run is [f] hours.", "has": "amfs", "s": "yes", "when": "m<=f and f>1"}
+{"t": "Earliest is slot [a]. even [m] slots helps. it has to be one block.", "has": "ams", "s": "no", "when": "m<=f and f>1"}
+{"t": "[m-1] hours is not worth setting up for - it has to be one block - [f] slots for everything.", "has": "mfs", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "We can live with [m] slots, and nothing after slot [b] works, and [f] slots for everything.", "has": "bmf", "s": null, "when": "m<=f"}
+{"t": "[m-1] hours is not worth setting up for - it has to be one block.", "has": "ms", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "Slots [a] to [b] - [m] slots is still useful to us.", "has": "abm", "s": null, "when": "m<=f"}
+{"t": "A full run is [f] hours. there is no point giving us [m-1] slots.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "We can't start before slot [a], and [m-1] hours on its own is a waste, and we need [f] together, otherwise it's pointless.", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] slots just isn't useful. we're out once slot [b] ends. it can be split up.", "has": "bms", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "The full thing takes [f]. even [m] slots helps. we can't start before slot [a].", "has": "amf", "s": null, "when": "m<=f"}
+{"t": "[f] or nothing, spread out is fine, and don't bother with [m-1] slots.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "All [f] in one block or nothing; [m-1] hours is not worth setting up for.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] slots no longer helps.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "No gaps; [m-1] hours on its own is a waste; nothing after slot [b] works.", "has": "bms", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[m-1] slots no longer helps.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots won't do.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots isn't enough for even a rough result any longer, and all [f] in one block or nothing, and we can't start before slot [a].", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "If it's only [m-1] hours, skip us - gaps are fine.", "has": "ms", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "The full thing takes [f] - even [m] slots helps - nothing after slot [b] works.", "has": "bmf", "s": null, "when": "m<=f"}
+{"t": "No gaps, and we can't start before slot [a], and [m-1] hours is not worth setting up for.", "has": "ams", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[m-1] slots just isn't useful; It is [f] in a row or nothing; we can't start before slot [a].", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "It has to be one block - there is no point giving us [m-1] slots - earliest is slot [a].", "has": "ams", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "Gaps are fine, and a full run is [f] hours, and earliest is slot [a], and [m-1] slots is no use to us any more.", "has": "amfs", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "We're out once slot [b] ends, and we'd be glad of just [m] hours.", "has": "bm", "s": null, "when": "m<=f"}
+{"t": "We need [f] together, otherwise it's pointless; earliest is slot [a]; there is no point giving us [m-1] slots.", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "If it's only [m-1] hours, skip us. the full thing takes [f].", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "[f] back to back or don't bother.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "If it's only [m-1] hours, skip us - It is [f] or nothing, though they can be apart - nothing after slot [b] works.", "has": "bmfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "[m-1] slots isn't enough for even a rough result any longer.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "Slots [a] to [b]. [f] slots for everything. [m-1] hours is garbage for us. no gaps.", "has": "abmfs", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[f] slots for everything, and [m-1] slots is no use to us any more.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "It can be split up - slots [a] to [b] - even [m] slots helps.", "has": "abms", "s": "yes", "when": "m<=f and f>1"}
+{"t": "[m-1] hours on its own is a waste - [f] slots for everything.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "[f] or nothing, spread out is fine; if it's only [m-1] hours, skip us.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "[m] slots is enough to show something.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "We're out once slot [b] ends. [m-1] slots won't do. a full run is [f] hours.", "has": "bmf", "s": null, "when": "1<m<=f"}
+{"t": "[f] slots for everything, and [m-1] slots just isn't useful, and no gaps.", "has": "mfs", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "There is no point giving us [m-1] slots.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "The full thing takes [f] - gaps are fine - [m-1] hours is garbage for us.", "has": "mfs", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "All [f] in one block or nothing; [m-1] hours is garbage for us.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[f] straight hours or no result at all; [m-1] slots won't do.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] hours on its own is a waste. all [f] in one block or nothing.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m] hours gets us something.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "[m-1] slots is useless to us now.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots no longer helps. [f] straight hours or no result at all.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] slots gets us nothing - [f] slots for everything - we're out once slot [b] ends.", "has": "bmf", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots no longer helps, and it has to be one block.", "has": "ms", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[f] or nothing, spread out is fine. [m-1] slots no longer helps.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "[m] slots is still useful to us. nothing after slot [b] works.", "has": "bm", "s": null, "when": "m<=f"}
+{"t": "[m] slots is still useful to us - slots [a] to [b].", "has": "abm", "s": null, "when": "m<=f"}
+{"t": "If it's only [m-1] hours, skip us, and we need [f] together, otherwise it's pointless.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] hours on its own is a waste; we can't start before slot [a].", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "It is [f] in a row or nothing.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[f] in a row or nothing.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "We're out once slot [b] ends. we can live with [m] slots. the full thing takes [f].", "has": "bmf", "s": null, "when": "m<=f"}
+{"t": "[m] slots is still useful to us, and earliest is slot [a].", "has": "am", "s": null, "when": "m<=f"}
+{"t": "There is no point giving us [m-1] slots; we can't start before slot [a].", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "Gaps are fine; [m-1] hours on its own is a waste.", "has": "ms", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "Earliest is slot [a]; gaps are fine; if it's only [m-1] hours, skip us.", "has": "ams", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "There is no point giving us [m-1] slots, and [f] in a row or nothing.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m] hours gets us something.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "There is no point giving us [m-1] slots, and we're out once slot [b] ends.", "has": "bm", "s": null, "when": "1<m<=f"}
+{"t": "[f] slots for everything; we can't do anything with [m-1] slots; we're out once slot [b] ends.", "has": "bmf", "s": null, "when": "1<m<=f"}
+{"t": "Slots [a] to [b]. we'd be glad of just [m] hours.", "has": "abm", "s": null, "when": "m<=f"}
+{"t": "A full run is [f] hours. [m-1] slots is no use to us any more. nothing after slot [b] works.", "has": "bmf", "s": null, "when": "1<m<=f"}
+{"t": "[m] slots will do for a rough result.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "Slots [a] to [b], and [m-1] hours is garbage for us.", "has": "abm", "s": null, "when": "1<m<=f"}
+{"t": "We'd be glad of just [m] hours, and a full run is [f] hours.", "has": "mf", "s": null, "when": "m<=f"}
+{"t": "Nothing after slot [b] works, and we need [f] together, otherwise it's pointless, and [m-1] slots is no use to us any more.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "There is no point giving us [m-1] slots; It is [f] in a row or nothing.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Earliest is slot [a] - [m] hours gets us something.", "has": "am", "s": null, "when": "m<=f"}
+{"t": "It has to be one block - we can't start before slot [a] - [m-1] slots gets us nothing.", "has": "ams", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[m-1] hours on its own is a waste, and earliest is slot [a].", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "Gaps are fine, and [m-1] slots is useless to us now.", "has": "ms", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "If it's only [m-1] hours, skip us.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots isn't enough for even a rough result any longer; it can be split up.", "has": "ms", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "[m] hours gets us something, and earliest is slot [a].", "has": "am", "s": null, "when": "m<=f"}
+{"t": "Gaps are fine; [m] slots is enough to show something.", "has": "ms", "s": "yes", "when": "m<=f and f>1"}
+{"t": "It is [f] in a row or nothing; nothing after slot [b] works; [m-1] slots won't do.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] slots just isn't useful, and it can be split up.", "has": "ms", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "[m-1] hours on its own is a waste, and we're out once slot [b] ends.", "has": "bm", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots no longer helps, and earliest is slot [a].", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "There is no point giving us [m-1] slots, and [f] back to back or don't bother, and we're out once slot [b] ends.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "It is [f] or nothing, though they can be apart, and [m-1] slots no longer helps.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "Even [m] slots helps; a full run is [f] hours.", "has": "mf", "s": null, "when": "m<=f"}
+{"t": "No gaps; [m-1] hours is garbage for us.", "has": "ms", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[m-1] slots just isn't useful.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "We can live with [m] slots. gaps are fine.", "has": "ms", "s": "yes", "when": "m<=f and f>1"}
+{"t": "Gaps are fine. [f] slots for everything. we can live with [m] slots.", "has": "mfs", "s": "yes", "when": "m<=f and f>1"}
+{"t": "Earliest is slot [a], and we can live with [m] slots.", "has": "am", "s": null, "when": "m<=f"}
+{"t": "[f] in a row or nothing.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "We can't start before slot [a], and [m] slots is still useful to us.", "has": "am", "s": null, "when": "m<=f"}
+{"t": "[m] slots is still useful to us, and the full thing takes [f].", "has": "mf", "s": null, "when": "m<=f"}
+{"t": "It is [f] or nothing, though they can be apart.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "There is no point giving us [m-1] slots - it can be split up - the full thing takes [f] - slots [a] to [b].", "has": "abmfs", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "It has to be one block. we'd be glad of just [m] hours. we're out once slot [b] ends.", "has": "bms", "s": "no", "when": "m<=f and f>1"}
+{"t": "[m-1] slots gets us nothing; no gaps.", "has": "ms", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[m-1] slots won't do.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots isn't enough for even a rough result any longer, and the full thing takes [f], and gaps are fine.", "has": "mfs", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "[f] straight hours or no result at all, and [m-1] hours on its own is a waste.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] slots gets us nothing; no gaps.", "has": "ms", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[f] in a row or nothing, and [m-1] slots just isn't useful.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "It is [f] or nothing, though they can be apart.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "Earliest is slot [a]; [m-1] slots is useless to us now; [f] in a row or nothing.", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Don't bother with [m-1] slots; the full thing takes [f].", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots is useless to us now. it can be split up. earliest is slot [a].", "has": "ams", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "Even [m] slots helps.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "Slots [a] to [b] - [m-1] hours is garbage for us - we need [f] together, otherwise it's pointless.", "has": "abmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "No gaps. we'd be glad of just [m] hours. we're out once slot [b] ends. a full run is [f] hours.", "has": "bmfs", "s": "no", "when": "m<=f and f>1"}
+{"t": "[m-1] slots won't do.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] hours on its own is a waste; earliest is slot [a].", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "We can't do anything with [m-1] slots.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "Slots [a] to [b]; [f] or nothing, spread out is fine; [m-1] slots no longer helps.", "has": "abmfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "Nothing after slot [b] works, and all [f] in one block or nothing, and [m-1] hours on its own is a waste.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] slots no longer helps; slots [a] to [b]; It is [f] in a row or nothing.", "has": "abmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "We can't start before slot [a] - we can live with [m] slots.", "has": "am", "s": null, "when": "m<=f"}
+{"t": "[f] slots for everything; we're out once slot [b] ends; don't bother with [m-1] slots.", "has": "bmf", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots is no use to us any more. we can't start before slot [a]. [f] slots for everything.", "has": "amf", "s": null, "when": "1<m<=f"}
+{"t": "All [f] in one block or nothing.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "It is [f] or nothing, though they can be apart.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "All [f] in one block or nothing.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Gaps are fine - [m] slots is still useful to us.", "has": "ms", "s": "yes", "when": "m<=f and f>1"}
+{"t": "A full run is [f] hours, and [m-1] slots won't do, and we're out once slot [b] ends.", "has": "bmf", "s": null, "when": "1<m<=f"}
+{"t": "Earliest is slot [a]. [f] in a row or nothing. [m-1] slots is useless to us now.", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[f] or nothing, spread out is fine. slots [a] to [b]. [m-1] slots won't do.", "has": "abmfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "[m] slots is enough to show something - the full thing takes [f].", "has": "mf", "s": null, "when": "m<=f"}
+{"t": "Slots [a] to [b]; [m] hours gets us something.", "has": "abm", "s": null, "when": "m<=f"}
+{"t": "[m-1] slots no longer helps.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "[f] in a row or nothing.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[f] or nothing, spread out is fine, and [m-1] hours is not worth setting up for.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "[m-1] hours is not worth setting up for.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "[m] hours gets us something; a full run is [f] hours.", "has": "mf", "s": null, "when": "m<=f"}
+{"t": "We can't start before slot [a] - it can be split up - we can't do anything with [m-1] slots.", "has": "ams", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "[m-1] slots won't do - It is [f] in a row or nothing - we can't start before slot [a].", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "No gaps - earliest is slot [a] - a full run is [f] hours - [m-1] slots is useless to us now.", "has": "amfs", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "Slots [a] to [b], and [f] back to back or don't bother, and [m-1] slots no longer helps.", "has": "abmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] slots just isn't useful. earliest is slot [a]. [f] or nothing, spread out is fine.", "has": "amfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "Slots [a] to [b]; [m-1] slots isn't enough for even a rough result any longer; no gaps.", "has": "abms", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[m-1] hours is garbage for us - we can't start before slot [a] - [f] back to back or don't bother.", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] slots is useless to us now - earliest is slot [a].", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "[f] back to back or don't bother.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "We can't start before slot [a]; we'd be glad of just [m] hours.", "has": "am", "s": null, "when": "m<=f"}
+{"t": "We can't do anything with [m-1] slots.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "All [f] in one block or nothing, and [m-1] slots no longer helps.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Nothing after slot [b] works; all [f] in one block or nothing.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] hours on its own is a waste - It is [f] in a row or nothing - we can't start before slot [a].", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "We'd be glad of just [m] hours; no gaps; [f] slots for everything; earliest is slot [a].", "has": "amfs", "s": "no", "when": "m<=f and f>1"}
+{"t": "Don't bother with [m-1] slots - slots [a] to [b].", "has": "abm", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots just isn't useful. nothing after slot [b] works. [f] back to back or don't bother.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Slots [a] to [b]; [m-1] slots won't do; It is [f] or nothing, though they can be apart.", "has": "abmfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "[m-1] slots won't do. we're out once slot [b] ends.", "has": "bm", "s": null, "when": "1<m<=f"}
+{"t": "A full run is [f] hours; [m-1] slots is useless to us now.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots just isn't useful - we can't start before slot [a].", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] hours on its own is a waste, and nothing after slot [b] works.", "has": "bm", "s": null, "when": "1<m<=f"}
+{"t": "[m] slots is still useful to us, and we're out once slot [b] ends, and [f] slots for everything.", "has": "bmf", "s": null, "when": "m<=f"}
+{"t": "[f] straight hours or no result at all.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] hours is not worth setting up for.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "A full run is [f] hours, and we can't start before slot [a], and if it's only [m-1] hours, skip us.", "has": "amf", "s": null, "when": "1<m<=f"}
+{"t": "Earliest is slot [a] - [f] back to back or don't bother - [m-1] slots won't do.", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] hours is garbage for us. slots [a] to [b].", "has": "abm", "s": null, "when": "1<m<=f"}
+{"t": "We can't start before slot [a], and gaps are fine, and [m] slots is still useful to us.", "has": "ams", "s": "yes", "when": "m<=f and f>1"}
+{"t": "[f] straight hours or no result at all; [m-1] hours on its own is a waste.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "All [f] in one block or nothing; [m-1] slots is useless to us now.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Don't bother with [m-1] slots, and we're out once slot [b] ends, and no gaps.", "has": "bms", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "All [f] in one block or nothing; nothing after slot [b] works; there is no point giving us [m-1] slots.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Slots [a] to [b] - [m-1] hours is garbage for us.", "has": "abm", "s": null, "when": "1<m<=f"}
+{"t": "We're out once slot [b] ends. [m] hours is already worth having. it has to be one block. a full run is [f] hours.", "has": "bmfs", "s": "no", "when": "m<=f and f>1"}
+{"t": "It is [f] in a row or nothing - [m-1] slots is no use to us any more.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Slots [a] to [b]. [m] hours is already worth having. gaps are fine.", "has": "abms", "s": "yes", "when": "m<=f and f>1"}
+{"t": "[m-1] slots no longer helps - nothing after slot [b] works.", "has": "bm", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] hours is garbage for us - we're out once slot [b] ends.", "has": "bm", "s": null, "when": "1<m<=f"}
+{"t": "Nothing after slot [b] works. we can live with [m] slots.", "has": "bm", "s": null, "when": "m<=f"}
+{"t": "We can live with [m] slots. it has to be one block. a full run is [f] hours.", "has": "mfs", "s": "no", "when": "m<=f and f>1"}
+{"t": "Gaps are fine - [m] hours is already worth having.", "has": "ms", "s": "yes", "when": "m<=f and f>1"}
+{"t": "[m-1] slots no longer helps. we need [f] together, otherwise it's pointless.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m] slots will do for a rough result. we're out once slot [b] ends. no gaps. the full thing takes [f].", "has": "bmfs", "s": "no", "when": "m<=f and f>1"}
+{"t": "It can be split up. [m] slots will do for a rough result.", "has": "ms", "s": "yes", "when": "m<=f and f>1"}
+{"t": "[f] slots for everything. slots [a] to [b]. we can live with [m] slots.", "has": "abmf", "s": null, "when": "m<=f"}
+{"t": "Slots [a] to [b], and [m] slots is enough to show something.", "has": "abm", "s": null, "when": "m<=f"}
+{"t": "A full run is [f] hours. [m-1] slots is no use to us any more. we're out once slot [b] ends. no gaps.", "has": "bmfs", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "We can't start before slot [a] - [f] back to back or don't bother.", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m] hours is already worth having, and gaps are fine, and a full run is [f] hours.", "has": "mfs", "s": "yes", "when": "m<=f and f>1"}
+{"t": "[m-1] slots gets us nothing.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "There is no point giving us [m-1] slots - we need [f] together, otherwise it's pointless.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "The full thing takes [f], and [m-1] slots no longer helps, and gaps are fine, and we're out once slot [b] ends.", "has": "bmfs", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "We're out once slot [b] ends, and we can live with [m] slots.", "has": "bm", "s": null, "when": "m<=f"}
+{"t": "Slots [a] to [b] - [m-1] slots won't do.", "has": "abm", "s": null, "when": "1<m<=f"}
+{"t": "[f] in a row or nothing, and slots [a] to [b].", "has": "abmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[f] in a row or nothing.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] slots just isn't useful - [f] in a row or nothing.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "We'd be glad of just [m] hours. we're out once slot [b] ends.", "has": "bm", "s": null, "when": "m<=f"}
+{"t": "A full run is [f] hours. [m] hours is already worth having. we can't start before slot [a].", "has": "amf", "s": null, "when": "m<=f"}
+{"t": "The full thing takes [f]; [m-1] slots just isn't useful.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] hours is not worth setting up for; It is [f] or nothing, though they can be apart; we're out once slot [b] ends.", "has": "bmfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "[m-1] slots no longer helps. all [f] in one block or nothing.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] slots won't do; it can be split up; a full run is [f] hours.", "has": "mfs", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "[f] or nothing, spread out is fine.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "[f] slots for everything; [m] hours gets us something; no gaps.", "has": "mfs", "s": "no", "when": "m<=f and f>1"}
+{"t": "[m] slots is enough to show something - it can be split up - the full thing takes [f].", "has": "mfs", "s": "yes", "when": "m<=f and f>1"}
+{"t": "[f] slots for everything; we can't start before slot [a]; [m-1] hours is garbage for us.", "has": "amf", "s": null, "when": "1<m<=f"}
+{"t": "[f] or nothing, spread out is fine - we can't start before slot [a].", "has": "amfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "[m-1] slots is useless to us now; [f] back to back or don't bother; we can't start before slot [a].", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "The full thing takes [f] - slots [a] to [b] - it can be split up - we can live with [m] slots.", "has": "abmfs", "s": "yes", "when": "m<=f and f>1"}
+{"t": "It can be split up, and earliest is slot [a], and there is no point giving us [m-1] slots.", "has": "ams", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "[m-1] hours is garbage for us - the full thing takes [f].", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots is useless to us now, and the full thing takes [f].", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots just isn't useful.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots isn't enough for even a rough result any longer.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots won't do - the full thing takes [f] - it has to be one block.", "has": "mfs", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[f] back to back or don't bother.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[f] slots for everything. earliest is slot [a]. no gaps. [m-1] slots gets us nothing.", "has": "amfs", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[m-1] hours is garbage for us; a full run is [f] hours.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "We can't do anything with [m-1] slots. gaps are fine.", "has": "ms", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "No gaps; we're out once slot [b] ends; [m-1] slots isn't enough for even a rough result any longer.", "has": "bms", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[m-1] slots isn't enough for even a rough result any longer.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "[f] back to back or don't bother.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Slots [a] to [b]; [f] or nothing, spread out is fine; if it's only [m-1] hours, skip us.", "has": "abmfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "It can be split up. we can't do anything with [m-1] slots.", "has": "ms", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "A full run is [f] hours; slots [a] to [b]; even [m] slots helps.", "has": "abmf", "s": null, "when": "m<=f"}
+{"t": "[m-1] slots isn't enough for even a rough result any longer.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "[f] slots for everything. [m-1] slots no longer helps.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "Slots [a] to [b], and a full run is [f] hours, and [m-1] hours is not worth setting up for.", "has": "abmf", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots gets us nothing.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "It is [f] in a row or nothing, and [m-1] slots just isn't useful, and nothing after slot [b] works.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Gaps are fine. [f] slots for everything. [m] slots is enough to show something.", "has": "mfs", "s": "yes", "when": "m<=f and f>1"}
+{"t": "[m] slots is still useful to us; gaps are fine; slots [a] to [b]; [f] slots for everything.", "has": "abmfs", "s": "yes", "when": "m<=f and f>1"}
+{"t": "Slots [a] to [b], and we need [f] together, otherwise it's pointless.", "has": "abmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "We can't do anything with [m-1] slots. [f] straight hours or no result at all.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "A full run is [f] hours, and nothing after slot [b] works, and [m] hours is already worth having.", "has": "bmf", "s": null, "when": "m<=f"}
+{"t": "[m] slots will do for a rough result.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "We're out once slot [b] ends - we can't do anything with [m-1] slots - [f] or nothing, spread out is fine.", "has": "bmfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "It is [f] in a row or nothing, and we're out once slot [b] ends.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Nothing after slot [b] works. all [f] in one block or nothing.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[f] in a row or nothing, and there is no point giving us [m-1] slots.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "A full run is [f] hours - [m-1] hours is not worth setting up for.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "All [f] in one block or nothing - [m-1] hours is garbage for us - nothing after slot [b] works.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "It can be split up, and [m-1] slots is no use to us any more, and we're out once slot [b] ends.", "has": "bms", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "We can't start before slot [a]. even [m] slots helps.", "has": "am", "s": null, "when": "m<=f"}
+{"t": "There is no point giving us [m-1] slots; all [f] in one block or nothing.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Gaps are fine; [m] hours gets us something; we can't start before slot [a]; [f] slots for everything.", "has": "amfs", "s": "yes", "when": "m<=f and f>1"}
+{"t": "[m] hours gets us something; slots [a] to [b]; it can be split up.", "has": "abms", "s": "yes", "when": "m<=f and f>1"}
+{"t": "We can't start before slot [a], and [m-1] slots no longer helps.", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "We can't do anything with [m-1] slots - [f] or nothing, spread out is fine.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "[f] or nothing, spread out is fine.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "[f] back to back or don't bother, and we can't do anything with [m-1] slots.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "It is [f] in a row or nothing - [m-1] hours is garbage for us.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Slots [a] to [b]. even [m] slots helps. gaps are fine.", "has": "abms", "s": "yes", "when": "m<=f and f>1"}
+{"t": "[m] hours gets us something - it can be split up.", "has": "ms", "s": "yes", "when": "m<=f and f>1"}
+{"t": "[m-1] slots gets us nothing.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "The full thing takes [f]; no gaps; [m] slots will do for a rough result.", "has": "mfs", "s": "no", "when": "m<=f and f>1"}
+{"t": "We can't start before slot [a]; [m] slots is enough to show something; a full run is [f] hours.", "has": "amf", "s": null, "when": "m<=f"}
+{"t": "We'd be glad of just [m] hours, and [f] slots for everything, and gaps are fine.", "has": "mfs", "s": "yes", "when": "m<=f and f>1"}
+{"t": "[f] back to back or don't bother.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "We can't do anything with [m-1] slots. earliest is slot [a].", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "[f] back to back or don't bother; nothing after slot [b] works; [m-1] slots gets us nothing.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Gaps are fine. [m] slots will do for a rough result.", "has": "ms", "s": "yes", "when": "m<=f and f>1"}
+{"t": "Earliest is slot [a], and we need [f] together, otherwise it's pointless, and [m-1] slots is useless to us now.", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "We'd be glad of just [m] hours, and [f] slots for everything.", "has": "mf", "s": null, "when": "m<=f"}
+{"t": "[m-1] hours is garbage for us.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "It is [f] in a row or nothing.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[f] slots for everything, and it has to be one block, and we can live with [m] slots.", "has": "mfs", "s": "no", "when": "m<=f and f>1"}
+{"t": "[m-1] hours is not worth setting up for.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] hours on its own is a waste; [f] slots for everything.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "We can live with [m] slots; slots [a] to [b]; gaps are fine.", "has": "abms", "s": "yes", "when": "m<=f and f>1"}
+{"t": "[f] slots for everything. earliest is slot [a]. don't bother with [m-1] slots.", "has": "amf", "s": null, "when": "1<m<=f"}
+{"t": "Gaps are fine; if it's only [m-1] hours, skip us.", "has": "ms", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "[f] or nothing, spread out is fine.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "We can't start before slot [a], and [m-1] slots isn't enough for even a rough result any longer.", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "We're out once slot [b] ends. It is [f] in a row or nothing.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[f] back to back or don't bother.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Don't bother with [m-1] slots; it has to be one block; slots [a] to [b].", "has": "abms", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "All [f] in one block or nothing. [m-1] slots is useless to us now.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "We're out once slot [b] ends - we'd be glad of just [m] hours.", "has": "bm", "s": null, "when": "m<=f"}
+{"t": "We're out once slot [b] ends - It is [f] or nothing, though they can be apart.", "has": "bmfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "Earliest is slot [a]; if it's only [m-1] hours, skip us; It is [f] or nothing, though they can be apart.", "has": "amfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "[f] slots for everything. gaps are fine. even [m] slots helps. we can't start before slot [a].", "has": "amfs", "s": "yes", "when": "m<=f and f>1"}
+{"t": "The full thing takes [f]; [m-1] slots isn't enough for even a rough result any longer.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "Even [m] slots helps.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "[f] back to back or don't bother; there is no point giving us [m-1] slots; slots [a] to [b].", "has": "abmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m] slots will do for a rough result. a full run is [f] hours.", "has": "mf", "s": null, "when": "m<=f"}
+{"t": "We need [f] together, otherwise it's pointless.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Nothing after slot [b] works; [m-1] slots is no use to us any more; [f] or nothing, spread out is fine.", "has": "bmfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "It is [f] in a row or nothing.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "The full thing takes [f] - we can live with [m] slots - no gaps.", "has": "mfs", "s": "no", "when": "m<=f and f>1"}
+{"t": "[m-1] slots no longer helps - we're out once slot [b] ends.", "has": "bm", "s": null, "when": "1<m<=f"}
+{"t": "[f] or nothing, spread out is fine.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "[f] slots for everything - [m] hours gets us something - slots [a] to [b].", "has": "abmf", "s": null, "when": "m<=f"}
+{"t": "We'd be glad of just [m] hours. earliest is slot [a]. the full thing takes [f].", "has": "amf", "s": null, "when": "m<=f"}
+{"t": "[m] hours is already worth having.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "[m-1] slots isn't enough for even a rough result any longer.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "Nothing after slot [b] works, and [f] slots for everything, and [m-1] slots isn't enough for even a rough result any longer.", "has": "bmf", "s": null, "when": "1<m<=f"}
+{"t": "It is [f] in a row or nothing. nothing after slot [b] works.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "A full run is [f] hours; [m-1] slots is no use to us any more.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots no longer helps, and it can be split up.", "has": "ms", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "[f] back to back or don't bother, and don't bother with [m-1] slots, and earliest is slot [a].", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[f] back to back or don't bother. we can't do anything with [m-1] slots.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] slots is no use to us any more.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "[f] back to back or don't bother.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[f] slots for everything. nothing after slot [b] works. [m-1] slots gets us nothing.", "has": "bmf", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots isn't enough for even a rough result any longer; we're out once slot [b] ends.", "has": "bm", "s": null, "when": "1<m<=f"}
+{"t": "We can't start before slot [a]; [m-1] slots just isn't useful.", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "It is [f] or nothing, though they can be apart.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "[m-1] slots just isn't useful - we can't start before slot [a].", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots won't do.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "We can't start before slot [a]; [m] slots is enough to show something.", "has": "am", "s": null, "when": "m<=f"}
+{"t": "[m-1] slots isn't enough for even a rough result any longer. [f] back to back or don't bother. we can't start before slot [a].", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "If it's only [m-1] hours, skip us; [f] in a row or nothing; earliest is slot [a].", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "It can be split up - [m] slots is still useful to us - the full thing takes [f] - nothing after slot [b] works.", "has": "bmfs", "s": "yes", "when": "m<=f and f>1"}
+{"t": "Don't bother with [m-1] slots, and slots [a] to [b].", "has": "abm", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots just isn't useful - earliest is slot [a] - all [f] in one block or nothing.", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m] slots is still useful to us.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "We can't start before slot [a]; don't bother with [m-1] slots; gaps are fine.", "has": "ams", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "[m-1] slots won't do; nothing after slot [b] works; [f] in a row or nothing.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "We can't start before slot [a] - [m-1] slots won't do.", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "[f] or nothing, spread out is fine. [m-1] slots just isn't useful.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "All [f] in one block or nothing, and [m-1] slots no longer helps.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "We're out once slot [b] ends, and [m-1] slots is useless to us now.", "has": "bm", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] hours is garbage for us. slots [a] to [b].", "has": "abm", "s": null, "when": "1<m<=f"}
+{"t": "[m] slots is still useful to us; gaps are fine.", "has": "ms", "s": "yes", "when": "m<=f and f>1"}
+{"t": "We're out once slot [b] ends, and It is [f] or nothing, though they can be apart, and [m-1] slots no longer helps.", "has": "bmfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "The full thing takes [f], and [m-1] slots is no use to us any more.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] hours is garbage for us.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "[f] straight hours or no result at all, and earliest is slot [a].", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "It can be split up, and even [m] slots helps, and [f] slots for everything.", "has": "mfs", "s": "yes", "when": "m<=f and f>1"}
+{"t": "No gaps; [m-1] slots is useless to us now.", "has": "ms", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[m-1] slots is useless to us now; It is [f] or nothing, though they can be apart; we're out once slot [b] ends.", "has": "bmfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "It can be split up; there is no point giving us [m-1] slots; [f] slots for everything.", "has": "mfs", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "All [f] in one block or nothing. [m-1] slots no longer helps. nothing after slot [b] works.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Slots [a] to [b]. we'd be glad of just [m] hours.", "has": "abm", "s": null, "when": "m<=f"}
+{"t": "[m] slots is still useful to us.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "Don't bother with [m-1] slots. it can be split up. a full run is [f] hours.", "has": "mfs", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "A full run is [f] hours, and there is no point giving us [m-1] slots, and it can be split up.", "has": "mfs", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "[m-1] slots gets us nothing. we're out once slot [b] ends.", "has": "bm", "s": null, "when": "1<m<=f"}
+{"t": "We can't start before slot [a], and [f] in a row or nothing.", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[f] straight hours or no result at all, and earliest is slot [a], and [m-1] hours is not worth setting up for.", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Earliest is slot [a]; [m-1] slots just isn't useful.", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "It can be split up; we'd be glad of just [m] hours.", "has": "ms", "s": "yes", "when": "m<=f and f>1"}
+{"t": "Nothing after slot [b] works, and [m] slots is enough to show something.", "has": "bm", "s": null, "when": "m<=f"}
+{"t": "We can't start before slot [a], and [f] or nothing, spread out is fine, and [m-1] slots isn't enough for even a rough result any longer.", "has": "amfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "It is [f] in a row or nothing; we're out once slot [b] ends.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "We need [f] together, otherwise it's pointless; [m-1] slots isn't enough for even a rough result any longer.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Earliest is slot [a]; we need [f] together, otherwise it's pointless; we can't do anything with [m-1] slots.", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "We can live with [m] slots, and [f] slots for everything.", "has": "mf", "s": null, "when": "m<=f"}
+{"t": "No gaps, and [f] slots for everything, and there is no point giving us [m-1] slots, and slots [a] to [b].", "has": "abmfs", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[m-1] slots is useless to us now.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "[m] slots is still useful to us.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "[m] slots is enough to show something; slots [a] to [b].", "has": "abm", "s": null, "when": "m<=f"}
+{"t": "We're out once slot [b] ends. even [m] slots helps. no gaps.", "has": "bms", "s": "no", "when": "m<=f and f>1"}
+{"t": "All [f] in one block or nothing, and slots [a] to [b].", "has": "abmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "We need [f] together, otherwise it's pointless.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "The full thing takes [f], and even [m] slots helps, and slots [a] to [b].", "has": "abmf", "s": null, "when": "m<=f"}
+{"t": "Slots [a] to [b]. [m] slots is enough to show something.", "has": "abm", "s": null, "when": "m<=f"}
+{"t": "The full thing takes [f]; [m-1] hours on its own is a waste; slots [a] to [b]; no gaps.", "has": "abmfs", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[m-1] hours on its own is a waste - the full thing takes [f] - no gaps - slots [a] to [b].", "has": "abmfs", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "No gaps, and [m] hours gets us something.", "has": "ms", "s": "no", "when": "m<=f and f>1"}
+{"t": "[f] slots for everything, and [m] hours gets us something.", "has": "mf", "s": null, "when": "m<=f"}
+{"t": "We can't start before slot [a]; It is [f] in a row or nothing.", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m] hours is already worth having - a full run is [f] hours - we can't start before slot [a].", "has": "amf", "s": null, "when": "m<=f"}
+{"t": "It can be split up. a full run is [f] hours. we'd be glad of just [m] hours.", "has": "mfs", "s": "yes", "when": "m<=f and f>1"}
+{"t": "If it's only [m-1] hours, skip us; earliest is slot [a].", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots no longer helps, and the full thing takes [f].", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "We need [f] together, otherwise it's pointless - [m-1] slots is no use to us any more.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "We're out once slot [b] ends, and even [m] slots helps.", "has": "bm", "s": null, "when": "m<=f"}
+{"t": "[m-1] slots just isn't useful - we need [f] together, otherwise it's pointless.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "No gaps. we can't start before slot [a]. [m] slots is enough to show something.", "has": "ams", "s": "no", "when": "m<=f and f>1"}
+{"t": "A full run is [f] hours. [m] slots will do for a rough result.", "has": "mf", "s": null, "when": "m<=f"}
+{"t": "[f] back to back or don't bother.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] slots just isn't useful.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "There is no point giving us [m-1] slots.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "If it's only [m-1] hours, skip us. [f] slots for everything. we can't start before slot [a].", "has": "amf", "s": null, "when": "1<m<=f"}
+{"t": "There is no point giving us [m-1] slots.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "Nothing after slot [b] works; [m] slots is enough to show something.", "has": "bm", "s": null, "when": "m<=f"}
+{"t": "Gaps are fine - [m-1] slots is no use to us any more.", "has": "ms", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "Slots [a] to [b] - [m] hours is already worth having - the full thing takes [f] - it can be split up.", "has": "abmfs", "s": "yes", "when": "m<=f and f>1"}
+{"t": "[m-1] hours is not worth setting up for.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "We can't start before slot [a]; [m-1] slots won't do.", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "[m] slots is still useful to us. nothing after slot [b] works.", "has": "bm", "s": null, "when": "m<=f"}
+{"t": "Nothing after slot [b] works; it can be split up; [m-1] slots no longer helps.", "has": "bms", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "[f] in a row or nothing, and [m-1] hours is garbage for us.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] hours is garbage for us, and gaps are fine, and a full run is [f] hours.", "has": "mfs", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "We can't do anything with [m-1] slots, and earliest is slot [a], and the full thing takes [f].", "has": "amf", "s": null, "when": "1<m<=f"}
+{"t": "Gaps are fine; [m] hours is already worth having; we can't start before slot [a].", "has": "ams", "s": "yes", "when": "m<=f and f>1"}
+{"t": "[m-1] slots gets us nothing - earliest is slot [a] - [f] or nothing, spread out is fine.", "has": "amfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "Nothing after slot [b] works; [f] back to back or don't bother; [m-1] slots is no use to us any more.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Slots [a] to [b]. the full thing takes [f]. even [m] slots helps.", "has": "abmf", "s": null, "when": "m<=f"}
+{"t": "[m-1] hours is not worth setting up for - earliest is slot [a].", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "[f] slots for everything - [m-1] slots no longer helps.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "[m] hours is already worth having. the full thing takes [f].", "has": "mf", "s": null, "when": "m<=f"}
+{"t": "[m] hours gets us something - we can't start before slot [a] - a full run is [f] hours.", "has": "amf", "s": null, "when": "m<=f"}
+{"t": "[m-1] slots isn't enough for even a rough result any longer; earliest is slot [a]; no gaps.", "has": "ams", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "It is [f] or nothing, though they can be apart.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "Even [m] slots helps. the full thing takes [f].", "has": "mf", "s": null, "when": "m<=f"}
+{"t": "It is [f] or nothing, though they can be apart.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "No gaps, and even [m] slots helps, and the full thing takes [f], and earliest is slot [a].", "has": "amfs", "s": "no", "when": "m<=f and f>1"}
+{"t": "[m-1] slots just isn't useful. nothing after slot [b] works. a full run is [f] hours.", "has": "bmf", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots won't do.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "The full thing takes [f] - we're out once slot [b] ends - [m-1] slots gets us nothing.", "has": "bmf", "s": null, "when": "1<m<=f"}
+{"t": "We'd be glad of just [m] hours - it has to be one block - we're out once slot [b] ends.", "has": "bms", "s": "no", "when": "m<=f and f>1"}
+{"t": "It is [f] or nothing, though they can be apart; there is no point giving us [m-1] slots.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "Slots [a] to [b]; a full run is [f] hours; [m-1] hours is garbage for us.", "has": "abmf", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots won't do; earliest is slot [a]; It is [f] or nothing, though they can be apart.", "has": "amfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "[m] hours is already worth having. [f] slots for everything.", "has": "mf", "s": null, "when": "m<=f"}
+{"t": "[m-1] slots just isn't useful - we can't start before slot [a] - the full thing takes [f].", "has": "amf", "s": null, "when": "1<m<=f"}
+{"t": "[m] slots is still useful to us - nothing after slot [b] works.", "has": "bm", "s": null, "when": "m<=f"}
+{"t": "It has to be one block, and [m] hours gets us something.", "has": "ms", "s": "no", "when": "m<=f and f>1"}
+{"t": "The full thing takes [f]. [m-1] slots is no use to us any more.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "It is [f] in a row or nothing - [m-1] hours is garbage for us.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m] slots is still useful to us. slots [a] to [b].", "has": "abm", "s": null, "when": "m<=f"}
+{"t": "[m-1] slots no longer helps.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots no longer helps.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "The full thing takes [f] - slots [a] to [b] - we can't do anything with [m-1] slots.", "has": "abmf", "s": null, "when": "1<m<=f"}
+{"t": "Earliest is slot [a]. even [m] slots helps. [f] slots for everything.", "has": "amf", "s": null, "when": "m<=f"}
+{"t": "It is [f] in a row or nothing - slots [a] to [b] - [m-1] slots just isn't useful.", "has": "abmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "The full thing takes [f]; [m] slots is enough to show something.", "has": "mf", "s": null, "when": "m<=f"}
+{"t": "A full run is [f] hours - we'd be glad of just [m] hours.", "has": "mf", "s": null, "when": "m<=f"}
+{"t": "[m] hours is already worth having, and no gaps.", "has": "ms", "s": "no", "when": "m<=f and f>1"}
+{"t": "[m-1] slots isn't enough for even a rough result any longer. [f] or nothing, spread out is fine.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "We'd be glad of just [m] hours.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "[m] slots will do for a rough result - a full run is [f] hours.", "has": "mf", "s": null, "when": "m<=f"}
+{"t": "[m-1] slots won't do; a full run is [f] hours.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots gets us nothing - we can't start before slot [a] - no gaps.", "has": "ams", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[m-1] slots no longer helps.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "Nothing after slot [b] works - we'd be glad of just [m] hours.", "has": "bm", "s": null, "when": "m<=f"}
+{"t": "Earliest is slot [a], and [m-1] hours on its own is a waste.", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] hours is not worth setting up for; we're out once slot [b] ends; all [f] in one block or nothing.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[f] back to back or don't bother. we're out once slot [b] ends. [m-1] hours on its own is a waste.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "It has to be one block. [m-1] hours is not worth setting up for. a full run is [f] hours.", "has": "mfs", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[m-1] slots gets us nothing; it has to be one block; a full run is [f] hours.", "has": "mfs", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "We can't start before slot [a] - we'd be glad of just [m] hours.", "has": "am", "s": null, "when": "m<=f"}
+{"t": "Earliest is slot [a]; the full thing takes [f]; [m-1] hours on its own is a waste.", "has": "amf", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] hours is garbage for us - we can't start before slot [a].", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots is useless to us now, and [f] or nothing, spread out is fine, and we're out once slot [b] ends.", "has": "bmfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "[m-1] slots isn't enough for even a rough result any longer. we're out once slot [b] ends.", "has": "bm", "s": null, "when": "1<m<=f"}
+{"t": "Earliest is slot [a], and [m-1] hours is garbage for us.", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "A full run is [f] hours, and slots [a] to [b], and [m-1] hours is garbage for us, and it can be split up.", "has": "abmfs", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "[m-1] slots won't do; [f] or nothing, spread out is fine.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "[f] slots for everything. we can live with [m] slots. we're out once slot [b] ends.", "has": "bmf", "s": null, "when": "m<=f"}
+{"t": "Slots [a] to [b]; It is [f] or nothing, though they can be apart.", "has": "abmfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "[m-1] slots gets us nothing.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "Earliest is slot [a] - [m] slots is enough to show something - a full run is [f] hours.", "has": "amf", "s": null, "when": "m<=f"}
+{"t": "It has to be one block; a full run is [f] hours; [m-1] hours on its own is a waste.", "has": "mfs", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[m] hours gets us something. slots [a] to [b].", "has": "abm", "s": null, "when": "m<=f"}
+{"t": "We'd be glad of just [m] hours; we can't start before slot [a].", "has": "am", "s": null, "when": "m<=f"}
+{"t": "There is no point giving us [m-1] slots.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "A full run is [f] hours, and [m-1] hours is garbage for us.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots gets us nothing. it has to be one block.", "has": "ms", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[m-1] slots isn't enough for even a rough result any longer, and a full run is [f] hours.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "[f] or nothing, spread out is fine. earliest is slot [a]. [m-1] slots isn't enough for even a rough result any longer.", "has": "amfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "[f] or nothing, spread out is fine.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "Earliest is slot [a]; it has to be one block; [m-1] slots won't do.", "has": "ams", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "Earliest is slot [a]; [f] back to back or don't bother.", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "We're out once slot [b] ends; the full thing takes [f]; [m-1] slots gets us nothing; gaps are fine.", "has": "bmfs", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "Gaps are fine - don't bother with [m-1] slots.", "has": "ms", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "[f] in a row or nothing.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "If it's only [m-1] hours, skip us; all [f] in one block or nothing; earliest is slot [a].", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] hours is garbage for us. the full thing takes [f]. no gaps.", "has": "mfs", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "We can live with [m] slots.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "[m-1] hours on its own is a waste. It is [f] in a row or nothing. we can't start before slot [a].", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] slots isn't enough for even a rough result any longer.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots no longer helps. gaps are fine. [f] slots for everything.", "has": "mfs", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "[m-1] hours is not worth setting up for.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] hours is garbage for us - gaps are fine - slots [a] to [b].", "has": "abms", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "[m-1] slots just isn't useful - we can't start before slot [a].", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "Earliest is slot [a]. [m] hours gets us something.", "has": "am", "s": null, "when": "m<=f"}
+{"t": "[f] in a row or nothing.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[f] in a row or nothing - [m-1] hours is garbage for us.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "Slots [a] to [b]; [m] hours gets us something.", "has": "abm", "s": null, "when": "m<=f"}
+{"t": "[m] slots is enough to show something. it has to be one block.", "has": "ms", "s": "no", "when": "m<=f and f>1"}
+{"t": "[m-1] slots no longer helps.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "It has to be one block; [m-1] hours is not worth setting up for; slots [a] to [b].", "has": "abms", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[m] hours gets us something.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "[f] straight hours or no result at all.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "All [f] in one block or nothing, and [m-1] slots is useless to us now.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "It can be split up. we'd be glad of just [m] hours.", "has": "ms", "s": "yes", "when": "m<=f and f>1"}
+{"t": "Earliest is slot [a] - [f] or nothing, spread out is fine.", "has": "amfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "[m] hours is already worth having.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "It is [f] or nothing, though they can be apart; we can't start before slot [a].", "has": "amfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "Earliest is slot [a] - we need [f] together, otherwise it's pointless.", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[f] straight hours or no result at all; we can't start before slot [a]; [m-1] slots is useless to us now.", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] slots is useless to us now. [f] slots for everything.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] hours is not worth setting up for - [f] straight hours or no result at all.", "has": "mfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[f] slots for everything - we can't do anything with [m-1] slots.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "We'd be glad of just [m] hours, and we're out once slot [b] ends.", "has": "bm", "s": null, "when": "m<=f"}
+{"t": "[m-1] slots isn't enough for even a rough result any longer - no gaps - earliest is slot [a].", "has": "ams", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[m] hours gets us something.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "[m-1] slots no longer helps.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "[f] slots for everything. earliest is slot [a]. don't bother with [m-1] slots.", "has": "amf", "s": null, "when": "1<m<=f"}
+{"t": "The full thing takes [f]. if it's only [m-1] hours, skip us. slots [a] to [b].", "has": "abmf", "s": null, "when": "1<m<=f"}
+{"t": "We need [f] together, otherwise it's pointless. earliest is slot [a].", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "No gaps; don't bother with [m-1] slots; slots [a] to [b].", "has": "abms", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "There is no point giving us [m-1] slots - [f] or nothing, spread out is fine - earliest is slot [a].", "has": "amfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "Earliest is slot [a], and we need [f] together, otherwise it's pointless, and [m-1] slots is useless to us now.", "has": "amfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] slots is no use to us any more - [f] slots for everything.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "We can't start before slot [a] - [m-1] slots is useless to us now.", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "There is no point giving us [m-1] slots, and no gaps, and we can't start before slot [a].", "has": "ams", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[f] or nothing, spread out is fine.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "Slots [a] to [b] - if it's only [m-1] hours, skip us - it has to be one block.", "has": "abms", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[f] slots for everything; [m-1] hours is not worth setting up for.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "Earliest is slot [a] - [m-1] slots is no use to us any more - [f] or nothing, spread out is fine.", "has": "amfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "[m-1] slots just isn't useful, and the full thing takes [f], and earliest is slot [a].", "has": "amf", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots is no use to us any more; earliest is slot [a].", "has": "am", "s": null, "when": "1<m<=f"}
+{"t": "Slots [a] to [b], and [f] straight hours or no result at all.", "has": "abmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] slots isn't enough for even a rough result any longer.", "has": "m", "s": null, "when": "1<m<=f"}
+{"t": "A full run is [f] hours, and we can't start before slot [a], and [m] slots is still useful to us.", "has": "amf", "s": null, "when": "m<=f"}
+{"t": "It is [f] or nothing, though they can be apart.", "has": "mfs", "s": "yes", "when": "m==f and m>1"}
+{"t": "All [f] in one block or nothing; nothing after slot [b] works.", "has": "bmfs", "s": "no", "when": "m==f and m>1"}
+{"t": "[m-1] slots gets us nothing - we're out once slot [b] ends.", "has": "bm", "s": null, "when": "1<m<=f"}
+{"t": "[m-1] slots gets us nothing - [f] slots for everything.", "has": "mf", "s": null, "when": "1<m<=f"}
+{"t": "We're out once slot [b] ends - we'd be glad of just [m] hours.", "has": "bm", "s": null, "when": "m<=f"}
+{"t": "Gaps are fine. [m-1] hours is not worth setting up for. earliest is slot [a].", "has": "ams", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "It has to be one block; nothing after slot [b] works; if it's only [m-1] hours, skip us.", "has": "bms", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "[m-1] slots just isn't useful - it has to be one block.", "has": "ms", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "A full run is [f] hours; [m] slots is still useful to us.", "has": "mf", "s": null, "when": "m<=f"}
+{"t": "[m-1] slots isn't enough for even a rough result any longer, and slots [a] to [b].", "has": "abm", "s": null, "when": "1<m<=f"}
+{"t": "It has to be one block, and we can't do anything with [m-1] slots.", "has": "ms", "s": "no", "when": "1<m<=f and f>1"}
+{"t": "Slots [a] to [b] - [m-1] hours on its own is a waste.", "has": "abm", "s": null, "when": "1<m<=f"}
+{"t": "[f] slots for everything, and [m] slots is still useful to us.", "has": "mf", "s": null, "when": "m<=f"}
+{"t": "It can be split up - don't bother with [m-1] slots.", "has": "ms", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "[m] slots is still useful to us.", "has": "m", "s": null, "when": "m<=f"}
+{"t": "It can be split up. there is no point giving us [m-1] slots. the full thing takes [f].", "has": "mfs", "s": "yes", "when": "1<m<=f and f>1"}
+{"t": "No gaps, and [m] slots is enough to show something.", "has": "ms", "s": "no", "when": "m<=f and f>1"}
+{"t": "It is [f] in a row or nothing; [m-1] slots won't do.", "has": "mfs", "s": "no", "when": "m==f and m>1"}

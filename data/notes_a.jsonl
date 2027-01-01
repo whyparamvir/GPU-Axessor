@@ -1,0 +1,300 @@
+{"t":"Train gets us in for [a]. Last bus means [b] is our last go. [m] hrs buys a paragraph, [f] the chapter. We can save between visits.","has":"abmfs","s":"yes"}
+{"t":"Teaching thru [a-1], collecting kids from [b+1] onwards. Need [m] for a trace or [f] total for the series, all back to back please, gel sets.","has":"abmfs","s":"no","when":"a>1 and b<9"}
+{"t":"We have cover [a] to [b] inclusive. First usable read after [m] hours and the lot after [f]. Fine to dip in and out.","has":"abmfs","s":"yes"}
+{"t":"Nobody can get there till [a], movers coming straight after [b]. [f] slots to finish everything, [m] slots minimum to get anything. Don't break the run!","has":"abmfs","s":"no"}
+{"t":"lab pass valid [a]–[b]. Can do bits on different turns as it remembers position. [m] slots = rough map, [f] = all layers","has":"abmfs","s":"yes"}
+{"t":"Earliest [a] thanks to anatomy. Night crew takes over at [b+1]. Warmup lost if we stop so one stretch. Pilot needs [m] h, paper needs [f] h overall.","has":"abmfs","s":"no","when":"b<9"}
+{"t":"Van's ours from [a] through [b]; need [f] hours for both racks ([m] for a sample). Gaps won't hurt.","has":"abmfs","s":"yes"}
+{"t":"first possible is [a] after rounds / last [b] before rounds again / [m] for one panel / [f] for entire poster / adjacent only","has":"abmfs","s":"no"}
+{"t":"Who's doing the rota? Put us anywhere from [a] up to and including [b]. A snippet takes [m], entire recording takes [f]. Pauses ok, digital source.","has":"abmfs","s":"yes"}
+{"t":"Lecture eats everything up to and including [a-1]. Free then through [b]. Minimum [m] slots for preliminary figures, [f] total to submit. Has to be continuous or temp drops.","has":"abmfs","s":"no","when":"a>1"}
+{"t":"[a] earliest dropoff, [b] last slot before daycare pickup. Happy with scattered hours. Need [m] to show a trend, [f] to nail down all points.","has":"abmfs","s":"yes"}
+{"t":"Our tutor can supervise slots [a] thru [b] only. It's [f] hrs start to finish, though [m] gets a draft. No stopping midway even for draft.","has":"abmfs","s":"no"}
+{"t":"after the [a-1:ord] slot i'm off reception duty, free until end of [b]. [m] hours for a peek, [f] for everything. share me around, breaks fine","has":"abmfs","s":"yes","when":"a>1"}
+{"t":"Course starts taking the kit at [b+1], we can't start before [a]. For a baseline allow [m], for the entire sweep [f]. Needle wanders if released so side by side.","has":"abmfs","s":"no","when":"b<9"}
+{"t":"Union meeting means first slot [a]. Last [b] (train). Can log out and come back. [f] slots covers the workbook, [m] gets the first exercise done.","has":"abmfs","s":"yes"}
+{"t":"[a] to [b] only cos of the dog sitter. Need a run of [m] for proof of concept or [f] for final build. Absolutely no gaps.","has":"abmfs","s":"no"}
+{"t":"The courier gets samples here just in time for [a], they're going back right after [b]. [m]h for a spot check, [f]h for all tests. Interruptions are fine.","has":"abmfs","s":"yes"}
+{"t":"Can make the [a:ord] slot at earliest and [b:ord] at latest. [m] slots minimum to get audio; [f] total to get all channels. Single block, clock loses sync.","has":"abmfs","s":"no"}
+{"t":"I'm on campus only [a]-[b] between shifts. Can come back for seconds later in that window. [m] slots gets an abstract, [f] a paper.","has":"abmfs","s":"yes"}
+{"t":"From [a] through [b] we have a key. [f] hours for the set vs [m] for a taster. Keep together as the lamp needs to stay on.","has":"abmfs","s":"no"}
+{"t":"Placement done after [a-1], next class starts [b+1]. [m] for thumbnail, [f] for whole image. Tiles save separately so we can skip slots.","has":"abmfs","s":"yes","when":"a>1 and b<9"}
+{"t":"Only [a] through [b] works with school run. Please give consecutive hours. We see first signal at [m] hrs and finish at [f] hrs.","has":"abmfs","s":"no"}
+{"t":"Our first chance is [a] when stores opens. Off to a talk after slot [b] so that's it. Need [f] for all scans, [m] for preview. Can pause and resume any time.","has":"abmfs","s":"yes"}
+{"t":"book us in the [a]–[b] window pls. [m] hrs bare min for a table, [f] for entire report. can't hand over and restart, paste dries out","has":"abmfs","s":"no"}
+{"t":"Just checked the ferry timetable. Earliest [a], latest [b]. Gaps actually handy for lunch. A section needs [m] hours, whole lot [f].","has":"abmfs","s":"yes"}
+{"t":"Exam till end of slot [a-1]. On duty again from [b+1]. Need an unbroken [f] hours to finish, or unbroken [m] to salvage some results.","has":"abmfs","s":"no","when":"a>1 and b<9"}
+{"t":"[a] first cos the mount arrives then, [b] last cos it goes next door after. [m] for basic alignment, [f] to complete calibration. Happy to jump off and back on between bookings.","has":"abmfs","s":"yes"}
+{"t":"Available [a] through [b] between clinics. Minimum viable clip takes [m] slots. Entire film takes [f]. Once we roll we can't cut away.","has":"abmfs","s":"no"}
+{"t":"Visitors here just for slots [a] to [b]. We can squeeze around other bookings, no need to be consecutive. [f] hours for all demos or [m] for a taste.","has":"abmfs","s":"yes"}
+{"t":"First [a] after my driving lesson. Can stay to end of [b] latest. A rough profile is [m] hours and the complete profile [f] total. All in a row or it spoils.","has":"abmfs","s":"no"}
+{"t":"[m] to see a band, [f] to run the gel library. Slots [a] through [b] are when the assistant is here. Can split across visits.","has":"abmfs","s":"yes"}
+{"t":"Room unlocks for [a]. Security clears us out after [b]. One continuous booking needed, [m] hrs buys a sketch and [f] buys the finished drawing.","has":"abmfs","s":"no"}
+{"t":"I can only do [a] to [b] (hospital bus). If you have holes I'll take them separately. First export needs [m] slots; all files need [f].","has":"abmfs","s":"yes"}
+{"t":"[f] slots gives the whole sequence and [m] the opening bit. Between seminars we can use [a] thru [b]. No intermission possible, live feed.","has":"abmfs","s":"no"}
+{"t":"Nobody's around for the [a-1:ord] or earlier. Got someone from the very next slot through [b] only. Can hop on/off. [m] h to get a checksum sample, [f] h all drives.","has":"abmfs","s":"yes","when":"a>1"}
+{"t":"My childcare starts at [a] and runs out at the end of [b]. Need adjacent slots, [m] for practice data or [f] for the entire trial.","has":"abmfs","s":"no"}
+{"t":"Our bus window is [a]..[b] inclusive. Save points work now so breaks ok! [m] for first pass and [f] total for finished model.","has":"abmfs","s":"yes"}
+{"t":"Sample only stable from start of [a] to end of [b]. No pauses once loaded. We need [f] hours to characterise it completely, [m] for a rough ID.","has":"abmfs","s":"no"}
+{"t":"[a] earliest because induction. The next group takes over at [b+1]. Allow [m] for synopsis, [f] for transcript. Can slot us into separate cancellations.","has":"abmfs","s":"yes","when":"b<9"}
+{"t":"can do [a]-[b] only. have to keep the pump running so all together. [m]h to see flow at all [f]h for the whole curve","has":"abmfs","s":"no"}
+{"t":"Just got the rota from work, I'm clear from [a] till [b] inclusive only. A single plate takes [m], entire stack [f]. Nonadjacent times work.","has":"abmfs","s":"yes"}
+{"t":"Please reserve one uninterrupted stretch within [a] to [b], the hours we have the trolley. [m] slots for a basic plot, [f] for publication plots.","has":"abmfs","s":"no"}
+{"t":"Flat inspection keeps me home through [a-1], then free through [b] latest. Happy to pop in more than once. Need [f] for everything or [m] for one example.","has":"abmfs","s":"yes","when":"a>1"}
+{"t":"Earliest we can haul it over is [a]. Last slot before return is [b]. [m] hours gets a reading, [f] the whole log. Can't stop logging in between.","has":"abmfs","s":"no"}
+{"t":"Between my two tutorials I've got [a] through [b]. Bits and pieces are fine, each slide stands alone. [m] hrs min for a slide, [f] hrs for the box.","has":"abmfs","s":"yes"}
+{"t":"Slot [a] is first after safety briefing and [b] is last before teardown. For outline need [m] slots, for done job [f]. Must stay together, vacuum.","has":"abmfs","s":"no"}
+{"t":"[a] to [b] is all the time my ride allows. OK to book me either side of somebody else. Need [m] hours to draft a page, [f] for complete booklet.","has":"abmfs","s":"yes"}
+{"t":"We need [f] hours for the dataset ([m] minimum to get a subset). Supervisor only available slots [a]–[b]. One sitting required even for subset.","has":"abmfs","s":"no"}
+{"t":"Can't come before slot [a] as I'm signing for a parcel. Shift starts slot [b+1]. Splitting fine. [m] to do a corner, [f] to digitise whole sheet.","has":"abmfs","s":"yes","when":"b<9"}
+{"t":"My ONLY gap is [a] thru [b]. [m] hrs for quick pass, [f] for detailed one. Keep slots touching, takes forever to re-zero and we can't do it twice.","has":"abmfs","s":"no"}
+{"t":"Lab coats lent to us for [a] to [b] only lol. We can do stops and starts. It's [m] slots for preliminary counts or [f] altogether for final counts.","has":"abmfs","s":"yes"}
+{"t":"First slot we can use is [a], then we're kicked out as [b+1] begins. [m] for a small batch [f] for whole order. Mixer must run straight through.","has":"abmfs","s":"no","when":"b<9"}
+{"t":"Our TA's in from [a] to end of [b] only. Can turn over to other people mid job as we have checkpoints. Budget [f] hours to finish, [m] for demo.","has":"abmfs","s":"yes"}
+{"t":"got practice both ends so just [a] to [b]. need [m] to hear a sample and [f] for the album. no slots apart pls, tape has to keep moving","has":"abmfs","s":"no"}
+{"t":"Arrival [a] earliest by shuttle, departure after [b] latest. Can use stray hours. Mini survey takes [m] and the entire grid [f].","has":"abmfs","s":"yes"}
+{"t":"We're on the other rig through [a-1]. Then available through [b] and that's our lot. [f] for all runs or [m] for scout run. No gaps as we share one gas charge.","has":"abmfs","s":"no","when":"a>1"}
+{"t":"Earliest after pharmacy is [a]; last before work [b]. Don't mind a gap or three. Need [m] hrs for one swatch, [f] hrs for catalogue.","has":"abmfs","s":"yes"}
+{"t":"Cab booked so must fit inside [a]–[b]. Can't pause, we lose pressure. Partial data at [m] hours, final at [f].","has":"abmfs","s":"no"}
+{"t":"I have the dongle only for slots [a] through [b]. It stores progress so feel free to scatter mine. [f] slots renders all views, [m] gets a still.","has":"abmfs","s":"yes"}
+{"t":"the fitter leaves just before [a], joiners take over straight after [b], thats our window. [m] hrs to test fit [f] hrs to finish. must do in one go","has":"abmfs","s":"no"}
+{"t":"Only free [a] through [b] due to marking. [f] hours to do class set, [m] to get one answer key. Can't break off once started.","has":"abmfs","s":"no"}
+{"t":"[a] is as early as the keyholder can come and [b] our last before lockup. [m] for highlights, [f] for complete show. Fine giving the seat up and returning.","has":"abmfs","s":"yes"}
+{"t":"Need [m] h at least for a draft, [f] h to sign off. Slots [a] to [b] only as I'm covering phones outside that. Put me in whatever little gaps you have.","has":"abmfs","s":"yes"}
+{"t":"Access starts [a]. From [b+1] the room's for exams. Detector drifts if released so side by side. [m] hrs buys a point, [f] hrs all points.","has":"abmfs","s":"no","when":"b<9"}
+{"t":"I finish invigilating end of [a-1], can stay till [b] included at most. [m] slots trial or [f] proper run, either way contiguous.","has":"abmfs","s":"no","when":"a>1"}
+{"t":"Please work round our train times, [a] first possible and [b] last possible. [f] hours for entire map incl [m] for a rough coastline. Break it up however you like.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"[a]-[b] only, borrowing a camera. Need all our time in one chunk for timelapse. [m] gets a short clip and [f] the entire cycle.","has":"abmfs","s":"no"}
+{"t":"Available once unloading finishes at end of [a-1] until end of [b] latest. We can rejoin the queue between turns. [m] for a test print, [f] for entire edition.","has":"abmfs","s":"yes","when":"a>1"}
+{"t":"Need a stretch without anyone in between. The rig resets. We have the room [a] to [b] only and need [m] for an estimate or [f] for exact figures.","has":"abmfs","s":"no"}
+{"t":"School bus dictates [a] at earliest [b] at latest. [m] slots for pilot & [f] total for whole study. Can take time out between slots.","has":"abmfs","s":"yes"}
+{"t":"Slots [a] through [b] are when the archive lets us have the negatives. Separate sittings ok. [m] hrs for contact sheet vs [f] for scans of everything.","has":"abmfs","s":"yes"}
+{"t":"Construction noise stops in time for [a] and resumes at [b+1]. That's our only chance. Audio must be continuous. [f] hours for whole piece, [m] for opening movement.","has":"abmfs","s":"no","when":"b<9"}
+{"t":"Earliest [a] after lunch service, last [b] before prep. [m] hours to make a sample, [f] to make the order. Batch can't be left midway.","has":"abmfs","s":"no"}
+{"t":"I'll be in the building from [a] through [b] only. It's [m]h to proof a page and [f]h for the chapter. Can break for other people.","has":"abmfs","s":"yes"}
+{"t":"Only have the lens [a] to [b]. [f] hrs for mosaic / [m] for centre tile. Saves per tile so our slots can be apart.","has":"abmfs","s":"yes"}
+{"t":"Landlord visit, so earliest slot [a]. Rehearsal, so latest [b]. Min [m] for some motion data or [f] for whole dance. Must run continuously.","has":"abmfs","s":"no"}
+{"t":"can book from [a] up to [b] incl, outside that i teach. [m] to get the gist and [f] for a clean copy. feel free to split mine up","has":"abmfs","s":"yes"}
+{"t":"We're waiting for ice until the [a:ord] slot and have to leave after the [b:ord]. Need [m] for preliminary cooling data or [f] for whole curve. No pauses possible.","has":"abmfs","s":"no"}
+{"t":"[a] to end of [b] is it for our group, field trip either side. Give us [m] slots for transect A or [f] for whole site, back to back in both cases.","has":"abmfs","s":"no"}
+{"t":"Once my car's ready I can do [a] onwards, last chance [b] before pickup. [m] for test file [f] for entire folder. Can chuck me in random spare hours.","has":"abmfs","s":"yes"}
+{"t":"Nursery hours give me slots [a]–[b] only. Need an uninterrupted go (seal goes if stopped). [f] h for final casting, [m] h for a test cast.","has":"abmfs","s":"no"}
+{"t":"We can borrow it starting [a], due back after [b]. Fine to take turns with another team. [m] hrs to classify a few, [f] to classify the lot.","has":"abmfs","s":"yes"}
+{"t":"seminar through [a-1] and another starting [b+1]. Need [m] slots for outline or [f] for writeup. Separate hours no issue.","has":"abmfs","s":"yes","when":"a>1 and b<9"}
+{"t":"Can start no sooner than [a] (parcel) and use nothing past [b] (coach home). [m] hours minimum for any result; [f] to finish. Do not separate, resin hardens.","has":"abmfs","s":"no"}
+{"t":"Caretaker says we get [a] thru [b], nothing else. One stretch only, lights have to stay steady. At [m] hrs we get a proof and at [f] the finished exposure.","has":"abmfs","s":"no"}
+{"t":"I can be there [a] to [b] inclusive only, lift issues. [m] for bare bones version and another [f-m] to complete. Can come and go between slots.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"Need [f] hours for all specimens, [m] for first result. Lab aide starts at [a] and leaves after [b], so only then. Book across gaps if necessary.","has":"abmfs","s":"yes"}
+{"t":"[a] first once the choir's gone. [b] last before cleaners. For excerpt [m] slots, for concert [f]. Have to be consecutive to keep mic levels.","has":"abmfs","s":"no"}
+{"t":"During my swap I can get there only [a]-[b]. Happy to pause for someone's class. Need [m] for a mockup, [f] for finished part.","has":"abmfs","s":"yes"}
+{"t":"Equipment arrives for [a] earliest. Driver comes back as [b+1] starts. [m] gets just a trend vs [f] for all readings. No breaking up the time, battery test.","has":"abmfs","s":"no","when":"b<9"}
+{"t":"Got a plumber at home till end of [a-1]. Then free thru [b] latest. Need [f] hrs to clear backlog, [m] to get urgent bit done. Scatter away!","has":"abmfs","s":"yes","when":"a>1"}
+{"t":"Only here for slots [a] through [b] with exchange class. [m] for intro exercise, [f] for all exercises. Can stop and restart.","has":"abmfs","s":"yes"}
+{"t":"[a] earliest (first tram), [b] latest (last tram). One continuous stretch of [m] for basic reading or [f] for complete spectrum needed.","has":"abmfs","s":"no"}
+{"t":"I have to be at the desk except during [a] through [b]. No split shifts on machine please, we lose the reference. [m] hrs rough check, [f] hrs detailed audit.","has":"abmfs","s":"no"}
+{"t":"We're good from [a] when the adapter comes till [b] included when it's due back. Disjoint hours welcome. [m] to copy a sample and [f] for whole disk.","has":"abmfs","s":"yes"}
+{"t":"Slots [a] to [b] only for us per room booking. All together essential as mould cools. Allow [f] slots to do both halves, [m] slots for a test piece.","has":"abmfs","s":"no"}
+{"t":"After lab meeting first I can manage is [a]. I'm gone after [b]. [m] slots = some usable frames [f] = whole reel. Can pause, the counter saves.","has":"abmfs","s":"yes"}
+{"t":"[a] thru [b] between trains only. We're doing a decay curve so can't let anyone in halfway. [m] for initial slope and [f] for whole thing.","has":"abmfs","s":"no"}
+{"t":"Could use cancellations even hours apart. Only in town [a] through [b]. A teaser needs [m] slots and final cut [f].","has":"abmfs","s":"yes"}
+{"t":"Tennis lesson ends just in time for [a]. Last slot I can stay for is [b]. Need [m] for a few labels, [f] for every box. Can spread them out.","has":"abmfs","s":"yes"}
+{"t":"Please keep my booking in one piece within [a]..[b], my only free time. First usable section after [m] h, whole core after [f] h.","has":"abmfs","s":"no"}
+{"t":"Can't access before [a], and maintenance starts at [b+1]. [f] slots to do all speeds (minimum [m] for low speed only). Slots have to touch, wheel stays spinning.","has":"abmfs","s":"no","when":"b<9"}
+{"t":"Bus replacement means no earlier than [a] no later than [b]. [m] hrs for the short questionnaire, [f] for entire battery. Can leave and come back.","has":"abmfs","s":"yes"}
+{"t":"Just [a] up to and including [b] when we have cover. Need [m] hrs for first usable values, [f] for finished experiment. All in one hit, no way to pause.","has":"abmfs","s":"no"}
+{"t":"The babysitter can only do slots [a] to [b]. I'll take any scattered slots in there. Need [f] for the entire stack or [m] to get through priority slides.","has":"abmfs","s":"yes"}
+{"t":"Slots [a]–[b] only as training either side. Need [m] for a rough mesh and [f] for final surface. Saved mesh reloads so taking breaks works.","has":"abmfs","s":"yes"}
+{"t":"After tools arrive slot [a] is first possible, [b] last before return. [m] slots to machine a blank, [f] for finished job. Mustn't unclamp midway so no gaps.","has":"abmfs","s":"no"}
+{"t":"[m] to get a pulse reading, [f] to capture whole session. Continuous hours compulsory. Can only do [a] thru [b] with our coach there.","has":"abmfs","s":"no"}
+{"t":"Can't do [a-1] or earlier due to viva. Can do from the following slot to end [b] latest. [f] hours to finish, [m] to get a draft. Fine slot hopping.","has":"abmfs","s":"yes","when":"a>1"}
+{"t":"We have access between [a] and [b] inclusive only. Scatter us around the timetable if that helps. [m] for sample translation and [f] for entire text.","has":"abmfs","s":"yes"}
+{"t":"Earliest [a] after vet, latest [b] before shift. Need back-to-back hours for the pressure hold. [m] for quick leak check, [f] for proper certification.","has":"abmfs","s":"no"}
+{"t":"Can ONLY use slots [a] to [b] due to lift sharing. A page is [m] h, the book is [f] h. One uninterrupted go, scanner forgets alignment.","has":"abmfs","s":"no"}
+{"t":"First [a] when technician gets in. Last [b] before they go. Can divide the work between nonconsecutive hours. [m] for test pattern [f] for entire roll.","has":"abmfs","s":"yes"}
+{"t":"No one can let us in till [a], and from [b+1] the studio's taken. Require [m] for some clean audio, [f] for all takes. Must be one block.","has":"abmfs","s":"no","when":"b<9"}
+{"t":"We only got permission for [a] thru [b]. Need [f] slots to get all angles combined, [m] for front view alone. Can take a break between bookings.","has":"abmfs","s":"yes"}
+{"t":"Available [a] to [b] only between lectures. Don't mind being dotted about. After [m] hours there's a summary, after [f] a finished analysis.","has":"abmfs","s":"yes"}
+{"t":"[a] first slot after shift change, [b] last before safety drill. [m] slots min for a spot weld sample and [f] for complete assembly. No interruptions allowed.","has":"abmfs","s":"no"}
+{"t":"Kitchen rota leaves us just [a] through [b]. [f] h to log entire cooling process or [m] h for first part. All in sequence or data useless.","has":"abmfs","s":"no"}
+{"t":"Parcel van turns up for [a], takes the box away at end of [b]. That's it for us. [m] slots for one item [f] for whole box. Can take isolated slots.","has":"abmfs","s":"yes"}
+{"t":"My only window is [a]-[b] (site visit). Give me consecutive hours please, sensor resets if I step away. [m] for a snapshot, [f] for a day's worth of data.","has":"abmfs","s":"no"}
+{"t":"[a] earliest because of road closure. [b] last cos the lift home won't wait. It bookmarks so we're ok coming back after gaps. [m] hours to index one shelf, [f] for all.","has":"abmfs","s":"yes"}
+{"t":"Only time we can have both operators is [a] through [b]. [f] slots does the lot, [m] gets usable scrapings. Must all follow each other, sample thaws.","has":"abmfs","s":"no"}
+{"t":"Have to stay with the delivery till [a-1] ends. Free after that thru [b] latest. Need [m] for quick proof or [f] to print all, broken up is ok.","has":"abmfs","s":"yes","when":"a>1"}
+{"t":"We're in a workshop except for [a]..[b]. Can do an hour here an hour there. [m] total for starter pack or [f] for all modules.","has":"abmfs","s":"yes"}
+{"t":"First possible [a] when shade reaches the bench. Last [b] before sun comes back. One continuous exposure required. [m] hrs faint outline [f] hrs finished print.","has":"abmfs","s":"no"}
+{"t":"Slot [a] opens our access and we're out at the end of [b]. Need [m] to hear anything useful and [f] for entire interview. Can't interrupt the session.","has":"abmfs","s":"no"}
+{"t":"Got slots [a] through [b] free only, family lunch after. [m] hrs for the cover, [f] incl the inside pages to finish. Gaps no bother.","has":"abmfs","s":"yes"}
+{"t":"Shared van gives us [a] through [b] only. Minimum [m] slots to see growth and [f] to catch whole cycle. Don't split it, incubator must stay shut.","has":"abmfs","s":"no"}
+{"t":"[f] slots for the lot. We'd have something to show after [m]. Can use slots apart since each run saves. Only [a]-[b] fits round teaching.","has":"abmfs","s":"yes"}
+{"t":"Bus in means first [a]. Bus out means last [b]. No leaving halfway, stage has to stay level. [m] hrs for one focus plane, [f] for entire stack.","has":"abmfs","s":"no"}
+{"t":"[a] through [b] only for us while parents have the baby. Can hop off and back on. [m] to get one panel done / [f] to do whole mural.","has":"abmfs","s":"yes"}
+{"t":"The room is ours from [a] until the other booking begins at [b+1]. Need an unbroken block for live capture, [m] slots for extract or [f] for everything.","has":"abmfs","s":"no","when":"b<9"}
+{"t":"Have demo duty through slot [a-1], then free through [b] and no later. Happy to trade turns. [m] hours makes a prototype and [f] gets final version.","has":"abmfs","s":"yes","when":"a>1"}
+{"t":"Library shift pins me to [a]–[b] only. [m] for first box, [f] total for whole collection. No problem if other people go in between.","has":"abmfs","s":"yes"}
+{"t":"Security escort available only slots [a] thru [b]. We have to do it all at once. [f] hrs for whole inspection, [m] for preliminary check.","has":"abmfs","s":"no"}
+{"t":"Have the recorder just [a] through [b]. [m] hours for some birdsong, [f] hours for complete survey. Continuous time essential to measure intervals.","has":"abmfs","s":"no"}
+{"t":"[a] first after breakfast shift and [b] last before I go back. Split as much as needed. [m] slots to sort a tray, [f] for everything in freezer.","has":"abmfs","s":"yes"}
+{"t":"Not in before [a], not here after [b], trains are a mess. For a test strip we need [m] h, for final print [f]. Single sitting only.","has":"abmfs","s":"no"}
+{"t":"We've got [a] up to [b] inclusive and that's all thanks to tutorials. [m] hrs to get a partial list, [f] to finish. Saving works so any gaps fine.","has":"abmfs","s":"yes"}
+{"t":"Slot [a] earliest start on account of buses. Slot [b] latest finish for same reason. [f] for all measurements [m] for indicative ones. One stretch mandatory.","has":"abmfs","s":"no"}
+{"t":"Just got gate times. Can be inside from [a] through [b] only. Fine with several visits. After [m] h we'd have a sample and after [f] h all the scans.","has":"abmfs","s":"yes"}
+{"t":"My practical ends after [a-1], next one starts [b+1]. Need [m] for short trial, [f] for final trial. All hours together, we can't pause heat treatment.","has":"abmfs","s":"no","when":"a>1 and b<9"}
+{"t":"Can only get the wheelchair van for [a]-[b]. A few results take [m] slots and entire series takes [f]. Can spread slots within there.","has":"abmfs","s":"yes"}
+{"t":"Slots [a] through [b] are our only ones with a translator. Please keep consecutive, it's live. [m] hours for summary feed, [f] for session end to end.","has":"abmfs","s":"no"}
+{"t":"I can get away from the stall for [a] through [b] only. [f] slots clears orders [m] gets a sample out. Can take separated hours no worries.","has":"abmfs","s":"yes"}
+{"t":"Access [a] to end [b] only as scaffold goes up after. Need [m] for first pass [f] for complete scan. No room for a break as targets shift.","has":"abmfs","s":"no"}
+{"t":"Got a pass for slots [a] thru [b] only. [m] for a rough transcription plus [f-m] more to finish. Doesn't matter how far apart the slots are.","has":"abmfs","s":"yes","when":"f>m"}
+{"t":"[a] is first after our group meeting. Last is [b] before I teach. Must go straight through as filter clogs on restart. [m] for a vial, [f] for the batch.","has":"abmfs","s":"no"}
+{"t":"Only free [a] to [b], booked solid elsewhere. Take us off the machine between slots if needed, we can resume. [f] hrs for entire report, [m] for main graph.","has":"abmfs","s":"yes"}
+{"t":"[a] earliest after drop off, [b] latest before collect. Need [m] for short version or [f] for whole presentation. Please no gaps at all, stream is live.","has":"abmfs","s":"no"}
+{"t":"Scratch [x] for arrival. The replacement bus gets me there for [a] at the earliest.","has":"a","s":null}
+{"t":"Turns out the buffer survives logout! We can give up the chair and come back now.","has":"s","s":"yes"}
+{"t":"That [x] was from last term's handout. Whole workbook actually takes [f] slots and needs doing in one sitting.","has":"fs","s":"no"}
+{"t":"Sitter has a class so [b] is now the last slot I can stay for, sorry.","has":"b","s":null}
+{"t":"Update from bench, first visible band takes [m] hrs, not [x].","has":"m","s":null}
+{"t":"Rail strike off. Replace the old window starting at [x] with [a] through [b] inclusive.","has":"ab","s":null}
+{"t":"I said all together yesterday but the new drive saves progress. Feel free to separate our bookings. Still can't get in till [a].","has":"as","s":"yes"}
+{"t":"Change that please, slides dry too fast to let someone else on between hours.","has":"s","s":"no"}
+{"t":"Recounted the trays. [f] hours to finish the lot now. Bin the estimate of [x].","has":"f","s":null}
+{"t":"Correction for short and long cuts respectively, [m] and [f] hours. I'd counted the credits twice.","has":"mf","s":null}
+{"t":"Dentist moved me, so earliest is the [a:ord] slot now. Slot [x] was a guess.","has":"a","s":null}
+{"t":"Actually I can duck in and out between duties. Last slot I can do is [b] now.","has":"bs","s":"yes"}
+{"t":"Bad news about the clamp. Can't unmount halfway anymore so one stretch, and even a trial takes [m] hours now.","has":"ms","s":"no"}
+{"t":"They brought the next booking forward. It starts at [b+1] so we're out by then.","has":"b","s":null,"when":"b<9"}
+{"t":"Found the missing folder, total to scan everything goes to [f] hrs. Old [x] won't apply.","has":"f","s":null}
+{"t":"Ignore the consecutive box I ticked, the jobs queue independently so breaks are fine.","has":"s","s":"yes"}
+{"t":"Change of plan can we have everything back to back please? Required for the new sensor. Earliest [a] after setup.","has":"as","s":"no"}
+{"t":"Lab partner corrected my maths. Minimum for a plausible fit is [m] slots. Cross out [x].","has":"m","s":null}
+{"t":"New loan times mean we get the stand starting [a], return immediately after [b].","has":"ab","s":null}
+{"t":"It DOES remember its place, tested it. Splitting ok and [m] hours min for the preview now.","has":"ms","s":"yes"}
+{"t":"Sorry for another change. Need one continuous booking. Last possible slot is [b] with the new rota.","has":"bs","s":"no"}
+{"t":"Was down for a finish by [x]. Can stay through the [b:ord] slot now, no later.","has":"b","s":null}
+{"t":"Addendum, [f] hrs start to finish on the new rig, first useful reading after [m].","has":"mf","s":null}
+{"t":"Finally got timetable. Can't leave campus job through [a-1], free from the next slot.","has":"a","s":null,"when":"a>1"}
+{"t":"Please undo my no gaps request, autosave's back so any spacing works.","has":"s","s":"yes"}
+{"t":"Oops wrong mode selected earlier. In this mode a pause kills the run so it all has to touch.","has":"s","s":"no"}
+{"t":"Revised for smaller batch, [f] slots does the entire order and we can break between slots.","has":"fs","s":"yes"}
+{"t":"My train's retimed. Make first possible [a] instead of [x] and last possible [b].","has":"ab","s":null}
+{"t":"[x] was for a different dye! First hint of colour needs [m] hours with ours.","has":"m","s":null}
+{"t":"Please amend my last slot to [b] (kids' club closing early). Also can't do separated slots anymore.","has":"bs","s":"no"}
+{"t":"Quick correction to sign up, [f] for all the chapters. I'd put [x] by accident.","has":"f","s":null}
+{"t":"Found a second key, earliest we can open is [a] now. And you can put folks in between us.","has":"as","s":"yes"}
+{"t":"Coach leaves right after [b] now so that's my cutoff. Forget [x].","has":"b","s":null}
+{"t":"The new instructions say keep it running without breaks. Also [f] hours now for entire procedure.","has":"fs","s":"no"}
+{"t":"[m] slots for preliminary numbers now, [f] for final tally. Sorry I read the wrong row.","has":"mf","s":null}
+{"t":"I can actually start with the [a:ord] slot, that's first after handover. Had written [x].","has":"a","s":null}
+{"t":"We got the portable tray after all, you can spread the hours out now :)","has":"s","s":"yes"}
+{"t":"Cancel what I said about swapping in and out. Pump won't prime a second time so one go only.","has":"s","s":"no"}
+{"t":"Rota edit, free only from [a] thru [b] now because of floor duty.","has":"ab","s":null}
+{"t":"Just timed it. [m] h before there's enough for a paragraph, please change that from [x].","has":"m","s":null}
+{"t":"We can now use slots spaced apart as the plates are numbered. Revised min for a sample is [m].","has":"ms","s":"yes"}
+{"t":"The porter wants the room as [b+1] begins instead of [x]. That's our new cutoff.","has":"b","s":null,"when":"b<9"}
+{"t":"Actually need to stay on from start to finish, clock resets. First chance to start now [a].","has":"as","s":"no"}
+{"t":"Typo on my form, whole roll needs [f] hours not [x].","has":"f","s":null}
+{"t":"Last bus moved so [b] is latest slot now. Also fine to come back after someone else's turn, checked with team.","has":"bs","s":"yes"}
+{"t":"Strike the [x] for the first usable plot, make it [m]. And the slots must be consecutive after all.","has":"ms","s":"no"}
+{"t":"Updated lecture ends right before slot [a]. That's the earliest anyone can make it.","has":"a","s":null}
+{"t":"Ignore earlier figures, sample book needs [m] hrs, entire print job [f] total with this paper.","has":"mf","s":null}
+{"t":"Our revised quote is [f] slots for the lot. Separate stints are possible with the new software.","has":"fs","s":"yes"}
+{"t":"Double checked with studio. We can't break up our hours like I said before, sorry.","has":"s","s":"no"}
+{"t":"Re my comment on gaps, please disregard. We can park the job and resume later.","has":"s","s":"yes"}
+{"t":"Change arrival to [a] earliest please, delivery slot's changed. Whole haul will need [f] hours now too.","has":"af","s":null}
+{"t":"They switched us to wet plates. No breaks possible now. Last slot before return is [b], not [x].","has":"bs","s":"no"}
+{"t":"We were overoptimistic, [m] hrs min for a rough answer now. Last usable slot also changed to [b] due to train.","has":"bm","s":null}
+{"t":"Mistyped [x] for final report. Should read [f] hours in total.","has":"f","s":null}
+{"t":"New bus gets us in no sooner than [a]. Happy with gaps after all as we can study in between.","has":"as","s":"yes"}
+{"t":"Replace [x] with [b] for latest slot please, that's when I'm due to hand the badge back at the end.","has":"b","s":null}
+{"t":"Er I forgot the warmup. For any data at all it's [m] slots minimum now and all slots have to run together.","has":"ms","s":"no"}
+{"t":"School pickup sorted differently. I can only be in from [a] to end of [b] now.","has":"ab","s":null}
+{"t":"Updated min for a sketch is [m]. [x] was from the obsolete setup sheet.","has":"m","s":null}
+{"t":"Can we change the continuous thing? We tried stopping and resuming and it works fine so gaps welcome.","has":"s","s":"yes"}
+{"t":"My cover fell through, I'm on helpdesk up to and including [a-1]. First free right after.","has":"a","s":null,"when":"a>1"}
+{"t":"Edit please, need [f] slots to do both sides and no gaps as the mount slips if removed.","has":"fs","s":"no"}
+{"t":"Change last possible to [b] and time for entire job to [f] hours. Sending fewer boxes.","has":"bf","s":null}
+{"t":"Whoops! Actual time for test section [m] h, for whole wall [f] h. I had them backwards.","has":"mf","s":null,"when":"f>m"}
+{"t":"Just found out the app keeps our place. Can spread slots out now. [f] hours for entire run per latest estimate.","has":"fs","s":"yes"}
+{"t":"That [x] start is out, we can only get there from [a]. Need consecutive hours now as well.","has":"as","s":"no"}
+{"t":"Instead of [x] I need [m] to get a first image. Earliest slot [a] following delivery now.","has":"am","s":null}
+{"t":"Please change cutoff, lab class now takes the room starting slot [b+1].","has":"b","s":null,"when":"b<9"}
+{"t":"Ignore my request for neighbouring hours, now we can sign in several times with breaks. Latest slot [b] per new ferry times.","has":"bs","s":"yes"}
+{"t":"Correction from tutor, whole essay takes [f] hours on the machine. I quoted [x] from memory.","has":"f","s":null}
+{"t":"We swapped materials so scratch the bit about gaps being ok. Has to be all in a row.","has":"s","s":"no"}
+{"t":"Lecture cancelled but still on duty until [a] starts. Put [a] as first possible please.","has":"a","s":null}
+{"t":"We're changing the request to [m] slots min for a taster. Can also work around others with time off between turns now.","has":"ms","s":"yes"}
+{"t":"One more revision, make it an uninterrupted block. New setup loses track if we pause.","has":"s","s":"no"}
+{"t":"Anyone got space after my lab? [a] is first I could get over there.","has":"a","s":null}
+{"t":"A paragraph takes [m] hours. For a chapter it's [f] in all. We can save the draft and come back.","has":"mfs","s":"yes"}
+{"t":"The next crew takes the stage at [b+1]. Need one uninterrupted go before that.","has":"bs","s":"no","when":"b<9"}
+{"t":"Only time the neighbour can watch the twins is [a] through [b] included.","has":"ab","s":null}
+{"t":"[f] slots to do all [X] labels. Printer carries on from last label so we can take separate bookings.","has":"fs","s":"yes"}
+{"t":"Can't touch it till [a] when induction's done. Need [m] hrs min for a first reading. Please keep all slots together.","has":"ams","s":"no"}
+{"t":"Think we need [m] for even a tiny test piece. Anyone else using the thick stuff?","has":"m","s":null}
+{"t":"I'm gone after [b] for football. [f] hours to finish entire run, [m] for a tiny sample.","has":"bmf","s":null}
+{"t":"No gaps please! The whole point is to see if the beam stays steady over time.","has":"s","s":"no"}
+{"t":"Slot [a] is the earliest the courier reckons. Can do separate hours once it's here.","has":"as","s":"yes"}
+{"t":"[a]–[b] only between ward rounds. Whole queue needs [f] slots but no idea yet on a smaller job.","has":"abf","s":null}
+{"t":"Got to leave when [b] ends, taxi booked. Need [m] hours min to get something usable.","has":"bm","s":null}
+{"t":"Waiting on timings but please know we can give someone a turn halfway and pick up later.","has":"s","s":"yes"}
+{"t":"We have gas from [a] through [b] only. Can't stop flow once started so hours have to touch.","has":"abs","s":"no"}
+{"t":"For the gallery series we're looking at [f] h all in.","has":"f","s":null}
+{"t":"Nobody can get to site for [a-1] or earlier. We're good straight after. [m] slots to see anything, [f] for all levels.","has":"amf","s":null,"when":"a>1"}
+{"t":"Lab closes on us after [b]. We can split the time if that gets us [m] hours for basic results.","has":"bms","s":"yes"}
+{"t":"Quick scan takes [m], entire scan [f]. One block either way, motor locks when stopped.","has":"mfs","s":"no"}
+{"t":"I can get away from marking [a] thru [b] only and need [m] hrs to get a chart out of it at minimum.","has":"abm","s":null}
+{"t":"[b] is last for me as I have to be home for delivery.","has":"b","s":null}
+{"t":"Working from a memory card so come and go is fine. For a teaser need [m] hrs.","has":"ms","s":"yes"}
+{"t":"We need [f] hours in one go to finish the cure. Can't begin till [a] when mix is ready.","has":"afs","s":"no"}
+{"t":"Can book us from [a] at earliest. All samples done in [f] machine hours. [X] tubes if that matters.","has":"af","s":null}
+{"t":"The starter panel alone needs [m] slots. Entire board is [f] slots total.","has":"mf","s":null}
+{"t":"Machine's free to us only [a] through [b] per workshop manager. We can use scattered hours in there. [f] h for the lot.","has":"abfs","s":"yes"}
+{"t":"Time between lessons is [a] through [b] only. Even for a snippet we need [m] hours and they can't be apart.","has":"abms","s":"no"}
+{"t":"Car share leaves right after slot [b] so that's my last. [f] slots to finish the model.","has":"bf","s":null}
+{"t":"Can't start earlier than [a] thanks to the school drop. An outline will take [m] slots.","has":"am","s":null}
+{"t":"It keeps the page number so you can put me back in the queue between hours. Last possible one [b].","has":"bs","s":"yes"}
+{"t":"No one knows the length yet, but from [a] is earliest and we need adjacent slots. Something about the magnets.","has":"as","s":"no"}
+{"t":"Only borrowing the kit [a] to end of [b]. Could we get some time then?","has":"ab","s":null}
+{"t":"Need [f] for all tracks. [m] gets the opener. Happy taking slots on either side of somebody else's.","has":"mfs","s":"yes"}
+{"t":"Whole photo album needs [f] h. One uninterrupted session required to keep colour matched.","has":"fs","s":"no"}
+{"t":"At the end of the [b:ord] slot I have to head out for my shift. That's the latest I can do.","has":"b","s":null}
+{"t":"Earliest possible is [a] after toolbox talk. For a rough sample allow [m], for the entire lot [f]. Can restart between bookings.","has":"amfs","s":"yes"}
+{"t":"For us just [a] to [b] because we're sharing a helper. All [X] forms will take [f] slots.","has":"abf","s":null}
+{"t":"I'd need [m] hours just to show a shape. Can't take a gap halfway through, clay will go hard.","has":"ms","s":"no"}
+{"t":"We can be there starting slot [a] at the earliest, right when the minibus gets in.","has":"a","s":null}
+{"t":"Testing a sample takes [m] h, clearing the cart takes [f] h in total. Last slot before handback [b]. Can do separate visits.","has":"bmfs","s":"yes"}
+{"t":"[m] to get one readable page, [f] for the entire notebook. Deadline still up in the air.","has":"mf","s":null}
+{"t":"Last go is [b] before the next practical. Need [f] hrs to finish the sequence and we must stay on the whole time without gaps.","has":"bfs","s":"no"}
+{"t":"Our only hours on site are [a]-[b]. We can use any loose hours, no need to group them.","has":"abs","s":"yes"}
+{"t":"For a single reference swab it's [m] slots minimum, still counting the rest.","has":"m","s":null}
+{"t":"Can we have [f] hours to finish the mural? [a] earliest due to paint delivery.","has":"af","s":null}
+{"t":"i need my slots touching or i lose the live link. that's all i know atm","has":"s","s":"no"}
+{"t":"[a] earliest after choir. Need [m] to get a first clip. Can leave the booth to others between hours.","has":"ams","s":"yes"}
+{"t":"We get kicked off when slot [b+1] starts. Want [m] slots min for something to hand in.","has":"bm","s":null,"when":"b<9"}
+{"t":"Print room key available only from [a] until end [b]. [m] hours buys a proof and [f] the whole edition.","has":"abmf","s":null}
+{"t":"Little reminder for rota, the heater has to stay on so no gaps. Can only do [a] through [b] between trains. [f] for complete cycle.","has":"abfs","s":"no"}
+{"t":"Need [f] slots for all [X] images, have to ask about doing fewer.","has":"f","s":null}
+{"t":"Can cover from [a] through [b] only while my partner's home. I'm happy to nip out and back between slots, [m] needed for a short test.","has":"abms","s":"yes"}
+{"t":"After [b] the art class needs the scanner so last slot [b]. Please don't break my time up, alignment issues.","has":"bs","s":"no"}
+{"t":"First possible [a] when delivery arrives. For a chapter need [f] hours, for a paragraph [m].","has":"amf","s":null}
+{"t":"[f] hrs from blank to finished mask. Can't say much more till the rota drops.","has":"f","s":null}
+{"t":"Can break it up to suit you. We need [m] hours minimum for any results, [f] to get them all.","has":"mfs","s":"yes"}
+{"t":"Our one opening is [a] to end of [b] between kitchen shifts. Need a solid block, no interruptions please.","has":"abs","s":"no"}
+{"t":"Is it possible to get on from [a]? That's the soonest I can get there from my placement.","has":"a","s":null}
+{"t":"If we want a sample set, [m] hours is the minimum. The shuttle makes [b] the last slot we can use.","has":"bm","s":null}
+{"t":"This job can be left on disk so it's ok if our slots are miles apart.","has":"s","s":"yes"}
+{"t":"Room only ours [a]–[b]. It takes [m] hours before we have anything for the slides.","has":"abm","s":null}
+{"t":"Please find [f] hours for entire test, minimum [m] for first reading. No stopping clock. Must be finished by end of [b] at latest.","has":"bmfs","s":"no"}
+{"t":"Earliest start [a] because I have to wait for the fitter. All [X] panels should take [f] hrs. Happy to log off between slots.","has":"afs","s":"yes"}
+{"t":"[m] slots just to get a rough cut. Still waiting for word on transport.","has":"m","s":null}
+{"t":"No one can be there through [a-1], and from [b+1] we're booked on reception again. Free in between.","has":"ab","s":null,"when":"a>1 and b<9"}
+{"t":"Min [m] slots for preliminary test. It has to run straight through as the pressure bleeds away if paused.","has":"ms","s":"no"}
+{"t":"Show starts as soon as [b] ends, that's my last chance. Can use hours scattered here and there. [f] for entire lighting plan.","has":"bfs","s":"yes"}
+{"t":"We can first get in at [a] after cleaning. Need [m] for one side of the sample.","has":"am","s":null}
+{"t":"The loan expires at end of [b] so nothing later. [m] for a rough figure [f] for exact numbers.","has":"bmf","s":null}
+{"t":"Need consecutive time, live broadcast. From [a] earliest due to soundcheck. [m] slots for headlines or [f] for the whole show.","has":"amfs","s":"no"}
+{"t":"[m] hours is enough for one row, [f] for all rows combined. Will send travel details later.","has":"mf","s":null}
+{"t":"Can fit around others with breaks, just need [m] total for a sample. Earliest chance after class [a].","has":"ams","s":"yes"}
+{"t":"Must vacate for the next group at start of [b+1].","has":"b","s":null,"when":"b<9"}
+{"t":"Only [a] thru [b] works with the repairs. To do all the measurements it's [f] slots. Keep together as we can't reset the dial.","has":"abfs","s":"no"}
+{"t":"We're looking at [f] slots to do whole reel. Can stop and restart in separate hours because it stores frame number.","has":"fs","s":"yes"}
+{"t":"[b] latest before my train. A test patch takes [m] slots and our time can't be split up, glue will set.","has":"bms","s":"no"}

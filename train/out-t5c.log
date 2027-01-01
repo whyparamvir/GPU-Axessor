@@ -1,0 +1,26 @@
+0 0.0829 2 s
+50 0.0431 65 s
+100 0.0098 127 s
+150 0.0202 195 s
+200 0.0082 261 s
+250 0.0027 329 s
+exact 80/80 from/to/min/full/split [1.0, 1.0, 1.0, 1.0, 1.0] {'initial': [44, 44], 'update': [20, 20], 'partial': [16, 16]}
+300 0.0007 407 s
+350 0.0003 477 s
+400 0.0032 540 s
+450 0.0002 604 s
+500 0.0155 668 s
+550 0.0052 730 s
+exact 79/80 from/to/min/full/split [1.0, 1.0, 1.0, 1.0, 0.988] {'initial': [44, 44], 'update': [19, 20], 'partial': [16, 16]}
+600 0.0002 798 s
+650 0.002 866 s
+700 0.0004 930 s
+750 0.0127 994 s
+800 0.0069 1055 s
+850 0.0005 1115 s
+exact 79/80 from/to/min/full/split [1.0, 1.0, 1.0, 1.0, 0.988] {'initial': [44, 44], 'update': [19, 20], 'partial': [16, 16]}
+exact 79/80 from/to/min/full/split [1.0, 1.0, 1.0, 1.0, 0.988] {'initial': [44, 44], 'update': [19, 20], 'partial': [16, 16]}
+NOTE Hello, update for scanning electron microscope 3: now we are not available before slot 6, earliest possible is slot 6. Other detail no change.
+WANT from 6 to ? | min ? | full ? | split ?
+GOT  from 6 to ? | min ? | full ? | split no
+

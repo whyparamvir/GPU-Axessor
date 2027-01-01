@@ -1,0 +1,11 @@
+.venv/
+node_modules/
+*.safetensors
+train/out*/
+__pycache__/
+.npm/
+web/m-*/
+web/q-*/
+data/mix.jsonl
+data/mix4.jsonl
+data/mix5.jsonl

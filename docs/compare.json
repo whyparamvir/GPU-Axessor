@@ -1,0 +1,48 @@
+{
+ "before": {
+  "planner": {
+   "served": 2.895,
+   "full": 0.87,
+   "worstGroupServed": 0.97,
+   "doubleBooked": 0,
+   "bits": 5.392
+  },
+  "ours": {
+   "served": 2.895,
+   "full": 0.87,
+   "worstGroupServed": 0.985,
+   "doubleBooked": 0,
+   "bits": 3.133
+  },
+  "loudest": {
+   "served": 2.385,
+   "full": 1.297,
+   "worstGroupServed": 0.79,
+   "doubleBooked": 0,
+   "bits": 0
+  }
+ },
+ "after": {
+  "planner": {
+   "served": 2.812,
+   "full": 0.827,
+   "worstGroupServed": 0.937,
+   "doubleBooked": 0,
+   "bits": 5.392
+  },
+  "ours": {
+   "served": 2.812,
+   "full": 0.827,
+   "worstGroupServed": 0.94,
+   "doubleBooked": 0,
+   "bits": 3.22
+  },
+  "loudest": {
+   "served": 2.362,
+   "full": 1.192,
+   "worstGroupServed": 0.77,
+   "doubleBooked": 0,
+   "bits": 0
+  }
+ }
+}

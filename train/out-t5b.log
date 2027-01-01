@@ -1,0 +1,95 @@
+0 4.6903 1 s
+50 0.4341 57 s
+100 0.1565 114 s
+150 0.1649 173 s
+200 0.1354 232 s
+250 0.0384 292 s
+exact 60/80 from/to/min/full/split [0.95, 1.0, 0.875, 0.938, 0.912] {'initial': [40, 44], 'update': [15, 20], 'partial': [5, 16]}
+300 0.0673 366 s
+350 0.0463 428 s
+400 0.0719 489 s
+450 0.0327 554 s
+500 0.0444 618 s
+550 0.0475 681 s
+exact 65/80 from/to/min/full/split [0.887, 0.963, 0.988, 0.988, 0.938] {'initial': [41, 44], 'update': [14, 20], 'partial': [10, 16]}
+600 0.0633 750 s
+650 0.0005 819 s
+700 0.0353 883 s
+750 0.0105 947 s
+800 0.0213 1014 s
+850 0.0161 1080 s
+exact 59/80 from/to/min/full/split [0.85, 0.963, 0.912, 0.975, 0.938] {'initial': [40, 44], 'update': [14, 20], 'partial': [5, 16]}
+900 0.0105 1153 s
+950 0.0071 1219 s
+1000 0.013 1284 s
+1050 0.0143 1346 s
+1100 0.0319 1411 s
+1150 0.0068 1475 s
+exact 68/80 from/to/min/full/split [0.912, 1.0, 1.0, 0.988, 0.925] {'initial': [40, 44], 'update': [16, 20], 'partial': [12, 16]}
+1200 0.0157 1545 s
+1250 0.0299 1615 s
+1300 0.0193 1682 s
+1350 0.0273 1751 s
+1400 0.0073 1817 s
+1450 0.0164 1883 s
+exact 66/80 from/to/min/full/split [0.9, 1.0, 1.0, 0.988, 0.925] {'initial': [40, 44], 'update': [15, 20], 'partial': [11, 16]}
+1500 0.0039 1952 s
+1550 0.0385 2021 s
+1600 0.0046 2084 s
+1650 0.0079 2152 s
+1700 0.0011 2221 s
+1750 0.035 2294 s
+exact 67/80 from/to/min/full/split [0.925, 1.0, 0.988, 0.988, 0.925] {'initial': [40, 44], 'update': [15, 20], 'partial': [12, 16]}
+exact 67/80 from/to/min/full/split [0.925, 1.0, 0.988, 0.988, 0.925] {'initial': [40, 44], 'update': [15, 20], 'partial': [12, 16]}
+NOTE Mass spec bay 2: s1-s6, min 3, full 5, consecutive only (column temp drifts if paused). 18 vials.
+WANT from 1 to 6 | min 3 | full 5 | split no
+GOT  from 2 to 6 | min 3 | full 5 | split no
+
+NOTE CNC lathe #2, robotics club (10 members, aluminum hubs). Okay to split our hours. Nothing before slot 1 and we leave after slot 4. Two slots minimum for hub blanks, four slots for the complete finished set.
+WANT from 1 to 4 | min 2 | full 4 | split yes
+GOT  from 1 to 4 | min 2 | full 4 | split no
+
+NOTE Culinary studio kitchen 3, chocolate tempering (15kg couverture). Please prioritize us—we're making gift boxes for the university president's dinner! Consecutive slots required or temper breaks. Open slot 3 through slot 6. Full truffle line takes 4 slots; minimum ganache base takes 2.
+WANT from 3 to 6 | min 2 | full 4 | split no
+GOT  from 3 to 6 | min 2 | full 4 | split yes
+
+NOTE Optical telescope #1, solar flare monitor (funding code 772). We can take anything starting at slot 1 and finishing no later than slot 4. One slot gives a minimal snapshot, two slots give the full sequence. Okay to separate the slots.
+WANT from 1 to 4 | min 1 | full 2 | split yes
+GOT  from 1 to 4 | min 1 | full 2 | split no
+
+NOTE Hello, update for scanning electron microscope 3: now we are not available before slot 6, earliest possible is slot 6. Other detail no change.
+WANT from 6 to ? | min ? | full ? | split ?
+GOT  from 6 to ? | min ? | full ? | split no
+
+NOTE Update for electron microscope #2: full cross-section is down to 3 slots now, and minimum spot-check is down to 1 slot.
+WANT from ? to ? | min 1 | full 3 | split ?
+GOT  from 3 to ? | min 1 | full 3 | split ?
+
+NOTE Quick fix on NMR spectrometer #3: we found a workaround so gaps between hours are fine now, and full run only needs 4 slots.
+WANT from ? to ? | min ? | full 4 | split yes
+GOT  from 4 to ? | min ? | full 4 | split yes
+
+NOTE Update for CNC mill ticket 9914—our engineer said a single slot is no longer enough for a limited pass; minimum useful run is now 2 slots.
+WANT from ? to ? | min 2 | full ? | split ?
+GOT  from ? to ? | min 1 | full ? | split ?
+
+NOTE Update for pastry oven #1: head chef cut one dessert off the menu, so our full bake is down to 4 slots now. Leave the rest unchanged.
+WANT from ? to ? | min ? | full 4 | split ?
+GOT  from 1 to ? | min ? | full 4 | split ?
+
+NOTE Bioreactor suite 2 (algae batch #77). Window is slot 2 through slot 7. Minimum growth check takes 3 slots, must be uninterrupted with no breaks.
+WANT from 2 to 7 | min 3 | full ? | split no
+GOT  from 2 to 7 | min 3 | full 3 | split no
+
+NOTE Confocal microscope #6 (zebrafish, 10 dishes). We leave after slot 7, full time-lapse requires 4 slots, and back-to-back slots are required.
+WANT from ? to 7 | min ? | full 4 | split no
+GOT  from ? to 7 | min ? | full 4 | split yes
+
+NOTE Industrial drying oven #3, food lab (80kg tomatoes). Must be out after slot 7—we have a truck at the loading dock. Continuous heat required, no pausing! Full dry is 5 slots, minimum semi-dry is 3 slots.
+WANT from ? to 7 | min 3 | full 5 | split no
+GOT  from 3 to 7 | min 3 | full 5 | split yes
+
+NOTE NMR spectrometer #1 (chemistry grad student, please I'm so behind and my advisor is furious!). We leave after slot 8, need 4 slots for the full 2D dataset, and pausing between slots is fine.
+WANT from ? to 8 | min ? | full 4 | split yes
+GOT  from 1 to 8 | min ? | full 4 | split yes
+

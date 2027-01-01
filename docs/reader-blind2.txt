@@ -1,0 +1,115 @@
+Hi all, resin samples only come out of the mould after lunch so nothing before 5 pls, and the building shuts after slot 8. Two hours tells us something, three tells us everything. Don't chop it up, the stuff sets if it sits.
+  from 5 to 8 | min 2 | full 3 | split no
+  from 5 to 8 | min ? | full 2 | split no
+Not here for the first three (dentist), gone after 7. 2 hrs = bare bones, 4 = proper job. Breaks in between are fine, I'll bring a book
+  from 4 to 7 | min 2 | full 4 | split yes
+  from 1 to 7 | min 2 | full ? | split yes
+slots 3 thru 5 only. all three = done, 1 = better than nothing, gaps idc
+  from 3 to 5 | min 1 | full 3 | split yes
+  from 3 to 5 | min 1 | full 3 | split no
+Studio desk: singer gets in for 6 and her train means 9 is the last one she can do. We need 3 to cut the whole song, 2 gets us a demo. Her voice goes cold if we stop, so one continuous run please
+  from 6 to 9 | min 2 | full 3 | split no
+  from 6 to 9 | min ? | full 3 | split no
+group B here. 14 students, 2 lasers, 1 deadline. we're free from the second slot up to and including the eighth. want 5 to finish, could hand in something half-decent with 3. can be sprinkled through the day
+  from 2 to 8 | min 3 | full 5 | split yes
+  from 2 to 8 | min 1 | full 5 | split ?
+ok so slot 4's the earliest bc of the delivery van, and i have to pick up my kid when 6 ends. two hours gets me the main number, a third gets me the error bars and then i'm completely done. doesn't have to be in one lump
+  from 4 to 6 | min 2 | full 3 | split yes
+  from 4 to 6 | min 2 | full 2 | split yes
+Knife sharpening rig. Whole kitchen's set takes 4, just the head chef's takes 1 and we'd survive on that. We're busy prepping until slot 2 finishes, and service starts right after 8. Come and go is fine, knives don't mind waiting.
+  from 3 to 8 | min 1 | full 4 | split yes
+  from 3 to 8 | min ? | full 4 | split yes
+PLEASE please squeeze us in, thesis due in 11 days. Any of the nine slots except the last two. If you give us 2 I can write one paragraph, if you give us 4 I can write the entire chapter. Must be side by side though, the detector drifts every time it's released.
+  from 1 to 7 | min 2 | full 4 | split no
+  from ? to 2 | min ? | full 1 | split no
+Slots 1, 2, 3 are the only quiet ones before the tram starts up (vibration!!). three in a row is the dream and gives the full map, two in a row gives a blurry one. in a row is not optional
+  from 1 to 3 | min 2 | full 3 | split no
+  from 1 to 2 | min 2 | full ? | split no
+hey its the drone soc. we got a lecture in slot 1 and then more in 8 and 9, everything in between is ours. 5 slots = full flight log, 2 = a taster. splitting is cool w/ us
+  from 2 to 7 | min 2 | full 5 | split yes
+  from 1 to 9 | min ? | full 5 | split yes
+Chocolate tempering: once it's up to 31 degrees we keep going, no interruptions. 1 slot does the samples, 2 does the whole order. Window opens at 4, closes after 9.
+  from 4 to 9 | min 1 | full 2 | split no
+  from 4 to 9 | min ? | full 2 | split no
+can we have the printer for the costume buckles? Show goes up in slot 8 so the last useful hour is 7. First useful is 2. Everything = 4 hrs, just the leads = 2 hrs. print a bit, leave, print a bit more, all good
+  from 2 to 7 | min 2 | full 4 | split yes
+  from 2 to 7 | min 2 | full 4 | split ?
+sorry if this is wrong form. i am new. i need machine 5 hour for all sample, minimum is 5 hour also because less is giving nothing. time must be together not cut. i can be there from slot 2 to slot 9
+  from 2 to 9 | min 5 | full 5 | split no
+  from 2 to 9 | min 5 | full ? | split no
+Slots 3-8. Four for the full tuning curve. One is enough to see if the thing even rings. The instrument holds its tuning overnight so gaps mean nothing to me.
+  from 3 to 8 | min 1 | full 4 | split yes
+  from 3 to 8 | min ? | full 4 | split yes
+Mushrooms again, sorry about the smell last time. 1 through 6. 3 = some data, 5 = all data. It's fine if someone nips in between my goes
+  from 1 to 6 | min 3 | full 5 | split yes
+  from 1 to 6 | min 3 | full ? | split yes
+The 4 of us share one badge and it only opens the door for slots 5, 6 and 7. Half the plates fit in two hours, all the plates fit in three. You can break it up if someone's desperate, plates keep.
+  from 5 to 7 | min 2 | full 3 | split yes
+  from 5 to 7 | min 2 | full 2 | split yes
+Bearing test. It has to reach temperature and stay there, so the hours are contiguous or worthless. 4 hours: valid full test. 2 hours: indicative only. Bench is ours as of slot 1; the other group takes it over for slot 9, we can use everything before that.
+  from 1 to 8 | min 2 | full 4 | split no
+  from 1 to 9 | min 2 | full 4 | split yes
+I teach during 1, 2, 3, 4 and I'm useless after 7, so that leaves 5, 6, 7. Give me 2 for the complete set, or 1 for a peek. Separate visits are no bother.
+  from 5 to 7 | min 1 | full 2 | split yes
+  from 1 to 7 | min 1 | full 2 | split yes
+data backup thingy. any slot, 1 is fine, 9 is fine, all the ones between. needs 3 hrs for the lot or 2 for just the important folders. BUT if it gets interrupted it starts from zero again so it can't be broken up
+  from 1 to 9 | min 2 | full 3 | split no
+  from 1 to 9 | min 1 | full 3 | split no
+gonna be honest we only need the wind tunnel for 1 hr to get the gist, 5 to do every angle. we're around from 4 to 8, nobody's in otherwise. back to back cos the fan takes forever to spin up
+  from 4 to 8 | min 1 | full 5 | split no
+  from 4 to 8 | min 1 | full ? | split no
+Our printer's jammed, our supervisor's away and it's raining. Anyway: 7 at the earliest, 9 at the latest, two of those would finish the job, one would half finish it. Doesn't matter whether they touch.
+  from 7 to 9 | min 1 | full 2 | split yes
+  from 7 to 9 | min ? | full 2 | split yes
+We'd like the embroidery machine for the banner. Nobody can be there for slot 1, 2, 8 or 9, the rest is good. Letters only is 2 slots, letters and border (the full thing) is 5, and since it remembers its place we can hop on and off
+  from 3 to 7 | min 2 | full 5 | split yes
+  from 1 to 9 | min 2 | full 5 | split yes
+please, third time asking. only slot 6 and 7 work for my participant. she needs both for the complete questionaire + scan, just one gets the scan only = limited. No gap, she wont wait around
+  from 6 to 7 | min 1 | full 2 | split no
+  from 6 to 7 | min 1 | full 2 | split yes
+Stage lighting programmer here. I'm in the building from 2 up to the end of 9. Ideal is 3 slots, that's every cue. Floor is 1, that's the opening scene. It all saves to disk in between, so chop away.
+  from 2 to 9 | min 1 | full 3 | split yes
+  from 2 to 9 | min 1 | full 3 | split no
+Hello, vacuum takes time for pumping, so if you take away the machine from me in the middle I must begin again, please no cutting. 3 hours I need for full result. 3 hours is also smallest, with 2 I have only noise. Slot 4 to slot 8 possible.
+  from 4 to 8 | min 3 | full 3 | split no
+  from 4 to 8 | min 2 | full 3 | split no
+Could I trouble you for 1 and/or 2, nothing later? One slot would do me a basic calibration, both the entire one. Has to be uninterrupted, the laser's a diva.
+  from 1 to 2 | min 1 | full 2 | split no
+  from 1 to 2 | min 1 | full 1 | split no
+wev got a gig at night so last one we can do is 6. first one 1. we want 4 for the whole ep, 2 wd get the single done. dont split our time up, mics are a nightmare to reset
+  from 1 to 6 | min 2 | full 4 | split no
+  from 1 to 6 | min ? | full 4 | split no
+The gel needs checking at odd moments, not constantly, so dot my hours about if you want. Complete picture after 5 of them, fair picture after 4. I'm on shift slots 1 to 7.
+  from 1 to 7 | min 4 | full 5 | split yes
+  from 1 to 7 | min ? | full 5 | split yes
+Not slot 1, not slot 9, everything in the middle is fine. I'd settle for 3, no fewer, and call it a limited set. I'd be over the moon with 4, that's the full dataset. One after another please, no holes.
+  from 2 to 8 | min 3 | full 4 | split no
+  from 1 to 9 | min 3 | full ? | split no
+remember I said two hours would do? reviewer disagrees, anything under three is useless now
+  from ? to ? | min 3 | full ? | split ?
+  from 3 to ? | min 3 | full ? | split ?
+Forget the old start, I'm getting a lift! Slot 1 is doable.
+  from 1 to ? | min ? | full ? | split ?
+  from 1 to ? | min ? | full ? | split yes
+Minimum goes up, not down, I misread the protocol. It's 4. The rest of what I sent still stands
+  from ? to ? | min 4 | full ? | split ?
+  from 4 to ? | min ? | full ? | split no
+new timetable came out. seminar in slots 8 and 9, so 7 is the last one I can make from now on
+  from ? to 7 | min ? | full ? | split ?
+  from 8 to 9 | min ? | full ? | split ?
+Hate to be that person but can you shift our window? 3 to 6 now instead of 1 to 4. Same hours needed.
+  from 3 to 6 | min ? | full ? | split ?
+  from 1 to 4 | min ? | full ? | split no
+swapped to the faster nozzle. whole thing = 1 slot now, used to be 3
+  from ? to ? | min ? | full 1 | split ?
+  from 3 to ? | min ? | full 1 | split ?
+scratch 2 as the bare minimum, we borrowed another sensor and 1 does it. full comes down as well, 3 instead of 5
+  from ? to ? | min 1 | full 3 | split ?
+  from 3 to ? | min 2 | full 1 | split ?
+Whatever you give us, give it as one piece. Details to follow.
+  from ? to ? | min ? | full ? | split no
+  from ? to ? | min ? | full 1 | split ?
+Please, I beg, just keep my hours next to each other this time. Last month I was given 2 and 7 and it was a disaster
+  from ? to ? | min ? | full ? | split no
+  from 2 to 7 | min ? | full ? | split ?
+m-d {"exact":62,"of":100,"unusable":0,"kinds":{"initial":[21,50],"update":[18,25],"partial":[23,25]},"msPerNote":269}
