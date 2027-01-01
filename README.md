@@ -6,6 +6,10 @@ HackOrbit problem 05, "Who gets the last GPU?"
 
 **[Try it live](https://whyparamvir.github.io/GPU-Axessor/)**. About 127 MB (the model and its runtime) starts downloading at step 2, once; everything else works straight away.
 
+[<img src="web/film.jpg" alt="Watch the two-minute film" width="880">](https://whyparamvir.github.io/GPU-Axessor/#film)
+
+**[Watch the two-minute film](https://whyparamvir.github.io/GPU-Axessor/#film)**. Music and on-screen text, no speech.
+
 Three groups share a GPU. A slot goes offline and somebody must settle for less. Each group knows things the others don't, and the group that pleads best may have the weakest case.
 
 GPU-Axessor never ranks the pleading. It asks one question about every late claim: **would believing it get the claimant a better result?**
