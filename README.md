@@ -1,4 +1,4 @@
-# Reason Due
+# GPU-Axessor
 
 **Re-share one GPU when plans break. You only owe a reason if your claim helps you.**
 
@@ -8,7 +8,7 @@ HackOrbit problem 05, "Who gets the last GPU?"
 
 Three groups share a GPU. A slot goes offline and somebody must settle for less. Each group knows things the others don't, and the group that pleads best may have the weakest case.
 
-Reason Due never ranks the pleading. It asks one question about every late claim: **would believing it get the claimant a better result?**
+GPU-Axessor never ranks the pleading. It asks one question about every late claim: **would believing it get the claimant a better result?**
 
 - **No:** accepted, no reason asked. Boreal's corrupt checkpoint gains Boreal nothing, so its notes stay private. What it costs others is shown.
 - **Yes:** a reason is due, only for the doubtful part. Until a steward confirms it, the schedule ignores that part.

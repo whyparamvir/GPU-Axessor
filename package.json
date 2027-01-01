@@ -1,1 +1,1 @@
-{"name":"bluffcheck","private":true,"type":"module","scripts":{"test":"node --test"}}
+{"name":"gpu-axessor","private":true,"type":"module","scripts":{"test":"node --test"}}

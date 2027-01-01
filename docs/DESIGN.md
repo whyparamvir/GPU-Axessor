@@ -1,4 +1,4 @@
-# BluffCheck | HackOrbit PS05 "Who gets the last GPU?"
+# GPU-Axessor | HackOrbit PS05 "Who gets the last GPU?"
 
 Pitch: agents reschedule by offer and veto. A late claim needs a reason only if believing it improves the claimant's own result.
 Why a local model: private notes may not leave the group. A cloud call would be the disclosure the brief forbids.

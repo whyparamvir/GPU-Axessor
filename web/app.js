@@ -463,10 +463,21 @@ function announce(R) {
   if (text !== spoken) $("live").textContent = spoken = text;
 }
 
+// The graphics card at the top mirrors the schedule: fans are groups, chips are slots.
+function drawCard(R) {
+  S.groups.forEach((_, i) => { $(`fan-${i}`).dataset.level = R.deal.levels[i]; });
+  for (let s = 1; s <= S.world.slots; s++) {
+    const g = R.deal.held.findIndex(x => x.includes(s)), off = S.world.offline.includes(s);
+    $(`die-${s}`).setAttribute("class", `die ${off ? "dead" : g < 0 ? "" : `g${g}`}`);
+    $(`who-${s}`).textContent = off ? "Offline" : g < 0 ? "Free" : S.groups[g].name;
+    $(`who-${s}`).parentNode.classList.toggle("lit", !off && g >= 0);
+  }
+}
+
 function draw() {
   const at = document.activeElement?.id;
   const R = compute();
-  drawRail(); drawStory(R); drawSheet(R); drawNotice(R); drawBench(); drawDevice(R); drawBack(R); announce(R);
+  drawCard(R); drawRail(); drawStory(R); drawSheet(R); drawNotice(R); drawBench(); drawDevice(R); drawBack(R); announce(R);
   if (at && document.activeElement?.id !== at) {
     // Keep the keyboard where it was. If that control is gone, go to the nearest sensible place.
     const to = $(at) && !$(at).disabled && !$(at).closest("[hidden]") ? $(at)
@@ -476,6 +487,10 @@ function draw() {
 }
 function act(change) { change(); draw(); }
 
+$("fans").addEventListener("click", e => {
+  const stop = document.body.classList.toggle("still");
+  e.target.textContent = stop ? "Start fans" : "Stop fans"; e.target.setAttribute("aria-pressed", String(stop));
+});
 $("reset").addEventListener("click", () => { const busy = S.busy; fresh(); S.busy = busy; draw(); });
 fresh();
 draw();
