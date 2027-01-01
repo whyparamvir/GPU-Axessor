@@ -45,7 +45,10 @@ const NOTES = [
 const CORRUPT_NOTE = "Our checkpoint is corrupt, so we can't pause any more. A full run now has to be two slots in a row.";
 
 /* ---------- state ---------- */
-const STEPS = ["Original booking", "Slot 4 goes offline", "A checkpoint is corrupt", "Test a false claim"];
+const STEPS = ["The booking", "A slot breaks", "An honest change", "A false claim", "Try it yourself"];
+const BLUFF = "One slot is no use to us any more. It is two in a row or nothing.";
+// In steps 3 and 4 one group sends a note. Nothing is filled in until the model has read it.
+const SENDER = { 3: 1, 4: 2 };
 let S;
 function fresh() {
   const b = E.brief();
@@ -69,22 +72,19 @@ function outage() {
 }
 // Load a story step. Rules and notes return to what was sealed in step 1. Shortfalls are kept.
 function go(step) {
-  const carryOn = step === 4 && S.step === 3 && S.claims[1];
-  S.step = step; S.scene = null; // first, because setRule seals in step 1 and claims afterwards
-  if (!carryOn) {
-    outage();
-    if (step === 1) S.world = E.brief().world;
-    if (step === 3) S.notes[1] = CORRUPT_NOTE; // the model reads it live, nothing is filled in
-    if (step === 4) borealNews();
-  }
+    S.step = step; S.scene = null; // first, because setRule seals in step 1 and claims afterwards
+  outage();
+  if (step === 1) S.world = E.brief().world;
+  if (step === 3) S.notes[1] = CORRUPT_NOTE;
+  if (step === 4) S.notes[2] = BLUFF;
   if (step > 1) reader.load().catch(() => {}); // have the model ready before it is needed
-  S.tab = step === 3 ? 1 : step === 4 ? 2 : S.tab;
+  S.tab = SENDER[step] ?? S.tab;
 }
 function clearClaims() {
   S.epoch++;
   S.claims = {}; S.draft = {}; S.said = {}; S.seen = {}; S.flips = {};
   S.notes = [...S.first.notes]; S.confirmed = [...S.notes];
-  S.edit = S.groups.map(g => clone(g.rule));
+  S.edit = S.groups.map(g => clone(g.rule)); S.raw = {};
 }
 function borealNews() {
   S.notes[1] = S.confirmed[1] = CORRUPT_NOTE;
@@ -178,7 +178,7 @@ function whyLess(R, i) {
   return [
     `${name} settles for less. A full run for it would leave only ${plural(then, "group")} with any result, not ${now}.`,
     `${name} settles for less. A full run for it would mean ${plural(then, "full result")} in all, not ${now}.`,
-    `${name} settles for less. A full run for it would favour groups with fewer past shortfalls (${then} in total, not ${now}).`,
+    `${name} settles for less. Giving it a full run would favour groups that lost out less often before (${then} past losses repaid, not ${now}).`,
   ][k] ?? `${name} settles for less. Another schedule ranks the same. This one uses fewer slots or changes fewer bookings.`;
 }
 
@@ -189,23 +189,64 @@ function drawRail() {
       h("span", { class: "stop" }, String(k + 1)), h("span", null, name)))));
 }
 
-const unread = () => S.step === 3 && !S.claims[1] && S.notes[1] === CORRUPT_NOTE && S.confirmed[1] !== CORRUPT_NOTE;
+const unread = () => { const i = SENDER[S.step]; return i !== undefined && !S.claims[i] && S.confirmed[i] !== S.notes[i]; };
+const name = i => S.groups[i].name;
 function drawStory(R) {
-  const boreal = R.cases.find(c => c.i === 1);
-  const text = {
-    1: "Three groups share one GPU for a day. Each sealed its own rule before booking, and the others cannot see it.",
-    2: (1 in S.world.used ? "Slot 1 has been used. " : "Slot 1 passed unused. ") + "Now the lab takes slot 4 offline, so the groups settle again. Each one only answers “accept” or “veto”.",
-    3: unread() ? (S.draft[1] ? "The model on Boreal’s device has read the note. Boreal checks it and decides what to claim."
-        : "Boreal’s checkpoint is corrupt. It writes a private note in its own words, and a small AI model on its own device turns that into a rule. The note is never sent.")
-      : "Boreal can no longer pause and resume, so it changes its terms. " + (!boreal ? "That matches its sealed rule, so there is nothing to claim."
-      : boreal.due ? "With the numbers as they stand, that pays Boreal, so a reason is due."
-      : "That gains Boreal nothing, so nobody asks why." + (boreal.harm.length ? " But everyone sees who pays for it." : "")),
-    4: "Pick a group and change what it claims, in its own panel or with an example. If the claim would benefit that group, a reason is due.",
+  const i = SENDER[S.step], c = R.cases.find(x => x.i === i), wait = unread(), draft = S.draft[i];
+  const less = S.groups.map((_, k) => k).filter(k => R.deal.levels[k] < 2), hurt = c ? list([...new Set(c.harm.map(x => name(x.to)))]) : "";
+  const [title, text] = {
+    1: ["Three groups share one GPU", "There are six one-hour slots. Two slots give a group its full result. One slot gives a limited one. Today everyone fits."],
+    2: ["Slot 4 breaks. Someone must settle for less.", `Slot 1 is already used, so only the rest can move. The groups vote on new plans. ${less.length ? `${list(less.map(name))} ${less.length > 1 ? "get" : "gets"} a limited result this time.` : "Everyone still fits."}`],
+    3: draft ? ["The AI has read Boreal’s note", "Boreal checks the reading. Nothing counts until Boreal confirms it."]
+      : wait ? ["Boreal’s plan falls apart", "Its saved progress is corrupt, so its two slots must now be back to back. It writes that in a private note. Read it with the AI on Boreal’s device."]
+      : c?.due ? ["This change helps Boreal, so it needs proof", "With the numbers as you set them, Boreal would gain."]
+      : ["No proof needed", `The change does not help Boreal, so nobody asks why.${hurt ? ` It does cost ${hurt}, and everyone can see that.` : ""}`],
+    4: draft ? ["The AI has read Cobalt’s note", "Cobalt checks the reading. Nothing counts until Cobalt confirms it."]
+      : wait ? ["Now Cobalt tries its luck", "Back to the moment slot 4 broke. Cobalt got one slot and wants two, so it claims one slot is useless. Read its note."]
+      : c?.due ? ["Caught: this claim needs proof", `If everyone believed it, Cobalt would get more${hurt ? ` and ${hurt} would pay for it` : ""}. So the plan stays as it was until someone trusted checks.`]
+      : ["This claim is accepted", "With the numbers as they stand, it does not help Cobalt."],
+    5: ["Your turn", "Pick an example, or choose a group and write your own note. Switch slots off. Change who lost out before. Everything recalculates."],
   }[S.step];
-  $("story").replaceChildren(h("p", null, text),
-    unread() && !S.draft[1] && h("button", { type: "button", id: "read-story", class: "main", "aria-disabled": S.busy ? "true" : null, onclick: () => S.busy || act(() => { S.tab = 1; readNote(1); }) }, S.busy ? "Reading…" : "Read Boreal’s note with the local AI") || "",
-    unread() && !S.draft[1] && !S.busy && h("button", { type: "button", id: "skip-read", onclick: () => act(borealNews) }, "Set the rule by hand") || "",
-    S.step < 4 && !unread() && h("button", { type: "button", id: "next", class: "main", onclick: () => act(() => go(S.step + 1)) }, `Next: ${STEPS[S.step].toLowerCase()}`) || "");
+  $("story").replaceChildren(h("div", null, h("h3", { id: "story-h" }, title), h("p", null, text)),
+    h("div", { class: "row" },
+      wait && !draft && h("button", { type: "button", id: "read-story", class: "main", "aria-disabled": S.busy ? "true" : null, onclick: () => S.busy || readNote(i) }, S.busy ? "Reading…" : `Read ${name(i)}’s note`),
+      draft && h("button", { type: "button", id: "same", class: "main", onclick: () => act(() => acceptDraft(i)) }, `${name(i)} confirms`),
+      S.step < 5 && !wait && h("button", { type: "button", id: "next", class: "main", onclick: () => act(() => go(S.step + 1)) }, `Next: ${STEPS[S.step].toLowerCase()}`),
+      wait && !draft && !S.busy && h("button", { type: "button", id: "skip-read", onclick: () => act(() => skipRead(i)) }, "Skip the AI")));
+}
+function skipRead(i) { S.confirmed[i] = S.notes[i]; S.said[i] = ""; setRule(i, i === 1 ? corrupted() : needsAll(2)); }
+// A late note reports a change, so anything it does not mention stays as it was.
+function acceptDraft(i) {
+  const d = S.draft[i].rule, rule = E.merge(S.edit[i], d);
+  if (E.problem(rule, S.world.slots)) return;
+  delete S.draft[i]; S.confirmed[i] = S.notes[i]; S.said[i] = ""; S.scene = null; setRule(i, rule);
+}
+
+// What the system is doing, in order, with the real values. The divider shows what leaves a device.
+function drawFlow(R) {
+  const el = $("flow"), i = SENDER[S.step]; el.hidden = S.step === 5;
+  if (el.hidden) return;
+  const card = (state, n, title, ...body) => h("li", { class: state }, h("span", { class: "no" }, String(n)), h("h4", null, title), h("div", null, body));
+  const votes = R.deal.log.at(-1)?.votes ?? [], offers = R.deal.log.length, vetoed = offers - 1;
+  const yes = h("p", { class: "votes" }, S.groups.map((g, k) => h("span", null, mark(k), votes[k] ? "Yes" : "No")));
+  if (i === undefined) {
+    el.replaceChildren(h("h4", { class: "flow-h" }, "What happens behind the scenes"), h("div", { class: "lanes-2 all" }, h("section", { class: "shared" }, h("h5", null, "Shared with everyone"), h("ol", null,
+      card("done", 1, "The coordinator offers a plan", h("p", null, "Best first: most groups served, then most full results, then whoever lost out before.")),
+      card("done", 2, "Each group answers yes or no", yes, h("p", null, "No reasons given. Their notes stay private.")),
+      card("done", 3, "The first plan all accept wins", h("p", null, h("b", null, vetoed ? `Agreed on offer ${offers}.` : "Agreed on the first offer."), " It matches a planner that can see everything."))))));
+    return;
+  }
+  const d = S.draft[i], c = R.cases.find(x => x.i === i), claimed = S.claims[i], got = claimed ?? d?.rule, at = claimed || c ? 4 : d ? 3 : S.busy ? 2 : 1;
+  const state = n => n < at || (at === 4) ? "done" : n === at ? "now" : "later", fields = claimed ? E.changed(S.groups[i].rule, claimed) : d?.heard ?? [];
+  const plain = f => ({ from: `First slot: ${got.from}`, to: `Last slot: ${got.to}`, min: `Limited result needs ${plural(got.min, "slot")}`, full: `Full result needs ${plural(got.full, "slot")}`, split: got.split ? "Slots can be apart" : "Slots must be in a row" })[f];
+  el.replaceChildren(h("h4", { class: "flow-h" }, "What happens behind the scenes"), h("div", { class: "lanes-2" },
+    h("section", { class: "own" }, h("h5", null, `On ${name(i)}’s own device`), h("ol", null,
+      card(state(1), 1, "A private note", h("blockquote", null, S.notes[i])),
+      card(state(2), 2, "A small AI reads it", S.busy ? h("p", { id: "said-flow" }, S.said[i]) : S.raw?.[i] && at > 1 ? [h("code", null, S.raw[i].line), h("p", null, `Read in ${S.raw[i].took}, in this browser. “?” means the note does not say.`)] : at > 1 ? h("p", null, "Skipped. The rule was set by hand.") : h("p", null, S.said[i] || "It turns free text into a short rule. It never decides anything.")),
+      card(state(3), 3, `${name(i)} confirms`, got ? h("ul", null, fields.map(f => h("li", null, plain(f)))) : h("p", null, "The group checks the reading before it counts.")))),
+    h("section", { class: "shared" }, h("h5", null, "Shared with everyone"), h("ol", null,
+      card(c ? (c.due ? "done stop" : "done pass") : "later", 4, `Would it help ${name(i)}?`, c ? [h("p", { class: "gain" }, shift(c.before, c.after)), h("p", null, h("b", null, c.due ? "Yes, so proof is due." : "No, so no proof is needed."))] : h("p", null, "Plan the day with and without the change, then compare the group’s own result.")),
+      card(c ? "done" : "later", 5, "The groups vote again", c ? [yes, h("p", null, c.due ? "The doubtful claim is left out, so the plan does not move." : vetoed ? `${plural(vetoed, "offer")} vetoed, then all agreed.` : "All agreed on the first offer.")] : h("p", null, "Only yes or no is shared, never the note."))))));
 }
 
 function drawSheet(R) {
@@ -238,18 +279,18 @@ function drawSheet(R) {
     const step = (d, label) => h("button", { type: "button", id: `sf-${i}-${d}`, "aria-label": `${label} past shortfall for ${g.name}`, disabled: g.shortfalls + d < 0 || g.shortfalls + d > 9, onclick: () => act(() => { g.shortfalls += d; }) }, d > 0 ? "+" : "−");
     return h("li", null, mark(i),
       h("div", null, h("b", null, g.name), h("span", { class: `lvl l${l}` }, cap(E.LEVEL[l]))),
-      h("div", { class: "short" }, h("span", null, "Past shortfalls"), step(-1, "Remove a"), h("output", null, String(g.shortfalls)), step(1, "Add a")));
+      h("div", { class: "short" }, h("span", null, "Lost out before"), step(-1, "Remove a"), h("output", null, String(g.shortfalls)), step(1, "Add a")));
   }));
   const less = groups.map((_, i) => i).filter(i => R.deal.levels[i] < 2);
   $("sheet").replaceChildren(
-    h("h2", { id: "sheet-h" }, "GPU timetable", h("span", null, late ? "amended after slot 1" : "original booking")),
+    h("h2", { id: "sheet-h" }, S.step === 5 ? "3. Watch the schedule" : "The schedule", h("span", null, late ? "changed after slot 1" : "as booked")),
     table, people,
     h("div", { class: "why" }, less.length ? less.map(i => h("p", null, whyLess(R, i))) : h("p", null, "Everyone gets a full run."),
-      h("p", { class: "fine" }, "The lab’s order: most groups with any result, then most full results, then full results to groups with more past shortfalls.")));
+      h("p", { class: "fine" }, "How plans are ranked: serve the most groups, then give the most full results, then favour groups that lost out before.")));
 }
 
 const shift = (a, b) => h("span", { class: "shift" }, h("b", null, cap(E.LEVEL[a])), h("span", { "aria-hidden": "true" }, " → "), h("span", { class: "sr" }, " to "), h("b", null, cap(E.LEVEL[b])));
-const verdictWord = c => c.due ? "Reason due" : "No reason due";
+const verdictWord = c => c.due ? "Proof needed" : "No proof needed";
 
 function drawNotice(R) {
   const name = i => S.groups[i].name;
@@ -258,24 +299,24 @@ function drawNotice(R) {
     const fields = c.due && confirmFields(c.i, c.fields);
     return h("article", { class: c.due ? "card due" : "card ok" },
       h("h3", null, mark(c.i), h("span", null, `${name(c.i)}: `, h("strong", null, verdictWord(c)))),
-      c.flip && h("p", { class: "flip" }, `This claim was accepted at first. ${c.flip}, and now it pays ${name(c.i)}.`),
+      c.flip && h("p", { class: "flip" }, `This claim was accepted at first. ${c.flip}, and now it helps ${name(c.i)}.`),
       c.due ? [
         h("p", null, "In doubt: ", h("b", null, list(c.fields.map(f => FIELD[f]))), "."),
         h("p", null, `If believed, ${name(c.i)} goes from `, shift(c.before, c.after), c.bundle ? ". That compares all open claims together with none of them." : "."),
         harm.length > 0 && h("div", null, "It would cost:", h("ul", null, harm)),
         h("p", null, h("b", null, "The schedule ignores this part"), " until a steward, someone the whole lab trusts, confirms it."),
-        c.accepted.length > 0 && h("p", null, `Accepted with no reason: ${list(c.accepted.map(f => FIELD[f]))}.`),
+        c.accepted.length > 0 && h("p", null, `Accepted without proof: ${list(c.accepted.map(f => FIELD[f]))}.`),
         h("div", { class: "row" },
           h("button", { type: "button", id: `ok-${c.i}`, class: "main", onclick: () => act(() => stewardConfirms(c.i, c.fields)) }, fields.length > c.fields.length ? "Steward confirms the whole claim" : "Steward confirms this part"),
           h("button", { type: "button", id: `drop-${c.i}`, onclick: () => act(() => { setRule(c.i, c.standing ?? S.groups[c.i].rule); }) }, "Withdraw this part")),
       ] : [
-        h("p", null, `Accepted. The claim gains ${name(c.i)} nothing: `, shift(c.before, c.after), ", judged by the rule it agreed before slot 1."),
+        h("p", null, `Accepted. The change does not help ${name(c.i)}: `, shift(c.before, c.after), ", judged by the rule it agreed before slot 1."),
         harm.length > 0 ? h("div", { class: "harm" }, h("b", null, "Cost to others, shown to everyone"), h("ul", null, harm)) : h("p", null, "It costs no other group a result."),
       ]);
   });
   $("notice").className = cards.length ? "first" : "";
-  $("notice").replaceChildren(h("h2", { id: "notice-h" }, "Late claims"),
-    ...(cards.length ? cards : [h("p", { class: "quiet" }, S.step === 1 ? "None yet. Rules are still being sealed, so changes here are free." : "None open. Nobody has to explain anything.")]));
+  $("notice").replaceChildren(h("h2", { id: "notice-h" }, "The verdict"),
+    ...(cards.length ? cards : [h("p", { class: "quiet" }, S.step === 1 ? "None yet. Rules are still being sealed, so changes here are free." : "No open claims.")]));
 }
 
 /* Ready-made bluffs. They only fill in claims. The engine decides what happens. */
@@ -286,17 +327,17 @@ function scene(id, i, note, extra) {
   setRule(i, needsAll(i, extra));
 }
 function drawBench() {
-  const el = $("bench"); el.hidden = S.step !== 4;
+  const el = $("bench"); el.hidden = S.step !== 5;
   if (el.hidden) return;
   const pick = (id, title, sub, fn) => h("button", { type: "button", id: `cheat-${id}`, "aria-pressed": String(S.scene === id), onclick: () => act(fn) }, h("b", null, title), h("span", null, sub));
   const waiting = S.scene === "wait" && !S.claims[1];
-  el.replaceChildren(h("h2", { id: "bench-h" }, "Example claims"),
+  el.replaceChildren(h("h2", { id: "bench-h" }, "1. Pick an example"),
     h("div", { class: "cheats" },
-      pick("plain", "Cobalt overstates its need", "“One slot is useless to us now.”", () => scene("plain", 2, "One slot is no use to us any more. It is two in a row or nothing.")),
+      pick("plain", "Cobalt overstates its need", "“One slot is useless to us now.”", () => scene("plain", 2, BLUFF)),
       pick("wait", "Atlas claims early", "Harmless at first. Then Boreal speaks.", () => scene("wait", 0, "One slot is no use to us any more. It is two in a row or nothing.")),
       pick("mix", "Cobalt mixes true and false", "Mixed in with a harmless change.", () => scene("mix", 2, "We can't start before slot 5, and one slot is no use to us any more.", { from: Math.min(5, S.first.rules[2].to) }))),
     waiting && h("button", { type: "button", id: "then-boreal", class: "main", onclick: () => act(borealNews) }, "Now Boreal reports its corrupt checkpoint") || "",
-    h("p", { class: "fine" }, S.scene ? "This starts again from the outage, with other claims cleared, so you can see one claim at a time." : "Or write your own below. Pick a group first."),
+    h("p", { class: "fine" }, S.scene ? "This starts again from the outage, with other claims cleared, so you can see one claim at a time." : "Or skip this and write your own note below."),
     Object.keys(S.claims).length ? h("button", { type: "button", id: "clear", onclick: () => act(() => { clearClaims(); S.scene = null; }) }, "Clear all claims") : "");
 }
 
@@ -382,11 +423,11 @@ function drawDraft(i) {
 async function readNote(i) {
   const note = S.notes[i], epoch = S.epoch;
   if (!note.trim()) { act(() => { S.said[i] = "Write a note first."; }); return; }
-  act(() => { S.busy = true; S.said[i] = "Loading the reading model on this device."; });
+  act(() => { S.busy = true; S.said[i] = "Starting the AI on this device."; });
   let message = "", draft = null;
   try {
     await reader.load(p => {
-      if (S.epoch === epoch && S.tab === i && p?.status === "progress") $("said").textContent = `Loading the reading model: ${Math.round(p.progress ?? 0)}%`;
+      if (S.epoch === epoch && S.tab === i && p?.status === "progress") for (const id of ["said", "said-flow"]) if ($(id)) $(id).textContent = `Downloading the AI, first time only: ${Math.round(p.progress ?? 0)}%`;
     });
     const t = performance.now(), raw = await reader.read(note), rule = E.parseLine(raw);
     const took = `${((performance.now() - t) / 1000).toFixed(1)} s`;
@@ -395,7 +436,7 @@ async function readNote(i) {
       // A slot number outside the calendar cannot be right, so it becomes a question too.
       for (const f of ["from", "to", "min", "full"]) if (rule[f] < 1 || rule[f] > S.world.slots) rule[f] = null;
       const heard = E.FIELDS.filter(f => rule[f] !== null);
-      if (heard.length) { draft = { rule, heard }; message = `Read on this device in ${took}. The model wrote: ${raw}`; }
+      if (heard.length) { draft = { rule, heard }; message = `Read on this device in ${took}. The model wrote: ${raw}`; (S.raw ??= {})[i] = { line: raw, took }; }
       else message = "The note gave no scheduling terms the model could read. Set the rule by hand below.";
     }
   } catch (err) { message = reader.status().state === "ready" ? "Reading failed, so nothing was changed. Set the rule by hand below." : err.message; }
@@ -477,7 +518,7 @@ function drawLive(R) {
 function draw() {
   const at = document.activeElement?.id;
   const R = compute();
-  drawLive(R); drawRail(); drawStory(R); drawSheet(R); drawNotice(R); drawBench(); drawDevice(R); drawBack(R); announce(R);
+  drawLive(R); drawRail(); document.querySelector("main").dataset.step = S.step; drawStory(R); drawFlow(R); drawSheet(R); drawNotice(R); drawBench(); drawDevice(R); drawBack(R); announce(R);
   if (at && document.activeElement?.id !== at) {
     // Keep the keyboard where it was. If that control is gone, go to the nearest sensible place.
     const to = $(at) && !$(at).disabled && !$(at).closest("[hidden]") ? $(at)

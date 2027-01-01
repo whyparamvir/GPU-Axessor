@@ -25,14 +25,15 @@
   <div class="live" id="live-plan" role="group" aria-label="Who holds each slot in the example below"></div>
 </header>
 
-<div class="bar-top" id="demo"><h2>Interactive example</h2>
+<div class="bar-top" id="demo"><div><h2>See how it works</h2><p>Five short steps. Press the white button each time.</p></div>
   <button id="reset" type="button">Start again</button>
 </div>
 
 <nav aria-label="Story steps"><ol id="rail" class="rail"></ol></nav>
 
 <main>
-  <div id="story" class="story"></div>
+  <section id="story" class="story" aria-labelledby="story-h"></section>
+  <section id="flow" class="flow" aria-label="What happens behind the scenes"></section>
   <div class="desk">
     <div class="public">
       <section id="sheet" class="sheet" tabindex="-1" aria-labelledby="sheet-h"></section>
@@ -53,6 +54,7 @@
     </dl>
   </section>
 
+  <details class="more"><summary>Show the full working for the current schedule</summary>
   <div class="back">
     <section id="record" class="wide" aria-labelledby="record-h"></section>
     <section id="leak" aria-labelledby="leak-h"></section>
@@ -68,6 +70,7 @@
       <p>The coordinator never sees a window or a reason. To check a claim, a steward sees that one group's sealed and claimed rules and replays the same offers, so the other groups still only accept or veto. Those extra answers can reveal a little more. Here all devices are simulated in this tab with made-up data. The idea of questioning only claims that help the claimant comes from <a href="https://arxiv.org/abs/1812.07312">Ceppi, Kash and Frongillo</a>.</p>
     </section>
   </div>
+  </details>
 </main>
 <footer><b>GPU-Axessor</b><span>Built for HackOrbit problem 05, “Who gets the last GPU?” All names and data are made up, and the test notes were written by AI models.</span><a href="https://github.com/whyparamvir/GPU-Axessor">Code and method on GitHub</a></footer>
 <div id="live" class="sr" aria-live="polite" aria-atomic="true"></div>
