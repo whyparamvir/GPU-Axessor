@@ -1,3 +1,4 @@
+import { die } from "./die.js";
 import * as E from "./engine.js";
 import * as reader from "./reader.js";
 
@@ -44,7 +45,7 @@ const NOTES = [
 const CORRUPT_NOTE = "Our checkpoint is corrupt, so we can't pause any more. A full run now has to be two slots in a row.";
 
 /* ---------- state ---------- */
-const STEPS = ["Original booking", "Slot 4 goes offline", "A checkpoint is corrupt", "Now try to cheat"];
+const STEPS = ["Original booking", "Slot 4 goes offline", "A checkpoint is corrupt", "Test a false claim"];
 let S;
 function fresh() {
   const b = E.brief();
@@ -199,7 +200,7 @@ function drawStory(R) {
       : "Boreal can no longer pause and resume, so it changes its terms. " + (!boreal ? "That matches its sealed rule, so there is nothing to claim."
       : boreal.due ? "With the numbers as they stand, that pays Boreal, so a reason is due."
       : "That gains Boreal nothing, so nobody asks why." + (boreal.harm.length ? " But everyone sees who pays for it." : "")),
-    4: "Pick a group and change what it claims, in its own panel or with a ready-made bluff. If the claim pays that group, it owes a reason.",
+    4: "Pick a group and change what it claims, in its own panel or with an example. If the claim would benefit that group, a reason is due.",
   }[S.step];
   $("story").replaceChildren(h("p", null, text),
     unread() && !S.draft[1] && h("button", { type: "button", id: "read-story", class: "main", "aria-disabled": S.busy ? "true" : null, onclick: () => S.busy || act(() => { S.tab = 1; readNote(1); }) }, S.busy ? "Reading…" : "Read Boreal’s note with the local AI") || "",
@@ -289,13 +290,13 @@ function drawBench() {
   if (el.hidden) return;
   const pick = (id, title, sub, fn) => h("button", { type: "button", id: `cheat-${id}`, "aria-pressed": String(S.scene === id), onclick: () => act(fn) }, h("b", null, title), h("span", null, sub));
   const waiting = S.scene === "wait" && !S.claims[1];
-  el.replaceChildren(h("h2", { id: "bench-h" }, "Ready-made bluffs"),
+  el.replaceChildren(h("h2", { id: "bench-h" }, "Example claims"),
     h("div", { class: "cheats" },
-      pick("plain", "Cobalt bluffs", "“One slot is useless to us now.”", () => scene("plain", 2, "One slot is no use to us any more. It is two in a row or nothing.")),
-      pick("wait", "Atlas bluffs early", "Harmless at first. Then Boreal speaks.", () => scene("wait", 0, "One slot is no use to us any more. It is two in a row or nothing.")),
-      pick("mix", "Cobalt hides a bluff", "Mixed in with a harmless change.", () => scene("mix", 2, "We can't start before slot 5, and one slot is no use to us any more.", { from: Math.min(5, S.first.rules[2].to) }))),
+      pick("plain", "Cobalt overstates its need", "“One slot is useless to us now.”", () => scene("plain", 2, "One slot is no use to us any more. It is two in a row or nothing.")),
+      pick("wait", "Atlas claims early", "Harmless at first. Then Boreal speaks.", () => scene("wait", 0, "One slot is no use to us any more. It is two in a row or nothing.")),
+      pick("mix", "Cobalt mixes true and false", "Mixed in with a harmless change.", () => scene("mix", 2, "We can't start before slot 5, and one slot is no use to us any more.", { from: Math.min(5, S.first.rules[2].to) }))),
     waiting && h("button", { type: "button", id: "then-boreal", class: "main", onclick: () => act(borealNews) }, "Now Boreal reports its corrupt checkpoint") || "",
-    h("p", { class: "fine" }, S.scene ? "This starts again from the outage, with other claims cleared, so you can see one bluff at a time." : "Or write your own below. Pick a group first."),
+    h("p", { class: "fine" }, S.scene ? "This starts again from the outage, with other claims cleared, so you can see one claim at a time." : "Or write your own below. Pick a group first."),
     Object.keys(S.claims).length ? h("button", { type: "button", id: "clear", onclick: () => act(() => { clearClaims(); S.scene = null; }) }, "Clear all claims") : "");
 }
 
@@ -330,7 +331,7 @@ function drawDevice(R) {
   $("device").className = `device edge${i}`;
   $("device").replaceChildren(tabs,
     h("div", { id: "panel", role: "tabpanel", "aria-labelledby": `tab-${i}` },
-      h("p", { class: "lock" }, h("span", { "aria-hidden": "true" }, "▣ "), h("b", null, `On ${g.name}’s own device.`), " A small AI model here reads the note. The note is never sent."),
+      h("p", { class: "lock" }, h("b", null, `On ${g.name}’s own device.`), " A small AI model here reads the note. The note is never sent."),
       h("label", { for: `note-${i}` }, "Private note"), note,
       h("div", { class: "row" }, h("button", { type: "button", id: "read", "aria-disabled": S.busy ? "true" : null, onclick: () => S.busy || readNote(i) }, S.busy ? "Reading…" : "Read with local AI")),
       edited,
@@ -463,21 +464,20 @@ function announce(R) {
   if (text !== spoken) $("live").textContent = spoken = text;
 }
 
-// The graphics card at the top mirrors the schedule: fans are groups, chips are slots.
-function drawCard(R) {
-  S.groups.forEach((_, i) => { $(`fan-${i}`).dataset.level = R.deal.levels[i]; });
-  for (let s = 1; s <= S.world.slots; s++) {
-    const g = R.deal.held.findIndex(x => x.includes(s)), off = S.world.offline.includes(s);
-    $(`die-${s}`).setAttribute("class", `die ${off ? "dead" : g < 0 ? "" : `g${g}`}`);
-    $(`who-${s}`).textContent = off ? "Offline" : g < 0 ? "Free" : S.groups[g].name;
-    $(`who-${s}`).parentNode.classList.toggle("lit", !off && g >= 0);
-  }
+// The die at the top mirrors the schedule: one block of silicon per slot.
+const light = die($("die"));
+function drawLive(R) {
+  const { world, groups } = S, slots = Array.from({ length: world.slots }, (_, k) => k + 1);
+  const who = slots.map(s => R.deal.held.findIndex(x => x.includes(s)));
+  light(who.map(g => g < 0 ? null : g));
+  $("live-plan").replaceChildren(...slots.map((s, k) => h("div", { class: who[k] < 0 ? "none" : `t${who[k]}` },
+    h("span", null, `Slot ${s}`), h("b", null, world.offline.includes(s) ? "Offline" : who[k] < 0 ? "Free" : groups[who[k]].name))));
 }
 
 function draw() {
   const at = document.activeElement?.id;
   const R = compute();
-  drawCard(R); drawRail(); drawStory(R); drawSheet(R); drawNotice(R); drawBench(); drawDevice(R); drawBack(R); announce(R);
+  drawLive(R); drawRail(); drawStory(R); drawSheet(R); drawNotice(R); drawBench(); drawDevice(R); drawBack(R); announce(R);
   if (at && document.activeElement?.id !== at) {
     // Keep the keyboard where it was. If that control is gone, go to the nearest sensible place.
     const to = $(at) && !$(at).disabled && !$(at).closest("[hidden]") ? $(at)
@@ -487,10 +487,6 @@ function draw() {
 }
 function act(change) { change(); draw(); }
 
-$("fans").addEventListener("click", e => {
-  const stop = document.body.classList.toggle("still");
-  e.target.textContent = stop ? "Start fans" : "Stop fans"; e.target.setAttribute("aria-pressed", String(stop));
-});
 $("reset").addEventListener("click", () => { const busy = S.busy; fresh(); S.busy = busy; draw(); });
 fresh();
 draw();
