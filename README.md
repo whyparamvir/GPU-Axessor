@@ -4,7 +4,7 @@ GPU-Axessor helps groups that share one GPU agree on a new schedule when a slot 
 
 HackOrbit problem 05, "Who gets the last GPU?"
 
-**[Try it live](https://whyparamvir.github.io/GPU-Axessor/)**. The 95 MB model starts downloading at step 2; everything else works straight away.
+**[Try it live](https://whyparamvir.github.io/GPU-Axessor/)**. About 127 MB (the model and its runtime) starts downloading at step 2, once; everything else works straight away.
 
 Three groups share a GPU. A slot goes offline and somebody must settle for less. Each group knows things the others don't, and the group that pleads best may have the weakest case.
 
@@ -73,14 +73,29 @@ Reading notes, scored in Chrome with the shipped model. Every field must be exac
 | 120 held-out notes | 119 | 55 | not run |
 | 80 development notes | | 45 | 0 |
 
-The blind set was opened once, before a last short training round, and scored 81. That round fixed a common phrase the model misread, "one slot is no use to us", and the shipped model scores 77. The 120-note set was scored at several stages, so treat 77 as the fair figure. An earlier 100-note set scored 62 (patterns: 15) and led to the last training round. Typical misses: a missing minimum, an old value kept after a correction, and indirect exclusions. All test notes were written by AI models, separately from the training data, not by real lab users. About 95 MB to download, about 0.3 s per note once loaded.
+The blind set was opened once, before a last short training round, and scored 81. That round fixed a common phrase the model misread, "one slot is no use to us", and the shipped model scores 77. The 120-note set was scored at several stages, so treat 77 as the fair figure. An earlier 100-note set scored 62 (patterns: 15) and led to the last training round. Typical misses: a missing minimum, an old value kept after a correction, and indirect exclusions. All test notes were written by AI models, separately from the training data, not by real lab users. About 0.4 s per note once loaded.
+
+**The model knows when to ask.** For each detail it reports how sure it was. Below 99.9%, a level chosen on separate practice notes, the detail becomes a question. On the blind notes this cut wrong details shown as read from 24 to 4, out of 500, and added about 0.6 questions per note.
 
 Random six-slot labs, from `test/`:
 
 - Offers and vetoes reached the same score as a planner that sees every rule in every lab tested, while giving away about 3.1 of 5.4 bits per group.
 - One group per lab tried every late lie. It would have paid in 160 of 400 labs. With the claim test, none of 28,400 lies did.
-- In 2,949 pairs of simultaneous claims, nobody did better than by staying quiet.
+- In 1,000 pairs of simultaneous claims, nobody did better than by staying quiet (`docs/pairs.json`).
 - Honest changes were questioned 17% of the time. Always demanding proof would be 100%.
+
+Before and after a broken promise, averages over 400 random labs (`docs/compare.json`):
+
+| | Groups served, of 3 | Full results | Served the group that lost out most | Private bits given away |
+|---|---|---|---|---|
+| All-seeing planner, before | 2.90 | 0.87 | 97% | 5.39 |
+| GPU-Axessor, before | 2.90 | 0.87 | 98% | 3.13 |
+| Loudest group picks first, before | 2.38 | 1.30 | 79% | not measured |
+| All-seeing planner, after | 2.81 | 0.83 | 94% | 5.39 |
+| GPU-Axessor, after | 2.81 | 0.83 | 94% | 3.22 |
+| Loudest group picks first, after | 2.36 | 1.19 | 77% | not measured |
+
+Letting the loudest group pick gives more full results, but leaves more groups with nothing. The lab's rule puts serving everyone first.
 
 ## What it does not stop
 
@@ -94,7 +109,7 @@ Questioning only reports that help the reporter comes from Ceppi, Kash and Frong
 
 ```
 python -m http.server 8123 -d web     # then open http://127.0.0.1:8123
-node --test                           # engine tests
+npm test                              # 14 engine tests
 node test/simulate.mjs 200            # late lies
 node test/pairs.mjs                   # two claims at once
 ```

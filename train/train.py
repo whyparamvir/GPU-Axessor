@@ -2,7 +2,7 @@
 import argparse, json, math, random, time, torch
 from transformers import AutoTokenizer, AutoModelForSeq2SeqLM, get_linear_schedule_with_warmup
 p = argparse.ArgumentParser()
-p.add_argument("--model", default="D:/HackOrbit/.cache/models/flan-t5-small")
+p.add_argument("--model", default="google/flan-t5-small")
 p.add_argument("--data", nargs="+", default=["data/train.jsonl"]); p.add_argument("--out", default="train/out")
 p.add_argument("--steps", type=int, default=900); p.add_argument("--bs", type=int, default=32); p.add_argument("--lr", type=float, default=5e-4)
 p.add_argument("--dev", default="data/dev.jsonl"); p.add_argument("--eval-only", action="store_true"); p.add_argument("--show", type=int, default=0)

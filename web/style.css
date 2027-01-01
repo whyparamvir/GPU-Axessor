@@ -163,3 +163,4 @@ main[data-step="3"] #notice:not(.first), main[data-step="4"] #notice:not(.first)
 }
 @media (max-width: 61.99rem) { main[data-step="5"] .private { order: -1; } }
 @media (max-width: 40rem) { .rail { gap: .4rem; } .rail button { font-size: .75rem; } .story { padding-block: 2rem 1.75rem; } .story .row, .story .main { width: 100%; } }
+.doubt { display: grid; gap: .35rem; color: #ffd0ba !important; }

@@ -210,7 +210,7 @@ function drawStory(R) {
   $("story").replaceChildren(h("div", null, h("h3", { id: "story-h" }, title), h("p", null, text)),
     h("div", { class: "row" },
       wait && !draft && h("button", { type: "button", id: "read-story", class: "main", "aria-disabled": S.busy ? "true" : null, onclick: () => S.busy || readNote(i) }, S.busy ? "Reading…" : `Read ${name(i)}’s note`),
-      draft && h("button", { type: "button", id: "same", class: "main", onclick: () => act(() => acceptDraft(i)) }, `${name(i)} confirms`),
+      draft && h("button", { type: "button", id: "same", class: "main", disabled: draft.unsure.some(f => draft.rule[f] === null), onclick: () => act(() => acceptDraft(i)) }, `${name(i)} confirms`),
       S.step < 5 && !wait && h("button", { type: "button", id: "next", class: "main", onclick: () => act(() => go(S.step + 1)) }, `Next: ${STEPS[S.step].toLowerCase()}`),
       wait && !draft && !S.busy && h("button", { type: "button", id: "skip-read", onclick: () => act(() => skipRead(i)) }, "Skip the AI")));
 }
@@ -218,8 +218,14 @@ function skipRead(i) { S.confirmed[i] = S.notes[i]; S.said[i] = ""; setRule(i, i
 // A late note reports a change, so anything it does not mention stays as it was.
 function acceptDraft(i) {
   const d = S.draft[i].rule, rule = E.merge(S.edit[i], d);
+  if (S.draft[i].unsure.some(f => d[f] === null)) return;
   if (E.problem(rule, S.world.slots)) return;
   delete S.draft[i]; S.confirmed[i] = S.notes[i]; S.said[i] = ""; S.scene = null; setRule(i, rule);
+}
+
+function askUnsure(i, f) {
+  const d = S.draft[i], sel = h("select", { id: `u-${f}`, onchange: e => act(() => { d.rule[f] = e.target.value === "" ? null : parse(f, e.target.value); }) }, h("option", { value: "" }, "Choose"), options(f, S.world.slots).map(([v, t]) => h("option", { value: v }, t)));
+  sel.value = d.rule[f] === null ? "" : say(f, d.rule[f]); return sel;
 }
 
 // What the system is doing, in order, with the real values. The divider shows what leaves a device.
@@ -242,8 +248,8 @@ function drawFlow(R) {
   el.replaceChildren(h("h4", { class: "flow-h" }, "What happens behind the scenes"), h("div", { class: "lanes-2" },
     h("section", { class: "own" }, h("h5", null, `On ${name(i)}’s own device`), h("ol", null,
       card(state(1), 1, "A private note", h("blockquote", null, S.notes[i])),
-      card(state(2), 2, "A small AI reads it", S.busy ? h("p", { id: "said-flow" }, S.said[i]) : S.raw?.[i] && at > 1 ? [h("code", null, S.raw[i].line), h("p", null, `Read in ${S.raw[i].took}, in this browser. “?” means the note does not say.`)] : at > 1 ? h("p", null, "Skipped. The rule was set by hand.") : h("p", null, S.said[i] || "It turns free text into a short rule. It never decides anything.")),
-      card(state(3), 3, `${name(i)} confirms`, got ? h("ul", null, fields.map(f => h("li", null, plain(f)))) : h("p", null, "The group checks the reading before it counts.")))),
+      card(state(2), 2, "A small AI reads it", S.busy ? h("p", { id: "said-flow" }, S.said[i]) : S.raw?.[i] && at > 1 ? [h("code", null, S.raw[i].line), h("p", null, `Read in ${S.raw[i].took}, in this browser. “?” means the note does not say. Anything the AI is unsure of becomes a question.`)] : at > 1 ? h("p", null, "Skipped. The rule was set by hand.") : h("p", null, S.said[i] || "It turns free text into a short rule. It never decides anything.")),
+      card(state(3), 3, `${name(i)} confirms`, got ? h("ul", null, fields.map(f => h("li", null, plain(f))), (claimed ? [] : d.unsure).map(f => h("li", { class: "doubt" }, h("label", { for: `u-${f}` }, `Not sure. ${ASK[f]}`), askUnsure(i, f)))) : h("p", null, "The group checks the reading before it counts.")))),
     h("section", { class: "shared" }, h("h5", null, "Shared with everyone"), h("ol", null,
       card(c ? (c.due ? "done stop" : "done pass") : "later", 4, `Would it help ${name(i)}?`, c ? [h("p", { class: "gain" }, shift(c.before, c.after)), h("p", null, h("b", null, c.due ? "Yes, so proof is due." : "No, so no proof is needed."))] : h("p", null, "Plan the day with and without the change, then compare the group’s own result.")),
       card(c ? "done" : "later", 5, "The groups vote again", c ? [yes, h("p", null, c.due ? "The doubtful claim is left out, so the plan does not move." : vetoed ? `${plural(vetoed, "offer")} vetoed, then all agreed.` : "All agreed on the first offer.")] : h("p", null, "Only yes or no is shared, never the note."))))));
@@ -396,7 +402,7 @@ function drawDraft(i) {
       h("option", { value: "" }, "Choose"),
       options(f, S.world.slots).map(([x, t]) => h("option", { value: x }, (f === "split" ? cap(x) : t) + (late && x === say(f, earlier[f]) ? " (same as before)" : ""))));
     sel.value = v === null ? "" : say(f, v);
-    return h("li", { class: v === null ? "ask" : null }, h("label", { for: `d-${f}-${i}` }, ASK[f]), sel, h("small", null, heard ? "Read from your note" : "Your note does not say"));
+    return h("li", { class: v === null ? "ask" : null }, h("label", { for: `d-${f}-${i}` }, ASK[f]), sel, h("small", null, heard ? "Read from your note" : d.unsure.includes(f) ? "The AI was not sure. Please answer." : "Your note does not say"));
   };
   const full = () => ({ ...d.rule, split: d.rule.full === 1 ? d.rule.split ?? earlier.split : d.rule.split });
   const accept = () => { const r = full(); delete S.draft[i]; S.confirmed[i] = S.notes[i]; S.said[i] = ""; S.scene = null; setRule(i, r);
@@ -405,15 +411,15 @@ function drawDraft(i) {
   return [
     h("h3", null, "Check this reading"),
     // A late note usually reports one change, so what was heard comes first and the gaps fold away.
-    late && d.heard.length ? [
-      h("ul", { class: "draft" }, shown.filter(f => d.heard.includes(f)).map(row)),
-      h("details", { open: d.open ? "" : null, ontoggle: e => { d.open = e.target.open; } }, h("summary", null, "Did anything else change?"), h("ul", { class: "draft" }, shown.filter(f => !d.heard.includes(f)).map(row))),
+    late && d.heard.length + d.unsure.length ? [
+      h("ul", { class: "draft" }, shown.filter(f => d.heard.includes(f) || d.unsure.includes(f)).map(row)),
+      h("details", { open: d.open ? "" : null, ontoggle: e => { d.open = e.target.open; } }, h("summary", null, "Did anything else change?"), h("ul", { class: "draft" }, shown.filter(f => !d.heard.includes(f) && !d.unsure.includes(f)).map(row))),
     ] : h("ul", { class: "draft" }, shown.map(row)),
     bad && !(late && gaps.length) && h("p", { class: gaps.length ? "fine" : "wrong" }, gaps.length ? `${plural(gaps.length, "question")} left. We do not guess.` : bad),
     h("div", { class: "row" },
       !(late && gaps.length) && h("button", { type: "button", id: "confirm", class: "main", disabled: !!bad, onclick: () => act(accept) }, "Confirm this rule"),
       late && gaps.length > 0 && h("button", { type: "button", id: "same", class: "main", onclick: () => act(() => {
-        gaps.forEach(f => { d.rule[f] = earlier[f]; });
+        gaps.filter(f => !d.unsure.includes(f)).forEach(f => { d.rule[f] = earlier[f]; });
         if (!E.problem(full(), S.world.slots)) accept();
       }) }, "Nothing else changed. Make this claim"),
       h("button", { type: "button", id: "discard", onclick: () => act(() => { delete S.draft[i]; S.said[i] = ""; }) }, "Discard")),
@@ -429,14 +435,18 @@ async function readNote(i) {
     await reader.load(p => {
       if (S.epoch === epoch && S.tab === i && p?.status === "progress") for (const id of ["said", "said-flow"]) if ($(id)) $(id).textContent = `Downloading the AI, first time only: ${Math.round(p.progress ?? 0)}%`;
     });
-    const t = performance.now(), raw = await reader.read(note), rule = E.parseLine(raw);
+    const t = performance.now(), { line: raw, sure } = await reader.read(note), rule = E.parseLine(raw);
     const took = `${((performance.now() - t) / 1000).toFixed(1)} s`;
     if (!rule) message = "The model did not return a clear rule. Nothing was changed. Set the rule by hand below.";
     else {
       // A slot number outside the calendar cannot be right, so it becomes a question too.
       for (const f of ["from", "to", "min", "full"]) if (rule[f] < 1 || rule[f] > S.world.slots) rule[f] = null;
+      // If first and last, or limited and full, contradict each other, neither can be trusted.
+      const odd = [...(rule.from > rule.to && rule.to !== null ? ["from", "to"] : []), ...(rule.min > rule.full && rule.full !== null ? ["min", "full"] : [])];
+      const unsure = E.FIELDS.filter(f => rule[f] !== null && (sure[f] < reader.SURE || odd.includes(f)));
+      unsure.forEach(f => { rule[f] = null; });
       const heard = E.FIELDS.filter(f => rule[f] !== null);
-      if (heard.length) { draft = { rule, heard }; message = `Read on this device in ${took}. The model wrote: ${raw}`; (S.raw ??= {})[i] = { line: raw, took }; }
+      if (heard.length + unsure.length) { draft = { rule, heard, unsure }; message = `Read on this device in ${took}. The model wrote: ${raw}`; (S.raw ??= {})[i] = { line: raw, took }; }
       else message = "The note gave no scheduling terms the model could read. Set the rule by hand below.";
     }
   } catch (err) { message = reader.status().state === "ready" ? "Reading failed, so nothing was changed. Set the rule by hand below." : err.message; }

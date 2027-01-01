@@ -1,1 +1,4 @@
-m-e {"exact":117,"of":120,"unusable":0,"kinds":{"initial":[66,66],"update":[29,30],"partial":[22,24]},"msPerNote":291}
+GPU cluster node 9 (diffusion fine-tune, 12k images). Earliest slot is 2, latest is 8. Bare minimum for a rough checkpoint is 2 slots and full convergence needs 6 slots.
+  from 2 to 8 | min 2 | full 6 | split ?
+  from 2 to 8 | min 2 | full 6 | split yes
+model {"exact":119,"of":120,"unusable":0,"kinds":{"initial":[66,66],"update":[30,30],"partial":[23,24]},"msPerNote":404}

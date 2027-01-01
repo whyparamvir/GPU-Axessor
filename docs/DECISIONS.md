@@ -24,6 +24,7 @@ We compared four of the five problems and chose 05. Its notes must stay with eac
 | Test a claim field by field | A true change can hide a false one. Only the doubtful part needs proof | More what-if schedules to compute |
 | Retest accepted claims when anything changes | A harmless claim can start to pay later | A group may be asked about something already accepted |
 | `?` when a note is silent, then ask | A guess would become a false claim in the group's name | One more click |
+| Ask when the model is unsure | It is usually sure when right. At 99.9%, wrong details shown as read fell from 11 to 1 on practice notes and 24 to 4 on blind ones | A question about every second note |
 | FLAN-T5-small, fine-tuned | Small enough for a browser, openly licensed, good at turning text into text | Unusual phrasing is still misread |
 | 8-bit storage, 32-bit arithmetic | Ordinary 8-bit conversion cut the locked test from 114 to 101 of 120 | Slightly longer start-up |
 | No framework, no build step | The page is a folder of files that anyone can open and read | We wrote our own small drawing helper |
@@ -43,6 +44,12 @@ We compared four of the five problems and chose 05. Its notes must stay with eac
 - All test notes are synthetic. We have not tested with real lab users.
 
 ## Questions we expect
+
+**Is the AI doing enough?** It does the one job code cannot: turning people's own words into a rule, and knowing when to ask. Deciding who owes proof must be exact, so that part is code on purpose.
+
+**Does it scale?** It tries every way to share the open slots, which is instant for three groups and six slots and grows quickly beyond that. A larger lab would need a constraint solver behind the same offers.
+
+**Who wrote the test notes?** AI models, in sessions told not to open the training data. We checked that no 9-word phrase is shared with the locked set. The same model families wrote some training notes, so real users may be harder.
 
 **Why not a large cloud model?** Sending a private note to one is the disclosure the problem is trying to avoid.
 
