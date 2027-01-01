@@ -1,6 +1,6 @@
 # GPU-Axessor
 
-**Re-share one GPU when plans break. You only owe a reason if your claim helps you.**
+GPU-Axessor helps groups that share one GPU agree on a new schedule when a slot is lost. Groups answer offers with accept or veto, and a late claim needs proof only when it would benefit the group making it.
 
 HackOrbit problem 05, "Who gets the last GPU?"
 
@@ -34,11 +34,11 @@ Reading notes, scored in Chrome with the shipped model. Every field must be exac
 
 | Notes | This model | Hand-written patterns | Before fine-tuning |
 |---|---|---|---|
-| 100 blind notes, new author, scored once | **81** | 10 | not run |
-| 120 held-out notes | 117 | 55 | not run |
+| 100 blind notes, new author | **77** | 10 | not run |
+| 120 held-out notes | 119 | 55 | not run |
 | 80 development notes | | 45 | 0 |
 
-The 120-note set was scored at several stages, so treat 81 as the fair figure. An earlier 100-note set scored 62 (patterns: 15) and led to the last training round. Typical misses: a missing minimum, an old value kept after a correction, and indirect exclusions. All test notes were written by AI models, separately from the training data, not by real lab users. About 95 MB to download, about 0.3 s per note once loaded.
+The blind set was opened once, before a last short training round, and scored 81. That round fixed a common phrase the model misread, "one slot is no use to us", and the shipped model scores 77. The 120-note set was scored at several stages, so treat 77 as the fair figure. An earlier 100-note set scored 62 (patterns: 15) and led to the last training round. Typical misses: a missing minimum, an old value kept after a correction, and indirect exclusions. All test notes were written by AI models, separately from the training data, not by real lab users. About 95 MB to download, about 0.3 s per note once loaded.
 
 Random six-slot labs, from `test/`:
 

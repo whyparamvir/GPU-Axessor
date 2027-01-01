@@ -1,48 +1,57 @@
-3D printer pls. Printing the bracket takes 2 back-to-back hours and half a bracket is not a bracket, so no, one hour won't do. Slot 7 at the earliest, and 9 is the latest I can use
-  from 7 to 9 | min 2 | full 2 | split no
-  from 7 to 9 | min 1 | full 2 | split no
-Photography club!! we can use 2, 3 and 4. all three and everyone gets their prints, just two and only the seniors do. One isn't worth mixing the chemicals for. Chemicals keep all day so a hole in the middle is ok
-  from 2 to 4 | min 2 | full 3 | split yes
-  from 2 to 4 | min 1 | full 3 | split yes
-three hours or don't bother, three's also the max we'd use. start of slot 6 to the end of slot 9. the resin cures as we go, if anyone cuts in it's a brick
-  from 6 to 9 | min 3 | full 3 | split no
-  from 6 to 9 | min 3 | full 3 | split yes
+Anything in the first five slots of the day. two hours and we have loaves, all of them, less than two and we have glue. put a gap in it and we also have glue
+  from 1 to 5 | min 2 | full 2 | split no
+  from 1 to 5 | min 2 | full 2 | split yes
 Drone team: wind is calm slots 1 through 7. Five flights to map the entire field, four and there's a hole in the map but ok, fewer is pointless. One flight per slot. Batteries need swapping anyway so spacing them out would suit
   from 1 to 7 | min 4 | full 5 | split yes
   from 1 to 7 | min 1 | full 4 | split yes
-Physio lab. Volunteers can be seen in slots 5-9. I'd settle for three sessions, four is the complete group, each takes up one slot. Volunteers come one by one, so the sessions can be anywhere in there, no need to be in sequence.
-  from 5 to 9 | min 3 | full 4 | split yes
-  from 5 to 9 | min 1 | full 4 | split yes
+need the press for the zine, 6 hrs of folding already done, ugh. any time from slot 2 up to and including slot 4. 3 hours prints the lot. If I only get 1 then I print covers. ink dries in the rollers if we walk away so keep my time glued together
+  from 2 to 4 | min 1 | full 3 | split no
+  from 2 to 4 | min 2 | full 3 | split no
 I can do 8 and I can do 9, and before that also 6 and 7, but nothing before 6. Two hours is the whole assay. One hour = I get the yes/no answer without numbers. Plates keep in the fridge so use me as gap filler, seperate hours are fine
   from 6 to 9 | min 1 | full 2 | split yes
   from 6 to 7 | min 1 | full 2 | split yes
 change of plan, the delivery van is late so we can't begin before slot 4 now, 4 itself is ok. rest stays as I wrote
   from 4 to ? | min ? | full ? | split ?
-  from 4 to ? | min ? | full 4 | split yes
+  from 4 to ? | min 4 | full ? | split ?
 remember when I said five hours for everything? We threw out two samples, three hours is everything now
   from ? to ? | min ? | full 3 | split ?
-  from ? to ? | min ? | full 5 | split ?
+  from ? to ? | min 3 | full 5 | split ?
+Boss saw the form and says 2 hours is the new rock bottom, not 1.
+  from ? to ? | min 2 | full ? | split ?
+  from ? to ? | min 3 | full ? | split ?
 update from the brass section: trombone can't be there for slot 2 anymore, so slot 5 is our first. And we're not precious about one long session any more, bits and pieces are ok
   from 5 to ? | min ? | full ? | split yes
-  from 2 to 5 | min 1 | full ? | split yes
+  from 5 to ? | min 2 | full ? | split yes
+Scrap the 4 hour thing, with the new nozzle the full print is down to 2. And it can't be paused with this nozzle, sadly.
+  from ? to ? | min ? | full 2 | split no
+  from ? to ? | min 5 | full 2 | split no
 I was too optimistic. Two hours give me garbage, tested it yesterday. Four is where it begin to be usable and five is where it is complete
   from ? to ? | min 4 | full 5 | split ?
-  from 4 to 5 | min 2 | full 5 | split ?
+  from 4 to ? | min 3 | full 5 | split ?
 turns out the minimum is now the same as the full thing for us, 3 hours, client refuses partial delivery
   from ? to ? | min 3 | full 3 | split ?
   from ? to ? | min ? | full 3 | split ?
 bad news the glue is a different brand. the complete job went from 3 to 4 hours, and the first slot we could use went from 1 to 3
   from 3 to ? | min ? | full 4 | split ?
-  from 1 to 3 | min 3 | full 4 | split ?
+  from 1 to ? | min 3 | full 4 | split ?
 whatever you give us, give it in one piece. The fish won't forgive a second thaw.
   from ? to ? | min ? | full ? | split no
-  from ? to ? | min 2 | full 1 | split no
+  from ? to ? | min 3 | full 1 | split no
+One hour is the least that's worth plugging the amp in for. don't know how much we'd need for the full album, ask the producer
+  from ? to ? | min 1 | full ? | split ?
+  from ? to ? | min 1 | full 3 | split ?
 I can use slot 6 but I have to be out when it finishes, no later. That's the only thing I know for sure today.
   from ? to 6 | min ? | full ? | split ?
   from ? to 5 | min ? | full ? | split ?
 Bakery again. We can go from slot 1 because we get up at stupid o'clock anyway. Needs 5 hours for the entire order, please no cutting it in two
   from 1 to ? | min ? | full 5 | split no
   from 1 to ? | min ? | full 5 | split ?
+Sooo excited for this!!! 2 hours gets the costume pieces cut, all of them. I'm free from slot 5
+  from 5 to ? | min ? | full 2 | split ?
+  from 5 to ? | min 3 | full 2 | split ?
+Priority request from the kitchen!! if we don't get at least 2 hours the soup is off. Slot 8 is the last one I can do. everything else ask the chef
+  from ? to 8 | min 2 | full ? | split ?
+  from ? to 8 | min 3 | full ? | split ?
 Wanted to flag early: complete calibration is 5 slots, usable calibration is 4, and you can scatter them. Dates and times after Tuesday's meeting
   from ? to ? | min 4 | full 5 | split yes
   from ? to ? | min ? | full 5 | split yes
@@ -51,8 +60,8 @@ The courier comes for the parts, so after slot 5 it's too late, slot 5 itself is
   from 6 to 5 | min 1 | full 3 | split ?
 Pottery class, 9 kids plus me. We can start at slot 3. One hour is the least that makes them happy, for the complete project I don't know how many
   from 3 to ? | min 1 | full ? | split ?
-  from 3 to ? | min 1 | full 1 | split ?
+  from 3 to ? | min 1 | full 2 | split ?
 window for me is 5 to 8, 8 being still ok, and I'd be satisfied w/ 1 hour, overjoyed w/ 4 (that's the full thing). will check with the manufacturer if it can be interrupted
   from 5 to 8 | min 1 | full 4 | split ?
   from 5 to 8 | min 1 | full 4 | split yes
-m-e {"exact":81,"of":100,"unusable":0,"kinds":{"initial":[44,50],"update":[19,25],"partial":[18,25]},"msPerNote":298}
+model {"exact":77,"of":100,"unusable":1,"kinds":{"initial":[46,50],"update":[17,25],"partial":[14,25]},"msPerNote":326}
